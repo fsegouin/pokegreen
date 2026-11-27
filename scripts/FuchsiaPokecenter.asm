@@ -13,22 +13,12 @@ FuchsiaPokecenterNurseText:
 	script_pokecenter_nurse
 
 FuchsiaPokecenterRockerText:
-	text "１ぴきだけ　そだてても"
-	line "つよい　<TRAINER>に　なれない"
-
-	para "おおくの　#を　"
-	line "バランス　よく　そだてるのも"
-	cont "たいへん　だけどな"
-	done
+	text_far _FuchsiaPokecenterRockerText
+	text_end
 
 FuchsiaPokecenterCooltrainerFText:
-	text "トキワの　にしに"
-	line "ほそい　みちが　ある　でしょう"
-
-	para "その　おくに　たってるのが"
-	line "すべての　#　<TRAINER>を"
-	cont "まとめる　そしき　#　リーグよ"
-	done
+	text_far _FuchsiaPokecenterCooltrainerFText
+	text_end
 
 FuchsiaPokecenterLinkReceptionistText:
 	script_cable_club_receptionist

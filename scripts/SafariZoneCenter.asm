@@ -8,12 +8,9 @@ SafariZoneCenter_TextPointers:
 	dw_const SafariZoneCenterTrainerTipsSignText, TEXT_SAFARIZONECENTER_TRAINER_TIPS_SIGN
 
 SafariZoneCenterRestHouseSignText:
-	text "きゅうけい　ハウス　<⋯>　いこい"
-	done
+	text_far _SafariZoneCenterRestHouseSignText
+	text_end
 
 SafariZoneCenterTrainerTipsSignText:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "スタート　ボタン　おして！"
-	line "のこり　じかんの　かくにん！"
-	done
+	text_far _SafariZoneCenterTrainerTipsSignText
+	text_end

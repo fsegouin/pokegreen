@@ -7,15 +7,8 @@ CeladonMansionRoofHouse_TextPointers:
 	dw_const CeladonMansionRoofHouseEeveePokeballText, TEXT_CELADONMANSION_ROOF_HOUSE_EEVEE_POKEBALL
 
 CeladonMansionRoofHouseHikerText:
-	text "こくばんにも　かいたが<⋯>"
-	line "わしに　わからぬ　ことは　ない"
-	cont "ゲームボーイの　なかに"
-	cont "せかいが　あることも！"
-
-	para "ぜひ！　ともだちを　さそって"
-	line "#の　こうかんを"
-	cont "たのしんで　くれたまえ！"
-	done
+	text_far _CeladonMansionRoofHouseHikerText
+	text_end
 
 CeladonMansionRoofHouseEeveePokeballText:
 	text_asm

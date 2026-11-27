@@ -32,16 +32,8 @@ Route15Gate2FOaksAideText:
 	jp TextScriptEnd
 
 .ExpAllText:
-	text "がくしゅうそうちは"
-	line "たたかわない　#も"
-	cont "けいけんちが　もらえます"
-
-	para "でも　１ぴき　あたりの"
-	line "わけまえが　すくなく　なるので"
-	cont "つかいたくない　ときは"
-	cont "<PC>に　あずけて　ください"
-	cont "そうちは　どうさ　しません"
-	done
+	text_far _Route15Gate2FOaksAideExpAllText
+	text_end
 
 Route15Gate2FBinocularsText:
 	text_asm
@@ -49,8 +41,5 @@ Route15Gate2FBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "うみの　むこうに<⋯>"
-	line "ちいさな　しまが　みえる！"
-	done
+	text_far _Route15Gate2FBinocularsText
+	text_end

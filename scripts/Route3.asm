@@ -38,14 +38,8 @@ Route3_TextPointers:
 	db -1 ; end
 
 Route3SuperNerdText:
-	text "ふう<⋯>"
-	line "この　へんで<⋯>"
-	cont "<⋯>　ひとやすみ　して　いこう"
-
-	para "ハナダ　シティから"
-	line "どうくつを　ぬけて　きたら"
-	cont "<⋯>　つかれた"
-	done
+	text_far _Route3Text1
+	text_end
 
 Route3Youngster1Text:
 	text_asm
@@ -54,19 +48,16 @@ Route3Youngster1Text:
 	jp TextScriptEnd
 
 Route3Youngster1BattleText:
-	text "お　おまえは"
-	line "トキワの　もりでも　あったな！"
-	done
+	text_far _Route3Youngster1BattleText
+	text_end
 
 Route3Youngster1EndBattleText:
-	text "くやしいけど　まけた"
-	prompt
+	text_far _Route3Youngster1EndBattleText
+	text_end
 
 Route3Youngster1AfterBattleText:
-	text "この　あたりは"
-	line "もり　とは　また　ちがった"
-	cont "#が　とれるんだ！"
-	done
+	text_far _Route3Youngster1AfterBattleText
+	text_end
 
 Route3Youngster2Text:
 	text_asm
@@ -75,20 +66,16 @@ Route3Youngster2Text:
 	jp TextScriptEnd
 
 Route3Youngster2BattleText:
-	text "たんパン"
-	line "うごき　やすくって　いいぜ！"
-	cont "おまえも　はけば？"
-	done
+	text_far _Route3Youngster2BattleText
+	text_end
 
 Route3Youngster2EndBattleText:
-	text "いけると　おもったのに"
-	prompt
+	text_far _Route3Youngster2EndBattleText
+	text_end
 
 Route3Youngster2AfterBattleText:
-	text "<PC>　つうしん　やってる？"
-	line "１つの　ボックスに　#を"
-	cont "３０ぴき　まで　あずけられるよ"
-	done
+	text_far _Route3Youngster2AfterBattleText
+	text_end
 
 Route3CooltrainerF1Text:
 	text_asm
@@ -97,18 +84,16 @@ Route3CooltrainerF1Text:
 	jp TextScriptEnd
 
 Route3CooltrainerF1BattleText:
-	text "ちょっと　きみ！"
-	line "いま　わたしの　ほう　みたでしょ"
-	done
+	text_far _Route3CooltrainerF1BattleText
+	text_end
 
 Route3CooltrainerF1EndBattleText:
-	text "もう　いや"
-	prompt
+	text_far _Route3CooltrainerF1EndBattleText
+	text_end
 
 Route3CooltrainerF1AfterBattleText:
-	text "じろじろ　みるから"
-	line "たたかう　ことに　なるのよ！"
-	done
+	text_far _Route3CooltrainerF1AfterBattleText
+	text_end
 
 Route3Youngster3Text:
 	text_asm
@@ -117,21 +102,16 @@ Route3Youngster3Text:
 	jp TextScriptEnd
 
 Route3Youngster3BattleText:
-	text "きみ　#　<TRAINER>？"
-	line "じゃ　さっそく！"
-	done
+	text_far _Route3Youngster3BattleText
+	text_end
 
 Route3Youngster3EndBattleText:
-	text "あたらしい　#"
-	line "もって　くれば　かてたよ"
-	prompt
+	text_far _Route3Youngster3EndBattleText
+	text_end
 
 Route3Youngster3AfterBattleText:
-	text "<PC>で　#　あずける"
-	line "ボックスが　いっぱいに　なったら"
-	cont "ほかの　ボックスに"
-	cont "きりかえれば　いいんだよ"
-	done
+	text_far _Route3Youngster3AfterBattleText
+	text_end
 
 Route3CooltrainerF2Text:
 	text_asm
@@ -140,19 +120,16 @@ Route3CooltrainerF2Text:
 	jp TextScriptEnd
 
 Route3CooltrainerF2BattleText:
-	text "きみの　しせん！"
-	line "<⋯>　なーんか　きに　なる！"
-	done
+	text_far _Route3CooltrainerF2BattleText
+	text_end
 
 Route3CooltrainerF2EndBattleText:
-	text "おんなのこに"
-	line "やさしく　できない？"
-	prompt
+	text_far _Route3CooltrainerF2EndBattleText
+	text_end
 
 Route3CooltrainerF2AfterBattleText:
-	text "もし　たたかいたく　なかったら"
-	line "しせんを　あわせなければ　いいの"
-	done
+	text_far _Route3CooltrainerF2AfterBattleText
+	text_end
 
 Route3Youngster4Text:
 	text_asm
@@ -161,19 +138,16 @@ Route3Youngster4Text:
 	jp TextScriptEnd
 
 Route3Youngster4BattleText:
-	text "なんだよ！　おまえは"
-	line "たんパン　はいて　ないじゃん"
-	done
+	text_far _Route3Youngster4BattleText
+	text_end
 
 Route3Youngster4EndBattleText:
-	text "まけたまけた"
-	prompt
+	text_far _Route3Youngster4EndBattleText
+	text_end
 
 Route3Youngster4AfterBattleText:
-	text "なつも　ふゆも"
-	line "たんパン　しか　はかない！"
-	cont "それが　おれの　ポリシー"
-	done
+	text_far _Route3Youngster4AfterBattleText
+	text_end
 
 Route3Youngster5Text:
 	text_asm
@@ -182,18 +156,16 @@ Route3Youngster5Text:
 	jp TextScriptEnd
 
 Route3Youngster5BattleText:
-	text "とって　きた　ばかりの　#"
-	line "たたかわせよう　かな！"
-	done
+	text_far _Route3Youngster5BattleText
+	text_end
 
 Route3Youngster5EndBattleText:
-	text "ぼろまけだ"
-	prompt
+	text_far _Route3Youngster5EndBattleText
+	text_end
 
 Route3Youngster5AfterBattleText:
-	text "やっぱり<⋯>　そだてた"
-	line "#の　ほうが　つよいんだな"
-	done
+	text_far _Route3Youngster5AfterBattleText
+	text_end
 
 Route3CooltrainerF3Text:
 	text_asm
@@ -202,20 +174,17 @@ Route3CooltrainerF3Text:
 	jp TextScriptEnd
 
 Route3CooltrainerF3BattleText:
-	text "<⋯>　きゃ！"
-	line "いま　からだ　さわらなかった？"
-	done
+	text_far _Route3CooltrainerF3BattleText
+	text_end
 
 Route3CooltrainerF3EndBattleText:
-	text "もう　おわり？"
-	prompt
+	text_far _Route3CooltrainerF3EndBattleText
+	text_end
 
 Route3CooltrainerF3AfterBattleText:
-	text "オツキミやまの　ふもと　からは"
-	line "４ばん　どうろよ"
-	done
+	text_far _Route3CooltrainerF3AfterBattleText
+	text_end
 
 Route3SignText:
-	text "ここは　３ばん　どうろ"
-	line "<⋯>　このさき　オツキミやま"
-	done
+	text_far _Route3SignText
+	text_end

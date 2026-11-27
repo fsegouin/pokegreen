@@ -227,8 +227,8 @@ LinkMenu:
 	ld a, SC_START | SC_INTERNAL
 	ldh [rSC], a
 .skipStartingTransfer
-	ld b, '　'
-	ld c, '　'
+	ld b, ' '
+	ld c, ' '
 	ld d, '▷'
 	ld a, [wLinkMenuSelectionSendBuffer]
 	and PAD_B << 2 ; was B button pressed?
@@ -300,18 +300,16 @@ LinkMenu:
 	ret
 
 WhereWouldYouLikeText:
-	text "どちらの　へやに"
-	line "いきますか？"
-	done
+	text_far _WhereWouldYouLikeText
+	text_end
 
 PleaseWaitText:
-	text "それでは　これより"
-	line "ごあんない　いたします"
-	done
+	text_far _PleaseWaitText
+	text_end
 
 LinkCanceledText:
-	text "つうしんは　キャンセル　されました"
-	done
+	text_far _LinkCanceledText
+	text_end
 
 StartNewGame:
 	ld hl, wStatusFlags6
@@ -343,18 +341,18 @@ SpecialEnterMap::
 	jp EnterMap
 
 ContinueText:
-	db   "つづきからはじめる"
+	db   "CONTINUE"
 	next ""
 	; fallthrough
 
 NewGameText:
-	db   "さいしょからはじめる"
-	next "せっていを　かえる@"
+	db   "NEW GAME"
+	next "OPTION@"
 
 CableClubOptionsText:
-	db   "トレードセンター"
-	next "コロシアム"
-	next "やめる@"
+	db   "TRADE CTR" ; トレードセンター
+	next "COLOSSEUM"
+	next "CANCEL@"
 
 DisplayContinueGameInfo:
 	xor a
@@ -430,17 +428,17 @@ PrintPlayTime:
 	ld de, wPlayTimeHours
 	lb bc, 1, 3
 	call PrintNumber
-	ld [hl], ':'
+	ld [hl], '<COLON>'
 	inc hl
 	ld de, wPlayTimeMinutes
 	lb bc, LEADING_ZEROES | 1, 2
 	jp PrintNumber
 
 SaveScreenInfoText:
-	db   "しゅじんこう"
-	next "もっているバッジ　　　　こ"
-	next "#ずかん　　　　ひき"
-	next "プレイじかん@"
+	db   "PLAYER"
+	next "BADGES    "
+	next "#DEX    "
+	next "TIME@"
 
 DisplayOptionMenu:
 	hlcoord 0, 0
@@ -587,19 +585,19 @@ DisplayOptionMenu:
 	jp .eraseOldMenuCursor
 
 TextSpeedOptionText:
-	db   "はなしの　はやさ"
-	next "　はやい　　　　ふつう　　　　おそい@"
+	db   "TEXT SPEED"
+	next " FAST   MEDIUM SLW@" ; はやい ふつう おそい
 
 BattleAnimationOptionText:
-	db   "せんとう　アニメーション"
-	next "　じっくり　みる　　とばして　みる@"
+	db   "BATTLE ANIMATION"
+	next " ON       OFF@"
 
 BattleStyleOptionText:
-	db   "しあいの　ルール"
-	next "　いれかえタイプ　　かちぬきタイプ@"
+	db   "BATTLE STYLE"
+	next " SHIFT    SET@"
 
 OptionMenuCancelText:
-	db "おわり@"
+	db "CANCEL@"
 
 ; sets the options variable according to the current placement of the menu cursors in the options menu
 SetOptionsFromCursorPositions:

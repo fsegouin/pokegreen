@@ -148,39 +148,16 @@ BillsHouseBillPokemonText:
 	jp TextScriptEnd
 
 .ImNotAPokemonText:
-	text "こんちわ！"
-	line "ぼく　#<⋯>！"
-	cont "<⋯>　ちゃうわい！"
-
-	para "わいは　マサキ！"
-	line "ひと　よんで　#マニアや！"
-	cont "あッ　なんや　そのめは？"
-	cont "あんさん　しんよう　してへんな"
-
-	para "ホントやで！"
-	line "じっけんに　しっぱい　して"
-	cont "#と　くっついて　もうたんや"
-
-	para "なッ！"
-	line "たすけて　くれへん？"
-	done
+	text_far _BillsHouseBillPokemonImNotAPokemonText
+	text_end
 
 .UseSeparationSystemText:
-	text "わいが"
-	line "てんそう　マシンに　はいるさかい"
-	cont "ぶんり　プログラムを　たのむで！"
-	cont "そうや　そこの　<PC>や！"
-	done
+	text_far _BillsHouseBillPokemonUseSeparationSystemText
+	text_end
 
 .NoYouGottaHelpText:
-	text "そんなあ<⋯>"
-	line "つめたい　こと　いわんといて"
-	cont "よッ<⋯>　いろおとこ！"
-	cont "にくいねーッ"
-	cont "だいとうりょう！"
-	cont "ほな！　オッケー　やな！"
-	cont "きまりや！"
-	prompt
+	text_far _BillsHouseBillPokemonNoYouGottaHelpText
+	text_end
 
 BillsHouseBillSSTicketText:
 	text_asm
@@ -211,42 +188,20 @@ BillsHouseBillSSTicketText:
 	jp TextScriptEnd
 
 .ThankYouText:
-	text "マサキ『やあー！"
-	line "おおきに　おおきに　たすかったわ！"
-
-	para "で<⋯>　あんさん！"
-	line "わての　#　コレクション"
-	cont "みに　きたの　ちゃうんか？"
-	cont "なんや　おもろないなー"
-	cont "ああ　そや！"
-
-	para "おれい　っちゅーのも"
-	line "なんやけど<⋯>　これ　やるわ！"
-	prompt
+	text_far _BillsHouseBillSSTicketThankYouText
+	text_end
 
 .SSTicketReceivedText:
-	text "<PLAYER>は　マサキから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_key_item
-	text_promptbutton
+	text_far _BillsHouseBillSSTicketSSTicketReceivedText
 	text_end
 
 .SSTicketNoRoomText:
-	text "にもつ　いっぱいで　もてへんよ"
-	done
+	text_far _BillsHouseBillSSTicketSSTicketNoRoomText
+	text_end
 
 .WhyDontYouGoInsteadOfMeText:
-	text "いま　クチバの　みなとに"
-	line "サントアンヌ　ごうが　きとんのや"
-	cont "#　<TRAINER>も"
-	cont "ぎょうさん　くる　らしいで"
-
-	para "チケット　もろたのは　ええんやけど"
-	line "パーティとか　すきや　ないからな"
-	cont "かわりに　いって　あそんでえな"
-	done
+	text_far _BillsHouseBillSSTicketWhyDontYouGoInsteadOfMeText
+	text_end
 
 BillsHouseBillCheckOutMyRarePokemonText:
 	text_asm
@@ -255,9 +210,5 @@ BillsHouseBillCheckOutMyRarePokemonText:
 	jp TextScriptEnd
 
 .Text:
-	text "マサキ『そや！"
-
-	para "わての　#　コレクション"
-	line "ちびっと　だけ　みせたろか？"
-	cont "わての　<PC>　みてみぃ"
-	done
+	text_far _BillsHouseBillCheckOutMyRarePokemonText
+	text_end

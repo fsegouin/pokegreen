@@ -43,94 +43,61 @@ CeladonMart3FClerkText:
 	jp TextScriptEnd
 
 .TM18PreReceiveText:
-	text "いらっしゃい！"
-	line "いやあー！"
-	cont "#　やっと　おわったよ！"
-
-	para "きみは　まだ　なの？"
-	line "それじゃあ"
-	cont "いい　もの　あげよう"
-	prompt
+	text_far _CeladonMart3FClerkTM18PreReceiveText
+	text_end
 
 .ReceivedTM18Text:
-	text "<PLAYER>は　てんいん　から"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_item_1
+	text_far _CeladonMart3FClerkReceivedTM18Text
 	text_end
 
 .TM18ExplanationText:
-	text "てんいんの　プレゼント　だけに"
-	line "<TM>１８の　わざは"
-	cont "<⋯>　カウンター！　だよ！"
-	cont "それじゃ　がんばってね！"
-	done
+	text_far _CeladonMart3FClerkTM18ExplanationText
+	text_end
 
 .TM18NoRoomText:
-	text "にもつが　いっぱいだ！"
-	done
+	text_far _CeladonMart3FClerkTM18NoRoomText
+	text_end
 
 CeladonMart3FGameBoyKid1Text:
-	text "とった　ひとの　なまえと"
-	line "アイディが　#　ごとに"
-	cont "きろく　されてるよ"
-	done
+	text_far _CeladonMart3FGameBoyKid1Text
+	text_end
 
 CeladonMart3FGameBoyKid2Text:
-	text "やったー！"
-
-	para "となりのこが　ゴーストと　ガルーラ"
-	line "こうかん　してくれるって！"
-	done
+	text_far _CeladonMart3FGameBoyKid2Text
+	text_end
 
 CeladonMart3FGameBoyKid3Text:
-	text "はやく　きて！"
-	line "ゴースト　ちゃーん！"
-
-	para "ぼくは"
-	line "ゴースト　マニア　なのね！"
-
-	para "<⋯>　あー？"
-
-	para "てんそう　されて　きた　ゴーストが"
-	line "べつの　#に！？"
-	done
+	text_far _CeladonMart3FGameBoyKid3Text
+	text_end
 
 CeladonMart3FLittleBoyText:
-	text "ひとから　もらった　#は"
-	line "アイディが　ちがうから　わかるよ"
-	done
+	text_far _CeladonMart3FLittleBoyText
+	text_end
 
 CeladonMart3FSNESText:
-	text "スーパー　ファミコン　だ！"
-	done
+	text_far _CeladonMart3FSNESText
+	text_end
 
 CeladonMart3FRPGText:
-	text "ロールプレイング　ゲームだ！"
-	line "<⋯>　あそんでく　ひまが　ない"
-	done
+	text_far _CeladonMart3FRPGText
+	text_end
 
 CeladonMart3FSportsGameText:
-	text "これは　スポーツ　ゲームだ！"
-	line "<⋯>　おとうさんが　すきそう！"
-	done
+	text_far _CeladonMart3FSportsGameText
+	text_end
 
 CeladonMart3FPuzzleGameText:
-	text "パズル　ゲームだ<⋯>！"
-	line "<⋯>　はじめたら　やめられない"
-	done
+	text_far _CeladonMart3FPuzzleGameText
+	text_end
 
 CeladonMart3FFightingGameText:
-	text "たいせん　アクションゲームだ！"
-	line "<⋯>　ちょっと　むずかしそう！"
-	done
+	text_far _CeladonMart3FFightingGameText
+	text_end
 
 CeladonMart3FCurrentFloorSignText:
-	text "３かい<⋯>テレビ　ゲーム　ショップ"
-	done
+	text_far _CeladonMart3FCurrentFloorSignText
+	text_end
 
 CeladonMart3FPokemonPosterText:
-	text "あかと　みどり！"
-	line "どっちも　ポケット　モンスター！"
-	done
+	text_far _CeladonMart3FPokemonPosterText
+	text_end

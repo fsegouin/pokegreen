@@ -100,13 +100,12 @@ SilphCo8FSilphWorkerMText:
 	jp TextScriptEnd
 
 .SilphIsFinishedText:
-	text "シルフは　のっとられて"
-	line "<⋯>　おわりかな"
-	done
+	text_far _SilphCo8FSilphWorkerMSilphIsFinishedText
+	text_end
 
 .ThanksForSavingUsText:
-	text "ありがとう　たすかった！"
-	done
+	text_far _SilphCo8FSilphWorkerMThanksForSavingUsText
+	text_end
 
 SilphCo8FRocket1Text:
 	text_asm
@@ -115,17 +114,16 @@ SilphCo8FRocket1Text:
 	jp TextScriptEnd
 
 SilphCo8FRocket1BattleText:
-	text "ここから　さきは　いかせ　ないぜ！"
-	done
+	text_far _SilphCo8FRocket1BattleText
+	text_end
 
 SilphCo8FRocket1EndBattleText:
-	text "きあいが　たりんか"
-	prompt
+	text_far _SilphCo8FRocket1EndBattleText
+	text_end
 
 SilphCo8FRocket1AfterBattleText:
-	text "はやく　ひきかえさないと"
-	line "<⋯>　なかまを　よぶぜ！"
-	done
+	text_far _SilphCo8FRocket1AfterBattleText
+	text_end
 
 SilphCo8FScientistText:
 	text_asm
@@ -134,19 +132,16 @@ SilphCo8FScientistText:
 	jp TextScriptEnd
 
 SilphCo8FScientistBattleText:
-	text "すき　かって　やられちゃ"
-	line "こまるんだぜ！"
-	done
+	text_far _SilphCo8FScientistBattleText
+	text_end
 
 SilphCo8FScientistEndBattleText:
-	text "<⋯>？　まけたのか"
-	prompt
+	text_far _SilphCo8FScientistEndBattleText
+	text_end
 
 SilphCo8FScientistAfterBattleText:
-	text "どうだね？"
-	line "めいろの　ような"
-	cont "シルフ　ビルの　かんそうは？"
-	done
+	text_far _SilphCo8FScientistAfterBattleText
+	text_end
 
 SilphCo8FRocket2Text:
 	text_asm
@@ -155,15 +150,13 @@ SilphCo8FRocket2Text:
 	jp TextScriptEnd
 
 SilphCo8FRocket2BattleText:
-	text "おれこそは"
-	line "ロケット　４きょうだいの　ひとり！"
-	done
+	text_far _SilphCo8FRocket2BattleText
+	text_end
 
 SilphCo8FRocket2EndBattleText:
-	text "にいさん　まけたよ"
-	prompt
+	text_far _SilphCo8FRocket2EndBattleText
+	text_end
 
 SilphCo8FRocket2AfterBattleText:
-	text "まあ　いい"
-	line "あにきが　かたきを　とって　くれる"
-	done
+	text_far _SilphCo8FRocket2AfterBattleText
+	text_end

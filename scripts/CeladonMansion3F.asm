@@ -13,22 +13,16 @@ CeladonMansion3F_TextPointers:
 	dw_const CeladonMansion3FDevRoomSignText,    TEXT_CELADONMANSION3F_DEV_ROOM_SIGN
 
 CeladonMansion3FProgrammerText:
-	text "おれ？　プログラマー　だよ！"
-	done
+	text_far _CeladonMansion3FProgrammerText
+	text_end
 
 CeladonMansion3FGraphicArtistText:
-	text "おれ　グラフィッカー！"
-	line "おまえを　かいたの　おれさ！"
-	done
+	text_far _CeladonMansion3FGraphicArtistText
+	text_end
 
 CeladonMansion3FWriterText:
-	text "ぼく　シナリオ　かいた！"
-	line "あの<⋯>　エリカ　かわいい　でしょ"
-
-	para "カスミも　いいよね！"
-
-	para "ナツメも　いいよね！"
-	done
+	text_far _CeladonMansion3FWriterText
+	text_end
 
 CeladonMansion3FGameDesignerText:
 	text_asm
@@ -47,24 +41,11 @@ CeladonMansion3FGameDesignerText:
 	jp TextScriptEnd
 
 .Text:
-	text "そーですかー！"
-
-	para "ぼくは　ゲーム　デザイナー"
-
-	para "#ずかん　ぜんぶ　あつめるの"
-	line "たいへん　だけど　がんばって！"
-	cont "もし　ぜんぶ　あつめたら"
-
-	para "おしえてね！"
-	done
+	text_far _CeladonMansion3FGameDesignerText
+	text_end
 
 .CompletedDexText:
-	text "わあ　すごい！"
-	line "#ずかん　ぜんぶの　ページ"
-	cont "とうとう　あつめたんだね！"
-	cont "おめでとう！"
-	cont "<⋯><⋯>@"
-	text_promptbutton
+	text_far _CeladonMansion3FGameDesignerCompletedDexText
 	text_asm
 	callfar DisplayDiploma
 	ld a, TRUE
@@ -72,21 +53,17 @@ CeladonMansion3FGameDesignerText:
 	jp TextScriptEnd
 
 CeladonMansion3FGameProgramPCText:
-	text "ゲームの　プログラムだ！"
-	line "これ　かえたら　バグる　かも"
-	done
+	text_far _CeladonMansion3FGameProgramPCText
+	text_end
 
 CeladonMansion3FPlayingGamePCText:
-	text "<PC>で　しごと　ちゅう<⋯>"
-	line "と　おもったら　ゲーム　だった！"
-	done
+	text_far _CeladonMansion3FPlayingGamePCText
+	text_end
 
 CeladonMansion3FGameScriptPCText:
-	text "<⋯>　ポケモンの　シナリオだ！"
-	line "これは　エンディングだ！"
-	cont "いまは　みないで　おこう<⋯>！"
-	done
+	text_far _CeladonMansion3FGameScriptPCText
+	text_end
 
 CeladonMansion3FDevRoomSignText:
-	text "ゲームフリーク　かいはつ　しつ"
-	done
+	text_far _CeladonMansion3FDevRoomSignText
+	text_end

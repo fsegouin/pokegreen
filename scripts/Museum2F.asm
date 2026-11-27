@@ -12,45 +12,29 @@ Museum2F_TextPointers:
 	dw_const Museum2FMoonStoneSignText,    TEXT_MUSEUM2F_MOON_STONE_SIGN
 
 Museum2FYoungsterText:
-	text "つきの　いしね<⋯>"
-
-	para "そこらへんの　いしころと"
-	line "どこが　ちがうんだろう？"
-	done
+	text_far _Museum2FYoungsterText
+	text_end
 
 Museum2FGrampsText:
-	text "１９６９ねん　７がつ　２０か！"
-
-	para "じんるい"
-	line "はじめて　つきに　たつ！"
-
-	para "わしは　あの　ニュースが　みたくて"
-	line "カラーテレビを　かったんじゃ！"
-	done
+	text_far _Museum2FGrampsText
+	text_end
 
 Museum2FScientistText:
-	text "こんげつは"
-	line "うちゅう　はくらんかいを　やってます"
-	done
+	text_far _Museum2FScientistText
+	text_end
 
 Museum2FBrunetteGirlText:
-	text "わたしね　わたしね"
-	line "かわいいから　ピカチュウ　ほしい！"
-
-	para "おとうさんに　とってきてね　って"
-	line "おねがい　してるの"
-	done
+	text_far _Museum2FBrunetteGirlText
+	text_end
 
 Museum2FHikerText:
-	text "はい　はい！"
-	line "ピカチュウだな！　こんどな！"
-	done
+	text_far _Museum2FHikerText
+	text_end
 
 Museum2FSpaceShuttleSignText:
-	text "スペース　シャトル　コロンビアごう"
-	done
+	text_far _Museum2FSpaceShuttleSignText
+	text_end
 
 Museum2FMoonStoneSignText:
-	text "オツキミやまに　らっかした　ぶったい"
-	line "たぶん<⋯>　つきの　いし"
-	done
+	text_far _Museum2FMoonStoneSignText
+	text_end

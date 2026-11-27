@@ -1,4 +1,3 @@
 PokemonStuffText::
-	text "わあ！　#グッズが"
-	line "たくさん　そろってるぞ！"
-	done
+	text_far _PokemonStuffText
+	text_end

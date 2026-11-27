@@ -1,3 +1,3 @@
 ElevatorText::
-	text "ここは　エレベーターだ！"
-	done
+	text_far _ElevatorText
+	text_end

@@ -3,21 +3,21 @@ PrintFightingDojoText2:
 	tx_pre_jump EnemiesOnEverySideText
 
 EnemiesOnEverySideText::
-	text "しめん　そか"
-	done
+	text_far _EnemiesOnEverySideText
+	text_end
 
 PrintFightingDojoText3:
 	call EnableAutoTextBoxDrawing
 	tx_pre_jump WhatGoesAroundComesAroundText
 
 WhatGoesAroundComesAroundText::
-	text "いんが　おうほう"
-	done
+	text_far _WhatGoesAroundComesAroundText
+	text_end
 
 PrintFightingDojoText:
 	call EnableAutoTextBoxDrawing
 	tx_pre_jump FightingDojoText
 
 FightingDojoText::
-	text "かくとう　どうじょう！"
-	done
+	text_far _FightingDojoText
+	text_end

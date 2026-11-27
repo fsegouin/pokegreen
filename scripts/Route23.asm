@@ -100,25 +100,25 @@ BadgeTextPointers:
 	dw EarthBadgeText
 
 EarthBadgeText:
-	db "グリーン@"
+	db "EARTHBADGE@"
 
 VolcanoBadgeText:
-	db "クリムゾン@"
+	db "VOLCANOBADGE@"
 
 MarshBadgeText:
-	db "ゴールド@"
+	db "MARSHBADGE@"
 
 SoulBadgeText:
-	db "ピンク@"
+	db "SOULBADGE@"
 
 RainbowBadgeText:
-	db "レインボー@"
+	db "RAINBOWBADGE@"
 
 ThunderBadgeText:
-	db "オレンジ@"
+	db "THUNDERBADGE@"
 
 CascadeBadgeText:
-	db "ブルー@"
+	db "CASCADEBADGE@"
 
 Route23MovePlayerDownScript:
 	ld a, $1
@@ -227,19 +227,7 @@ Route23PrintOhThatsTheBadgeTextScript: ; unreferenced
 	jp PrintText
 
 Route23YouDontHaveTheBadgeYetText:
-	text "ここから　さきは<⋯>"
-	line "@"
-	text_ram wNameBuffer
-	text "　バッジを"
-	cont "もった　もの　だけが　すすめる！"
-
-	para "きみは　まだ"
-	line "@"
-	text_ram wNameBuffer
-	text "　バッジを　もって　いない"
-
-	para "#　リーグを　めざす　なら"
-	line "でなおして　きなさい@"
+	text_far _Route23YouDontHaveTheBadgeYetText
 	text_asm
 	ld a, SFX_DENIED
 	call PlaySoundWaitForCurrent
@@ -247,24 +235,11 @@ Route23YouDontHaveTheBadgeYetText:
 	jp TextScriptEnd
 
 Route23OhThatIsTheBadgeText:
-	text "ここから　さきは<⋯>"
-	line "@"
-	text_ram wNameBuffer
-	text "　バッジを"
-	cont "もった　もの　だけが　すすめる！"
-
-	para "むむッ<⋯>！"
-	line "それは　@"
-	text_ram wNameBuffer
-	text "　バッジ！@"
+	text_far _Route23OhThatIsTheBadgeText
 	sound_get_item_1
-	text_start
-
-	para "わかった<⋯>！"
-	line "この　さきへ　すすみなさい！"
-	done
+	text_far _Route23GoRightAheadText
+	text_end
 
 Route23VictoryRoadGateSignText:
-	text "ここは　チャンピオン　ロード"
-	line "ゲート　<⋯>　#リーグ"
-	done
+	text_far _Route23VictoryRoadGateSignText
+	text_end

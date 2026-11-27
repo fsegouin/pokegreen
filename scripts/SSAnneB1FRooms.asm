@@ -43,19 +43,16 @@ SSAnneB1FRoomsSailor1Text:
 	jp TextScriptEnd
 
 SSAnneB1FRoomsSailor1BattleText:
-	text "ふなのりに"
-	line "ケンカは　つきものだ　やるか！"
-	done
+	text_far _SSAnneB1FRoomsSailor1BattleText
+	text_end
 
 SSAnneB1FRoomsSailor1EndBattleText:
-	text "おし！"
-	line "いい　しょうぶ　だった"
-	prompt
+	text_far _SSAnneB1FRoomsSailor1EndBattleText
+	text_end
 
 SSAnneB1FRoomsSailor1AfterBattleText:
-	text "ははは！"
-	line "ぼうずも　ふなのりに　ならんか？"
-	done
+	text_far _SSAnneB1FRoomsSailor1AfterBattleText
+	text_end
 
 SSAnneB1FRoomsSailor2Text:
 	text_asm
@@ -64,19 +61,16 @@ SSAnneB1FRoomsSailor2Text:
 	jp TextScriptEnd
 
 SSAnneB1FRoomsSailor2BattleText:
-	text "そら　こい！"
-	line "ふなのり　だましいに　かけて　かつ"
-	done
+	text_far _SSAnneB1FRoomsSailor2BattleText
+	text_end
 
 SSAnneB1FRoomsSailor2EndBattleText:
-	text "ふなのり　だましいも"
-	line "おまえには　まけた！"
-	prompt
+	text_far _SSAnneB1FRoomsSailor2EndBattleText
+	text_end
 
 SSAnneB1FRoomsSailor2AfterBattleText:
-	text "クチバの　みなと　といえば"
-	line "つりおやじは　げんき　かなー？"
-	done
+	text_far _SSAnneB1FRoomsSailor2AfterBattleText
+	text_end
 
 SSAnneB1FRoomsSailor3Text:
 	text_asm
@@ -85,20 +79,16 @@ SSAnneB1FRoomsSailor3Text:
 	jp TextScriptEnd
 
 SSAnneB1FRoomsSailor3BattleText:
-	text "ふなのり　だって"
-	line "#　ぐらい　もってるぜ！"
-	done
+	text_far _SSAnneB1FRoomsSailor3BattleText
+	text_end
 
 SSAnneB1FRoomsSailor3EndBattleText:
-	text "なかなか"
-	line "やるじゃねーか"
-	prompt
+	text_far _SSAnneB1FRoomsSailor3EndBattleText
+	text_end
 
 SSAnneB1FRoomsSailor3AfterBattleText:
-	text "おれたちの　#は"
-	line "うみに　でた　ときに"
-	cont "じぶんで　とった　もの　ばかり　だぜ"
-	done
+	text_far _SSAnneB1FRoomsSailor3AfterBattleText
+	text_end
 
 SSAnneB1FRoomsSailor4Text:
 	text_asm
@@ -107,20 +97,16 @@ SSAnneB1FRoomsSailor4Text:
 	jp TextScriptEnd
 
 SSAnneB1FRoomsSailor4BattleText:
-	text "こういう　げんきな　こども"
-	line "おれは　すきだぜ！@"
+	text_far _SSAnneB1FRoomsSailor4BattleText
 	text_end
 
 SSAnneB1FRoomsSailor4EndBattleText:
-	text "ええい！"
-	line "まけたぜ！"
-	prompt
+	text_far _SSAnneB1FRoomsSailor4EndBattleText
+	text_end
 
 SSAnneB1FRoomsSailor4AfterBattleText:
-	text "うみの　#は"
-	line "ふかい　ところに　いるから"
-	cont "つりざおで　つり　あげるんだ！"
-	done
+	text_far _SSAnneB1FRoomsSailor4AfterBattleText
+	text_end
 
 SSAnneB1FRoomsSailor5Text:
 	text_asm
@@ -129,19 +115,16 @@ SSAnneB1FRoomsSailor5Text:
 	jp TextScriptEnd
 
 SSAnneB1FRoomsSailor5BattleText:
-	text "うっしゃー！"
-	line "まけたら　うみ　に　おとすぞー！"
-	done
+	text_far _SSAnneB1FRoomsSailor5BattleText
+	text_end
 
 SSAnneB1FRoomsSailor5EndBattleText:
-	text "くー　やられた！"
-	prompt
+	text_far _SSAnneB1FRoomsSailor5EndBattleText
+	text_end
 
 SSAnneB1FRoomsSailor5AfterBattleText:
-	text "うみに　でてると"
-	line "たまーに　クラゲ　#が"
-	cont "ながれて　くるぜ"
-	done
+	text_far _SSAnneB1FRoomsSailor5AfterBattleText
+	text_end
 
 SSAnneB1FRoomsFisherText:
 	text_asm
@@ -150,33 +133,23 @@ SSAnneB1FRoomsFisherText:
 	jp TextScriptEnd
 
 SSAnneB1FRoomsFisherBattleText:
-	text "うみのもの　とも　やまのもの　とも"
-	line "わからない　しんいり　さん！"
-
-	para "わたしが　もってるのは"
-	line "うみのもの　ばかり　です！"
-	done
+	text_far _SSAnneB1FRoomsFisherBattleText
+	text_end
 
 SSAnneB1FRoomsFisherEndBattleText:
-	text "ちっ！"
-	line "つり　のがしたよ"
-	prompt
+	text_far _SSAnneB1FRoomsFisherEndBattleText
+	text_end
 
 SSAnneB1FRoomsFisherAfterBattleText:
-	text "あなた　まかしたら　つりびとの"
-	line "つきびとに　しようと　おもってた"
-	done
+	text_far _SSAnneB1FRoomsFisherAfterBattleText
+	text_end
 
 SSAnneB1FRoomsSuperNerdText:
-	text "おれの　あいぼう　ゴーリキーは"
-	line "ごっつい　ちから　もち！"
-
-	para "すごく　おもい　いわ　だって"
-	line "かいりきで　うごかせるぜ！"
-	done
+	text_far _SSAnneB1FRoomsSuperNerdText
+	text_end
 
 SSAnneB1FRoomsMachokeText:
-	text "ゴーリキー『ごおー　ごごごー@"
+	text_far _SSAnneB1FRoomsMachokeText
 	text_asm
 	ld a, MACHOKE
 	call PlayCry

@@ -97,18 +97,16 @@ Route20Swimmer1Text:
 	jp TextScriptEnd
 
 Route20Swimmer1BattleText:
-	text "とおあさに　なってる　から"
-	line "およいでる　ひとも　おおいよ！"
-	done
+	text_far _Route20Swimmer1BattleText
+	text_end
 
 Route20Swimmer1EndBattleText:
-	text "うーみーッ！"
-	prompt
+	text_far _Route20Swimmer1EndBattleText
+	text_end
 
 Route20Swimmer1AfterBattleText:
-	text "きみは　#に　のってて"
-	line "つかれ　ないから　いいなあ"
-	done
+	text_far _Route20Swimmer1AfterBattleText
+	text_end
 
 Route20Swimmer2Text:
 	text_asm
@@ -117,18 +115,16 @@ Route20Swimmer2Text:
 	jp TextScriptEnd
 
 Route20Swimmer2BattleText:
-	text "ふたごじまに"
-	line "リゾートに　きてるの　わたし"
-	done
+	text_far _Route20Swimmer2BattleText
+	text_end
 
 Route20Swimmer2EndBattleText:
-	text "ちょっと　やめてよ"
-	prompt
+	text_far _Route20Swimmer2EndBattleText
+	text_end
 
 Route20Swimmer2AfterBattleText:
-	text "ふたごじまの　ちかに"
-	line "しょうにゅうどうが　あるんだって"
-	done
+	text_far _Route20Swimmer2AfterBattleText
+	text_end
 
 Route20Swimmer3Text:
 	text_asm
@@ -137,18 +133,16 @@ Route20Swimmer3Text:
 	jp TextScriptEnd
 
 Route20Swimmer3BattleText:
-	text "なみまに　ぷかぷか　うかぶ"
-	line "<⋯>　あたしは　おさかな"
-	done
+	text_far _Route20Swimmer3BattleText
+	text_end
 
 Route20Swimmer3EndBattleText:
-	text "うー　まんぼう！"
-	prompt
+	text_far _Route20Swimmer3EndBattleText
+	text_end
 
 Route20Swimmer3AfterBattleText:
-	text "あなた　いっしょに"
-	line "<⋯>　ぷかぷか　しない？"
-	done
+	text_far _Route20Swimmer3AfterBattleText
+	text_end
 
 Route20Swimmer4Text:
 	text_asm
@@ -157,17 +151,16 @@ Route20Swimmer4Text:
 	jp TextScriptEnd
 
 Route20Swimmer4BattleText:
-	text "きみも　リゾートに　きてるの？"
-	done
+	text_far _Route20Swimmer4BattleText
+	text_end
 
 Route20Swimmer4EndBattleText:
-	text "てかげん　なしね"
-	prompt
+	text_far _Route20Swimmer4EndBattleText
+	text_end
 
 Route20Swimmer4AfterBattleText:
-	text "ふたごじまは　むかしは"
-	line "ふたつの　しま　だった　らしいね"
-	done
+	text_far _Route20Swimmer4AfterBattleText
+	text_end
 
 Route20Swimmer5Text:
 	text_asm
@@ -176,18 +169,16 @@ Route20Swimmer5Text:
 	jp TextScriptEnd
 
 Route20Swimmer5BattleText:
-	text "みよーッ！"
-	line "きたえ　あげた　この　からだ！"
-	done
+	text_far _Route20Swimmer5BattleText
+	text_end
 
 Route20Swimmer5EndBattleText:
-	text "ふにゃふにゃだ"
-	prompt
+	text_far _Route20Swimmer5EndBattleText
+	text_end
 
 Route20Swimmer5AfterBattleText:
-	text "じぶんの　からだ　より"
-	line "#を　きたえる　べきだった"
-	done
+	text_far _Route20Swimmer5AfterBattleText
+	text_end
 
 Route20Swimmer6Text:
 	text_asm
@@ -196,18 +187,16 @@ Route20Swimmer6Text:
 	jp TextScriptEnd
 
 Route20Swimmer6BattleText:
-	text "#に　のってる　なんて"
-	line "もしかして　およげない　とか？"
-	done
+	text_far _Route20Swimmer6BattleText
+	text_end
 
 Route20Swimmer6EndBattleText:
-	text "うー　ぶくぶく"
-	prompt
+	text_far _Route20Swimmer6EndBattleText
+	text_end
 
 Route20Swimmer6AfterBattleText:
-	text "#に　のって　いくのも"
-	line "たのしそうだなあ"
-	done
+	text_far _Route20Swimmer6AfterBattleText
+	text_end
 
 Route20CooltrainerMText:
 	text_asm
@@ -216,18 +205,16 @@ Route20CooltrainerMText:
 	jp TextScriptEnd
 
 Route20CooltrainerMBattleText:
-	text "とり　#に　つかまって"
-	line "ここまで　きたよ"
-	done
+	text_far _Route20CooltrainerMBattleText
+	text_end
 
 Route20CooltrainerMEndBattleText:
-	text "あ！　こまったな"
-	prompt
+	text_far _Route20CooltrainerMEndBattleText
+	text_end
 
 Route20CooltrainerMAfterBattleText:
-	text "とりが　へばちゃって　もどれないぞ"
-	line "<⋯>　どうしよう"
-	done
+	text_far _Route20CooltrainerMAfterBattleText
+	text_end
 
 Route20Swimmer7Text:
 	text_asm
@@ -236,19 +223,16 @@ Route20Swimmer7Text:
 	jp TextScriptEnd
 
 Route20Swimmer7BattleText:
-	text "かれに"
-	line "おっきな　しんじゅ　もらったわ！"
-	done
+	text_far _Route20Swimmer7BattleText
+	text_end
 
 Route20Swimmer7EndBattleText:
-	text "やーん！"
-	line "しんじゅ　いり　なのに<⋯>"
-	prompt
+	text_far _Route20Swimmer7EndBattleText
+	text_end
 
 Route20Swimmer7AfterBattleText:
-	text "パルシェン　もっと　そだてたら"
-	line "しんじゅも　おっきく　なるかしら"
-	done
+	text_far _Route20Swimmer7AfterBattleText
+	text_end
 
 Route20Swimmer8Text:
 	text_asm
@@ -257,20 +241,16 @@ Route20Swimmer8Text:
 	jp TextScriptEnd
 
 Route20Swimmer8BattleText:
-	text "グレン　じま　から"
-	line "およいで　きたけど<⋯>　きついわ！"
-	done
+	text_far _Route20Swimmer8BattleText
+	text_end
 
 Route20Swimmer8EndBattleText:
-	text "がっかり"
-	prompt
+	text_far _Route20Swimmer8EndBattleText
+	text_end
 
 Route20Swimmer8AfterBattleText:
-	text "グレン　じまの"
-	line "だれも　すんでない　おやしき"
-	cont "いつからか　#が　すみついて"
-	cont "#　やしきと　よばれてる"
-	done
+	text_far _Route20Swimmer8AfterBattleText
+	text_end
 
 Route20Swimmer9Text:
 	text_asm
@@ -279,20 +259,17 @@ Route20Swimmer9Text:
 	jp TextScriptEnd
 
 Route20Swimmer9BattleText:
-	text "にしに　ある　グレン　じまは"
-	line "#　けんきゅうの　しま！"
-	cont "あそこで　パパも　はたらいてるわ"
-	done
+	text_far _Route20Swimmer9BattleText
+	text_end
 
 Route20Swimmer9EndBattleText:
-	text "まってよ　もう！"
-	prompt
+	text_far _Route20Swimmer9EndBattleText
+	text_end
 
 Route20Swimmer9AfterBattleText:
-	text "グレンは　かざんの　ふんかで"
-	line "もりあがって　できたって　きいたわ"
-	done
+	text_far _Route20Swimmer9AfterBattleText
+	text_end
 
 Route20SeafoamIslandsSignText:
-	text "ふたごじま"
-	done
+	text_far _Route20SeafoamIslandsSignText
+	text_end

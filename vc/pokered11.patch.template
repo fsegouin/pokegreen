@@ -193,7 +193,7 @@ Type = 20
 [Change_MSG@Change_link_closed_inactivity_message]
 Mode = 1
 Address = {HEX @+1}
-Fixcode = {PATCH_ +1 17}
+Fixcode = {PATCH_ +1 20}
 
 ;D8 E5 C5 F5 AF EA DE CC 21
 ;at D8

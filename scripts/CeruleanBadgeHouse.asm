@@ -66,27 +66,16 @@ CeruleanBadgeHouseMiddleAgedManText:
 	db -1 ; end
 
 .Text:
-	text "うでが　あがった"
-	line "#<TRAINER>だけが　もらえる"
-	cont "#　バッジ"
-
-	para "あなたも　いくつか　もってるね"
-
-	para "その　バッジには"
-	line "すごい　ひみつが　あるのです"
-	prompt
+	text_far _CeruleanBadgeHouseMiddleAgedManText
+	text_end
 
 .WhichBadgeText:
-	text "では<⋯>"
-
-	para "#　バッジ　８つの　ひみつ"
-	line "どれに　ついて　はなし　ましょう？"
-	done
+	text_far _CeruleanBadgeHouseMiddleAgedManWhichBadgeText
+	text_end
 
 .VisitAnyTimeText:
-	text "はなしを　ききたく　なったら"
-	line "また　いらっしゃい"
-	done
+	text_far _CeruleanBadgeHouseMiddleAgedManVisitAnyTimeText
+	text_end
 
 CeruleanBadgeHouseBadgeTextPointers:
 	table_width 2
@@ -101,74 +90,33 @@ CeruleanBadgeHouseBadgeTextPointers:
 	assert_table_length NUM_BADGES
 
 CeruleanBadgeHouseBoulderBadgeText:
-	text "すべての"
-	line "#の　こうげき　りょくが"
-	cont "すこし　たかく　なります"
-
-	para "それから　フラッシュの　わざは"
-	line "たたかって　いない　ときでも"
-	cont "つかえるように　なります"
-	prompt
+	text_far _CeruleanBadgeHouseBoulderBadgeText
+	text_end
 
 CeruleanBadgeHouseCascadeBadgeText:
-	text "レベル３０までの　#は"
-	line "おとなしく　いうことを　ききます"
-
-	para "それいじょう　レベルが　たかいと"
-	line "うまく　あつかえません"
-
-	para "それから　いあいぎりの　わざは"
-	line "たたかって　いない　ときでも"
-	cont "つかえるように　なります"
-	prompt
+	text_far _CeruleanBadgeHouseCascadeBadgeText
+	text_end
 
 CeruleanBadgeHouseThunderBadgeText:
-	text "すべての"
-	line "#の　すばやさが"
-	cont "すこし　たかく　なります"
-
-	para "それから　そらをとぶ　わざは"
-	line "たたかって　いない　ときでも"
-	cont "つかえるように　なります"
-	prompt
+	text_far _CeruleanBadgeHouseThunderBadgeText
+	text_end
 
 CeruleanBadgeHouseRainbowBadgeText:
-	text "レベル５０までの　#は"
-	line "おとなしく　いうことを　ききます"
-
-	para "それいじょう　レベルが　たかいと"
-	line "うまく　あつかえません"
-
-	para "それから　かいりきの　わざは"
-	line "たたかって　いない　ときでも"
-	cont "つかえるように　なります"
-	prompt
+	text_far _CeruleanBadgeHouseRainbowBadgeText
+	text_end
 
 CeruleanBadgeHouseSoulBadgeText:
-	text "すべての"
-	line "#の　ぼうぎょ　りょくが"
-	cont "すこし　たかく　なります"
-
-	para "それから　なみのりの　わざは"
-	line "たたかって　いない　ときでも"
-	cont "つかえるように　なります"
-	prompt
+	text_far _CeruleanBadgeHouseSoulBadgeText
+	text_end
 
 CeruleanBadgeHouseMarshBadgeText:
-	text "レベル７０までの　#は"
-	line "おとなしく　いうことを　ききます"
-
-	para "それいじょう　レベルが　たかいと"
-	line "うまく　あつかえません"
-	prompt
+	text_far _CeruleanBadgeHouseMarshBadgeText
+	text_end
 
 CeruleanBadgeHouseVolcanoBadgeText:
-	text "すべての"
-	line "#の　とくしゅ　のうりょくが"
-	cont "すこし　たかく　なります"
-	prompt
+	text_far _CeruleanBadgeHouseVolcanoBadgeText
+	text_end
 
 CeruleanBadgeHouseEarthBadgeText:
-	text "すべての　#は"
-	line "おとなしく　いうことを　ききます"
-	prompt
+	text_far _CeruleanBadgeHouseEarthBadgeText
+	text_end

@@ -131,12 +131,8 @@ VermilionCity_TextPointers:
 	dw_const VermilionCityHarborSignText,         TEXT_VERMILIONCITY_HARBOR_SIGN
 
 VermilionCityBeautyText:
-	text "わたし　スポーツの　あとは"
-	line "あせで　ベトベター！"
-
-	para "<⋯>しってる？　ベトベターって"
-	line "うみの　ヘドロから　うまれたの"
-	done
+	text_far _VermilionCityBeautyText
+	text_end
 
 VermilionCityGambler1Text:
 	text_asm
@@ -152,18 +148,12 @@ VermilionCityGambler1Text:
 	jp TextScriptEnd
 
 .DidYouSeeText:
-	text "みたかね！　いま　みなとに"
-	line "サント·アンヌごう　という"
-	cont "ふねが　きとるぞ！"
-	done
+	text_far _VermilionCityGambler1DidYouSeeText
+	text_end
 
 .SSAnneDepartedText:
-	text "おお！　サント·アンヌごう"
-	line "しゅっぱつ　して　いったか！"
-
-	para "つぎに　クチバに　くる　のは"
-	line "らいねんの　いまごろ　じゃな<⋯>"
-	done
+	text_far _VermilionCityGambler1SSAnneDepartedText
+	text_end
 
 VermilionCitySailor1Text:
 	text_asm
@@ -208,50 +198,31 @@ VermilionCitySailor1Text:
 	db -1 ; end
 
 .WelcomeToSSAnneText:
-	text "ようこそ　サント·アンヌ　ごうへ！"
-	done
+	text_far _VermilionCitySailor1WelcomeToSSAnneText
+	text_end
 
 .DoYouHaveATicketText:
-	text "ようこそ　サント·アンヌ　ごうへ！"
-
-	para "ちょっと　まって！"
-	line "おきゃくさん　チケットは？"
-	prompt
+	text_far _VermilionCitySailor1DoYouHaveATicketText
+	text_end
 
 .FlashedTicketText:
-	text "<PLAYER>は　せんいんに"
-	line "ふねのチケットを　みせた！"
-
-	para "はい！　けっこう　です！"
-	line "ようこそ　サント·アンヌ　ごうへ！"
-	done
+	text_far _VermilionCitySailor1FlashedTicketText
+	text_end
 
 .YouNeedATicketText:
-	text "<PLAYER>は　せんいんに"
-	line "チケットを　みせようとした<⋯>"
-	cont "チケットが<⋯>　ない<⋯>！"
-
-	para "<⋯>もうしわけ　ありません！"
-
-	para "はいれる　のは"
-	line "チケットの　ある　かた　だけです"
-	done
+	text_far _VermilionCitySailor1YouNeedATicketText
+	text_end
 
 .ShipSetSailText:
-	text "ふねは　しゅっこうしました"
-	done
+	text_far _VermilionCitySailor1ShipSetSailText
+	text_end
 
 VermilionCityGambler2Text:
-	text "わし　じぬし！"
-	line "この　しかくの　ばしょ"
-	cont "ぜーんぶ　わしの　とち！"
-
-	para "ここに　ビル　たてようと　おもって"
-	line "#に　じならし　させとる！"
-	done
+	text_far _VermilionCityGambler2Text
+	text_end
 
 VermilionCityMachopText:
-	text "ワンリキー『ごおーっ　ごごごー@"
+	text_far _VermilionCityMachopText
 	text_asm
 	ld a, MACHOP
 	call PlayCry
@@ -260,50 +231,29 @@ VermilionCityMachopText:
 	ret
 
 .StompingTheLandFlatText:
-	text_start
-
-	para "ワンリキーは　うなりながら"
-	line "じめんを　ならしている！"
-	done
+	text_far _VermilionCityMachopStompingTheLandFlatText
+	text_end
 
 VermilionCitySailor2Text:
-	text "サント·アンヌごうは"
-	line "ゆうめいな　ごうか　きゃくせん！"
-
-	para "１ねんに　１ど　だけ"
-	line "クチバこう　に　とまるんだ！"
-	done
+	text_far _VermilionCitySailor2Text
+	text_end
 
 VermilionCitySignText:
-	text "ここは　クチバ　シティ"
-	line "クチバは　オレンジ　ゆうやけのいろ"
-	done
+	text_far _VermilionCitySignText
+	text_end
 
 VermilionCityNoticeSignText:
-	text "<⋯>　おしらせの　チラシだ！"
-
-	para "さいきん<⋯>　１２ばん　どうろに"
-	line "いねむり　#が　しゅつぼつ"
-	cont "とおれない　ことが　あります！"
-
-	para "そういう　とき　シオン　タウンへ"
-	line "いく　かたは　いわやま　トンネルを"
-	cont "とおって　ください！"
-
-	para "<⋯>　クチバ　けいさつ　より"
-	done
+	text_far _VermilionCityNoticeSignText
+	text_end
 
 VermilionCityPokemonFanClubSignText:
-	text "こちら　#　だいすき　クラブ"
-	line "#ずき　だれでも　かんげい！"
-	done
+	text_far _VermilionCityPokemonFanClubSignText
+	text_end
 
 VermilionCityGymSignText:
-	text "クチバ　シティ　#　ジム"
-	line "リーダー　マチス"
-	cont "イナズマ　アメリカン！"
-	done
+	text_far _VermilionCityGymSignText
+	text_end
 
 VermilionCityHarborSignText:
-	text "クチバ　みなと　いりぐち"
-	done
+	text_far _VermilionCityHarborSignText
+	text_end

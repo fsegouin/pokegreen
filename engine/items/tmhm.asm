@@ -22,9 +22,5 @@ CheckIfMoveIsKnown:
 	ret
 
 AlreadyKnowsText:
-	text_ram wNameBuffer
-	text "は　すでに"
-	line "@"
-	text_ram wStringBuffer
-	text "を　おぼえています"
-	prompt
+	text_far _AlreadyKnowsText
+	text_end

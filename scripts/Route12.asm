@@ -89,22 +89,16 @@ Route12_TextPointers:
 	db -1 ; end
 
 Route12SnorlaxText:
-	text "#が　とても"
-	line "きもち　よさそうに　ねてます"
-	done
+	text_far _Route12SnorlaxText
+	text_end
 
 Route12SnorlaxWokeUpText:
-	text "カビゴンが　めを　さました！"
-
-	para "カビゴンは"
-	line "ねぼけて　おそってきた！"
-	done
+	text_far _Route12SnorlaxWokeUpText
+	text_end
 
 Route12SnorlaxCalmedDownText:
-	text "カビゴンは　おとなしく　なった"
-	line "おおきな　あくびを　すると<⋯>"
-	cont "やまおくへ　さって　いった！"
-	done
+	text_far _Route12SnorlaxCalmedDownText
+	text_end
 
 Route12Fisher1Text:
 	text_asm
@@ -113,19 +107,16 @@ Route12Fisher1Text:
 	jp TextScriptEnd
 
 Route12Fisher1BattleText:
-	text "おっ　おーッ！"
-	line "ひいてる　ひいてる！"
-	done
+	text_far _Route12Fisher1BattleText
+	text_end
 
 Route12Fisher1EndBattleText:
-	text "ちッ！"
-	line "げどう　だったか"
-	prompt
+	text_far _Route12Fisher1EndBattleText
+	text_end
 
 Route12Fisher1AfterBattleText:
-	text "まって　くれ！"
-	line "つりいとが　こんがらがった！"
-	done
+	text_far _Route12Fisher1AfterBattleText
+	text_end
 
 Route12Fisher2Text:
 	text_asm
@@ -134,20 +125,16 @@ Route12Fisher2Text:
 	jp TextScriptEnd
 
 Route12Fisher2BattleText:
-	text "<⋯>　あわてるな！"
-	line "まつ　ことも　また！"
-	cont "つりの　たのしみ　である"
-	done
+	text_far _Route12Fisher2BattleText
+	text_end
 
 Route12Fisher2EndBattleText:
-	text "おっと<⋯>！"
-	line "ちょっと　まって　くれ"
-	prompt
+	text_far _Route12Fisher2EndBattleText
+	text_end
 
 Route12Fisher2AfterBattleText:
-	text "いい　つりざおを　つかえば"
-	line "いい　#が　つれるんだが<⋯>"
-	done
+	text_far _Route12Fisher2AfterBattleText
+	text_end
 
 Route12CooltrainerMText:
 	text_asm
@@ -156,19 +143,16 @@ Route12CooltrainerMText:
 	jp TextScriptEnd
 
 Route12CooltrainerMBattleText:
-	text "つきのいし　さがしてるんだ　けど"
-	line "きみ　もって　ない？"
-	done
+	text_far _Route12CooltrainerMBattleText
+	text_end
 
 Route12CooltrainerMEndBattleText:
-	text "ありゃりゃ<⋯>！"
-	prompt
+	text_far _Route12CooltrainerMEndBattleText
+	text_end
 
 Route12CooltrainerMAfterBattleText:
-	text "つきのいしが　あれば"
-	line "#が　しんか　して"
-	cont "ぼく　かってた　かも　しれないよ"
-	done
+	text_far _Route12CooltrainerMAfterBattleText
+	text_end
 
 Route12SuperNerdText:
 	text_asm
@@ -177,19 +161,16 @@ Route12SuperNerdText:
 	jp TextScriptEnd
 
 Route12SuperNerdBattleText:
-	text "ぼくの　せんもん　でんき　だから"
-	line "うみ　#は　くわしく　ないよ"
-	done
+	text_far _Route12SuperNerdBattleText
+	text_end
 
 Route12SuperNerdEndBattleText:
-	text "ふにゃ　ふにゃ<⋯>"
-	prompt
+	text_far _Route12SuperNerdEndBattleText
+	text_end
 
 Route12SuperNerdAfterBattleText:
-	text "うーん<⋯>　たしか　みずは"
-	line "でんきを　よく　とおす　から"
-	cont "わざが　きく　はず　だよね<⋯>"
-	done
+	text_far _Route12SuperNerdAfterBattleText
+	text_end
 
 Route12Fisher3Text:
 	text_asm
@@ -198,19 +179,16 @@ Route12Fisher3Text:
 	jp TextScriptEnd
 
 Route12Fisher3BattleText:
-	text "おうッ！　つり　バカ"
-	line "#　バカに　であう！"
-	done
+	text_far _Route12Fisher3BattleText
+	text_end
 
 Route12Fisher3EndBattleText:
-	text "さすが　つよい！"
-	prompt
+	text_far _Route12Fisher3EndBattleText
+	text_end
 
 Route12Fisher3AfterBattleText:
-	text "すき　こそ"
-	line "ものの　じょうず　なれ<⋯>　だな！"
-	cont "ぼくも　つり　なら　まけないぞ！"
-	done
+	text_far _Route12Fisher3AfterBattleText
+	text_end
 
 Route12Fisher4Text:
 	text_asm
@@ -219,20 +197,16 @@ Route12Fisher4Text:
 	jp TextScriptEnd
 
 Route12Fisher4BattleText:
-	text "つり　ばっかり　して　ないで"
-	line "もっと　しごとも　できれば"
-	cont "さいこう　なんだが<⋯>"
-	done
+	text_far _Route12Fisher4BattleText
+	text_end
 
 Route12Fisher4EndBattleText:
-	text "なかなか<⋯>"
-	line "うまく　いかん　もの　じゃ"
-	prompt
+	text_far _Route12Fisher4EndBattleText
+	text_end
 
 Route12Fisher4AfterBattleText:
-	text "ははは<⋯>　だいじょうぶ！"
-	line "まけた　くらいで　はらは　たてんよ"
-	done
+	text_far _Route12Fisher4AfterBattleText
+	text_end
 
 Route12Fisher5Text:
 	text_asm
@@ -241,26 +215,21 @@ Route12Fisher5Text:
 	jp TextScriptEnd
 
 Route12Fisher5BattleText:
-	text "<⋯>　なにが　つれるかって？"
-	line "そりゃ　つって　みなけりゃ"
-	cont "わからんよ！"
-	done
+	text_far _Route12Fisher5BattleText
+	text_end
 
 Route12Fisher5EndBattleText:
-	text "しくじったな"
-	prompt
+	text_far _Route12Fisher5EndBattleText
+	text_end
 
 Route12Fisher5AfterBattleText:
-	text "ああ　コイキング<⋯>　ね"
-	line "よく　つれる　けど"
-	cont "よわすぎるんだよなあ<⋯>"
-	done
+	text_far _Route12Fisher5AfterBattleText
+	text_end
 
 Route12SignText:
-	text "ここは　１２ばん　どうろ"
-	line "きた　<⋯>　シオン　タウン"
-	done
+	text_far _Route12SignText
+	text_end
 
 Route12SportFishingSignText:
-	text "ここは　つりの　めいしょ"
-	done
+	text_far _Route12SportFishingSignText
+	text_end

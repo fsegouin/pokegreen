@@ -67,11 +67,8 @@ PokemonTower5F_TextPointers:
 	db -1 ; end
 
 PokemonTower5FChanneler1Text:
-	text "さあ　こっちへ　きなさい！"
-	line "ここには　けっかいを　はってある"
-
-	para "やすんで　いくが　よい！"
-	done
+	text_far _PokemonTower5FChanneler1Text
+	text_end
 
 PokemonTower5FChanneler2Text:
 	text_asm
@@ -80,18 +77,16 @@ PokemonTower5FChanneler2Text:
 	jp TextScriptEnd
 
 PokemonTower5FChanneler2BattleText:
-	text "<⋯>　タマ<⋯>　シ<⋯>　イ"
-	line "<⋯>　ヨ<⋯>　コセッ！"
-	done
+	text_far _PokemonTower5FChanneler2BattleText
+	text_end
 
 PokemonTower5FChanneler2EndBattleText:
-	text "ハア　ハア<⋯>！"
-	prompt
+	text_far _PokemonTower5FChanneler2EndBattleText
+	text_end
 
 PokemonTower5FChanneler2AfterBattleText:
-	text "わたしは<⋯>"
-	line "とり　つかれて　おったか"
-	done
+	text_far _PokemonTower5FChanneler2AfterBattleText
+	text_end
 
 PokemonTower5FChanneler3Text:
 	text_asm
@@ -100,18 +95,16 @@ PokemonTower5FChanneler3Text:
 	jp TextScriptEnd
 
 PokemonTower5FChanneler3BattleText:
-	text "オ<⋯>　マ<⋯>　エモ<⋯>"
-	line "<⋯>　ナカ<⋯>マニッ！"
-	done
+	text_far _PokemonTower5FChanneler3BattleText
+	text_end
 
 PokemonTower5FChanneler3EndBattleText:
-	text "なんとした　ことじゃ"
-	prompt
+	text_far _PokemonTower5FChanneler3EndBattleText
+	text_end
 
 PokemonTower5FChanneler3AfterBattleText:
-	text "とり　つかれるとは"
-	line "わしも　まだまだ<⋯>"
-	done
+	text_far _PokemonTower5FChanneler3AfterBattleText
+	text_end
 
 PokemonTower5FChanneler4Text:
 	text_asm
@@ -120,18 +113,16 @@ PokemonTower5FChanneler4Text:
 	jp TextScriptEnd
 
 PokemonTower5FChanneler4BattleText:
-	text "<⋯>　ぞ<⋯>　ゾゾ<⋯>"
-	line "<⋯>　ンビーッ<⋯>！"
-	done
+	text_far _PokemonTower5FChanneler4BattleText
+	text_end
 
 PokemonTower5FChanneler4EndBattleText:
-	text "<⋯>ゾ　ぞぞ？"
-	prompt
+	text_far _PokemonTower5FChanneler4EndBattleText
+	text_end
 
 PokemonTower5FChanneler4AfterBattleText:
-	text "うう"
-	line "しょうきに　もどった！"
-	done
+	text_far _PokemonTower5FChanneler4AfterBattleText
+	text_end
 
 PokemonTower5FChanneler5Text:
 	text_asm
@@ -140,23 +131,17 @@ PokemonTower5FChanneler5Text:
 	jp TextScriptEnd
 
 PokemonTower5FChanneler5BattleText:
-	text "<⋯>　ド<⋯>　ギャ"
-	line "<⋯>　ギ<⋯>　ギャ<⋯>ーン！"
-	done
+	text_far _PokemonTower5FChanneler5BattleText
+	text_end
 
 PokemonTower5FChanneler5EndBattleText:
-	text "ぶるぶる<⋯>"
-	prompt
+	text_far _PokemonTower5FChanneler5EndBattleText
+	text_end
 
 PokemonTower5FChanneler5AfterBattleText:
-	text "やまおくで　しゅぎょう　したのに"
-	line "<⋯>　なさけない"
-	done
+	text_far _PokemonTower5FChanneler5AfterBattleText
+	text_end
 
 PokemonTower5FPurifiedZoneText:
-	text "せいなる　いのりに　まもられた"
-	line "けっかいへ　はいった！"
-
-	para "<PLAYER>と　#は"
-	line "ひと　やすみして　げんきに　なった！"
-	done
+	text_far _PokemonTower5FPurifiedZoneText
+	text_end

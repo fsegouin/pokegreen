@@ -3,5 +3,5 @@ PrintNewBikeText:
 	tx_pre_jump NewBicycleText
 
 NewBicycleText::
-	text "ピッカピカの　じてんしゃだ！"
-	done
+	text_far _NewBicycleText
+	text_end

@@ -33,20 +33,16 @@ PokemonTower3FChanneler1Text:
 	jp TextScriptEnd
 
 PokemonTower3FChanneler1BattleText:
-	text "<⋯>　<⋯>　ギ<⋯>"
-	line "<⋯>　グググッ<⋯>！"
-	done
+	text_far _PokemonTower3FChanneler1BattleText
+	text_end
 
 PokemonTower3FChanneler1EndBattleText:
-	text "むう<⋯>！"
-	line "たすかった！"
-	prompt
+	text_far _PokemonTower3FChanneler1EndBattleText
+	text_end
 
 PokemonTower3FChanneler1AfterBattleText:
-	text "シルフ　スコープなる　マシンなら"
-	line "ゆうれい　#の"
-	cont "しょうたいを　みやぶる　というが<⋯>"
-	done
+	text_far _PokemonTower3FChanneler1AfterBattleText
+	text_end
 
 PokemonTower3FChanneler2Text:
 	text_asm
@@ -55,19 +51,16 @@ PokemonTower3FChanneler2Text:
 	jp TextScriptEnd
 
 PokemonTower3FChanneler2BattleText:
-	text "<⋯>　<⋯>　<⋯>"
-	line "<⋯>　ケケーッ！"
-	done
+	text_far _PokemonTower3FChanneler2BattleText
+	text_end
 
 PokemonTower3FChanneler2EndBattleText:
-	text "<⋯>あれ？"
-	line "わしは　なに　してたのじゃ"
-	prompt
+	text_far _PokemonTower3FChanneler2EndBattleText
+	text_end
 
 PokemonTower3FChanneler2AfterBattleText:
-	text "すまぬ！　あくりょうが"
-	line "のりうつって　あばれてるのじゃ！"
-	done
+	text_far _PokemonTower3FChanneler2AfterBattleText
+	text_end
 
 PokemonTower3FChanneler3Text:
 	text_asm
@@ -76,16 +69,13 @@ PokemonTower3FChanneler3Text:
 	jp TextScriptEnd
 
 PokemonTower3FChanneler3BattleText:
-	text "ええい　あくりょうめ！"
-	line "<⋯>うわっ！　ヘゲ<⋯>ケケーッ！"
-	done
+	text_far _PokemonTower3FChanneler3BattleText
+	text_end
 
 PokemonTower3FChanneler3EndBattleText:
-	text "ふう！<⋯>"
-	line "<⋯>あくりょうは　にげたか"
-	prompt
+	text_far _PokemonTower3FChanneler3EndBattleText
+	text_end
 
 PokemonTower3FChanneler3AfterBattleText:
-	text "く！　うえに　いる　なかまも"
-	line "あくりょうに　おそわれた　ようだ！"
-	done
+	text_far _PokemonTower3FChanneler3AfterBattleText
+	text_end

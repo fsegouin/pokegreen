@@ -193,7 +193,7 @@ EraseMenuCursor::
 	ld l, a
 	ld a, [wMenuCursorLocation + 1]
 	ld h, a
-	ld [hl], '　'
+	ld [hl], ' '
 	ret
 
 ; This toggles a blinking down arrow at hl on and off after a delay has passed.
@@ -219,7 +219,7 @@ HandleDownArrowBlinkTiming::
 	dec a
 	ldh [hDownArrowBlinkCount2], a
 	ret nz
-	ld a, '　'
+	ld a, ' '
 	ld [hl], a
 	ld a, $ff
 	ldh [hDownArrowBlinkCount1], a

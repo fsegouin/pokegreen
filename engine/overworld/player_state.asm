@@ -243,10 +243,10 @@ PrintSafariZoneSteps::
 	jp PrintNumber
 
 SafariSteps:
-	db "／５００@"
+	db "/500@"
 
 SafariBallText:
-	db "ボール　　　こ@"
+	db "BALL   @" ; ボール　　　こ
 
 GetTileAndCoordsInFrontOfPlayer:
 	call GetPredefRegisters

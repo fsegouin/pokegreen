@@ -102,18 +102,16 @@ VictoryRoad3FCooltrainerM1Text:
 	jp TextScriptEnd
 
 VictoryRoad3FCooltrainerM1BattleText:
-	text "やたらと　つよい　こどもが　いると"
-	line "ウワサは　きいて　いるよ"
-	done
+	text_far _VictoryRoad3FCooltrainerM1BattleText
+	text_end
 
 VictoryRoad3FCooltrainerM1EndBattleText:
-	text "たいした　やつだ"
-	prompt
+	text_far _VictoryRoad3FCooltrainerM1EndBattleText
+	text_end
 
 VictoryRoad3FCooltrainerM1AfterBattleText:
-	text "ロケットだんの　サカキを"
-	line "たおしたのは　<⋯>　きみか！"
-	done
+	text_far _VictoryRoad3FCooltrainerM1AfterBattleText
+	text_end
 
 VictoryRoad3FCooltrainerF1Text:
 	text_asm
@@ -122,18 +120,16 @@ VictoryRoad3FCooltrainerF1Text:
 	jp TextScriptEnd
 
 VictoryRoad3FCooltrainerF1BattleText:
-	text "うえには　うえが　いるって"
-	line "おしえて　あげます！"
-	done
+	text_far _VictoryRoad3FCooltrainerF1BattleText
+	text_end
 
 VictoryRoad3FCooltrainerF1EndBattleText:
-	text "<⋯>　くやしい！"
-	prompt
+	text_far _VictoryRoad3FCooltrainerF1EndBattleText
+	text_end
 
 VictoryRoad3FCooltrainerF1AfterBattleText:
-	text "あなた　わたしより　つよいわ！"
-	line "うえには　うえが　いるって　ことか"
-	done
+	text_far _VictoryRoad3FCooltrainerF1AfterBattleText
+	text_end
 
 VictoryRoad3FCooltrainerM2Text:
 	text_asm
@@ -142,19 +138,16 @@ VictoryRoad3FCooltrainerM2Text:
 	jp TextScriptEnd
 
 VictoryRoad3FCooltrainerM2BattleText:
-	text "えらばれた　もの　だけが"
-	line "ここを　ぬけられるのだ！"
-	done
+	text_far _VictoryRoad3FCooltrainerM2BattleText
+	text_end
 
 VictoryRoad3FCooltrainerM2EndBattleText:
-	text "まさかの　はいぼくだ"
-	prompt
+	text_far _VictoryRoad3FCooltrainerM2EndBattleText
+	text_end
 
 VictoryRoad3FCooltrainerM2AfterBattleText:
-	text "ここの　<TRAINER>も　みんな"
-	line "#　リーグを　めざしている"
-	cont "ゆだん　しない　ほうが　いいぜ！"
-	done
+	text_far _VictoryRoad3FCooltrainerM2AfterBattleText
+	text_end
 
 VictoryRoad3FCooltrainerF2Text:
 	text_asm
@@ -163,15 +156,13 @@ VictoryRoad3FCooltrainerF2Text:
 	jp TextScriptEnd
 
 VictoryRoad3FCooltrainerF2BattleText:
-	text "つよい　あいてを　もとめるのは"
-	line "<TRAINER>の　しゅくめいよ！"
-	done
+	text_far _VictoryRoad3FCooltrainerF2BattleText
+	text_end
 
 VictoryRoad3FCooltrainerF2EndBattleText:
-	text "ああッ　つよい！"
-	prompt
+	text_far _VictoryRoad3FCooltrainerF2EndBattleText
+	text_end
 
 VictoryRoad3FCooltrainerF2AfterBattleText:
-	text "きびしい　たたかいを　つづけて"
-	line "ほんとうの　つよさが　みに　つくわ"
-	done
+	text_far _VictoryRoad3FCooltrainerF2AfterBattleText
+	text_end

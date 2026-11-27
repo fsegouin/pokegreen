@@ -16,15 +16,9 @@ CeladonPokecenterNurseText:
 	script_pokecenter_nurse
 
 CeladonPokecenterGentlemanText:
-	text "#のふえで　ねてる　#が"
-	line "とび　おきるのは"
-
-	para "ひとには　きこえない"
-	line "とくべつな　おとも　でてる　からだよ"
-	done
+	text_far _CeladonPokecenterGentlemanText
+	text_end
 
 CeladonPokecenterBeautyText:
-	text "セキチク　シティから　きたんだけど"
-	line "サイクリング　ロード"
-	cont "のぼりざか　だから　つかれちゃった！"
-	done
+	text_far _CeladonPokecenterBeautyText
+	text_end

@@ -13,44 +13,28 @@ SSAnneKitchen_TextPointers:
 	dw_const SSAnneKitchenCook7Text, TEXT_SSANNEKITCHEN_COOK7
 
 SSAnneKitchenCook1Text:
-	text "ほら！"
-	line "そこの　きみ　じゃまだよ！"
-	cont "どいた　どいた！"
-	done
+	text_far _SSAnneKitchenCook1Text
+	text_end
 
 SSAnneKitchenCook2Text:
-	text "ゴミばこに　へんなボールが"
-	line "すてて　あったけど　なんだろう？"
-	done
+	text_far _SSAnneKitchenCook2Text
+	text_end
 
 SSAnneKitchenCook3Text:
-	text "いそがしくって　めが　まわる！"
-	line "たのむ　から　あっち　いってくれ！"
-	done
+	text_far _SSAnneKitchenCook3Text
+	text_end
 
 SSAnneKitchenCook4Text:
-	text "せっせ　せっせ<⋯>"
-
-	para "おれは　まいにち"
-	line "イモの　かわむきだ！"
-	cont "せっせ　せっせ<⋯>"
-	done
+	text_far _SSAnneKitchenCook4Text
+	text_end
 
 SSAnneKitchenCook5Text:
-	text "そういえば　くいしんぼうの"
-	line "カビゴン　しってる？"
-
-	para "あんなに　よく　たべて　よく　ねる"
-	line "#は　ほかに　いないよ！"
-	done
+	text_far _SSAnneKitchenCook5Text
+	text_end
 
 SSAnneKitchenCook6Text:
-	text "しくしく　しくしく<⋯>"
-
-	para "おれは　まいにち"
-	line "タマネギの　かわむきだー"
-	cont "しくしく　しくしく<⋯>"
-	done
+	text_far _SSAnneKitchenCook6Text
+	text_end
 
 SSAnneKitchenCook7Text:
 	text_asm
@@ -73,29 +57,17 @@ SSAnneKitchenCook7Text:
 	jp TextScriptEnd
 
 .MainCourseIsText:
-	text "おっほん！"
-	line "わたしが　ここの　シェフです！"
-
-	para "きょうの　メイン　ディッシュは"
-	prompt
+	text_far _SSAnneKitchenCook7MainCourseIsText
+	text_end
 
 .SalmonDuSaladText:
-	text "したびらめの　ムニエル！"
-
-	para "しかし　おきゃくさんに"
-	line "また　さかな？　と　いわれそうだ"
-	done
+	text_far _SSAnneKitchenCook7SalmonDuSaladText
+	text_end
 
 .EelsAuBarbecueText:
-	text "さんまの　しおやき！"
-
-	para "<⋯>じゃ　おきゃく　さんに"
-	line "おこられるか？"
-	done
+	text_far _SSAnneKitchenCook7EelsAuBarbecueText
+	text_end
 
 .PrimeBeefSteakText:
-	text "ぎゅう　フィレの　ステーキ！"
-
-	para "でも　ざいりょう"
-	line "にんずう　ぶん　あったかな？"
-	done
+	text_far _SSAnneKitchenCook7PrimeBeefSteakText
+	text_end

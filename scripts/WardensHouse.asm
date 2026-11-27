@@ -57,77 +57,39 @@ WardensHouseWardenText:
 	jp TextScriptEnd
 
 .Gibberish1Text:
-	text "えんちょう『ふぁいへんひゃ"
-	line "ふへほ　はんひ"
-
-	para "ひへは　ほはへへ　ひほうはッ！"
-	line "はッ　はふへへ　ふへ！"
-	done
+	text_far _WardensHouseWardenGibberish1Text
+	text_end
 
 .Gibberish2Text:
-	text "よほひふ　はほひまふは！"
-	line "はふは　はふぁりほーんひゃ！"
-	done
+	text_far _WardensHouseWardenGibberish2Text
+	text_end
 
 .Gibberish3Text:
-	text "はひ？"
-	line "ほは　ほうは<⋯>"
-	cont "ひひ　ほはへには　はのはんはッ！"
-	done
+	text_far _WardensHouseWardenGibberish3Text
+	text_end
 
 .GaveTheGoldTeethText:
-	text "えんちょうは　<PLAYER>から"
-	line "きんのいればを　もらった！@"
+	text_far _WardensHouseWardenGaveTheGoldTeethText
 	sound_get_item_1
-	text_start
-
-	para "もらった　いればを"
-	line "いそいで　くちに　はめた！"
-	prompt
+	text_far _WardensHouseWardenTeethPoppedInHisTeethText
+	text_end
 
 .ThanksText:
-	text "えんちょう『すんまへん！"
-	cont "ほんま　たすかったわあ！"
-	cont "だれに　なに　いうても"
-	cont "ぜんぜん　つうじへんし"
-
-	para "はずかしゅうて　じむしょも"
-	line "かお　だせへん　かったんや"
-	cont "そや　ぼうず！"
-	cont "あんがとな"
-	cont "おれいに　ええもん　やるわ！"
-	prompt
+	text_far _WardensHouseWardenThanksText
+	text_end
 
 .ReceivedHM04Text:
-	text "<PLAYER>は　えんちょうから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text_far _WardensHouseWardenReceivedHM04Text
 	sound_get_item_1
 	text_end
 
 .HM04ExplanationText:
-	text "えんちょう『ひでんマシン０４の"
-	line "なかみは　かいりき　やで！"
-
-	para "#が"
-	line "ちから　もちに　なってな"
-	cont "たたかわん　ときは"
-	cont "いわを　おすように　なるで！"
-
-	para "そや<⋯>　それから！"
-	line "サファリ　ゾーンで"
-	cont "トレジャー　ハウスは　みつけたか？"
-	cont "ひでんマシンが　もらえるで！"
-
-	para "めったに　てに　はいらん"
-	line "なみのり　なんやで！"
-	done
+	text_far _WardensHouseWardenHM04ExplanationText
+	text_end
 
 .HM04NoRoomText:
-	text "なんや　にもつ"
-	line "いっぱいやんけ！"
-	done
+	text_far _WardensHouseWardenHM04NoRoomText
+	text_end
 
 WardensHouseDisplayText:
 	text_asm
@@ -141,11 +103,9 @@ WardensHouseDisplayText:
 	jp TextScriptEnd
 
 .PhotosAndFossilsText:
-	text "#の　カセキやら"
-	line "しゃしんが　かざって　ある！"
-	done
+	text_far _WardensHouseDisplayPhotosAndFossilsText
+	text_end
 
 .MerchandiseText:
-	text "ふるい　#　グッズが"
-	line "かざって　ある！"
-	done
+	text_far _WardensHouseDisplayMerchandiseText
+	text_end

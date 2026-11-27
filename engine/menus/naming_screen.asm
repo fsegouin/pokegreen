@@ -50,10 +50,8 @@ AskName:
 	jp CopyData
 
 DoYouWantToNicknameText:
-	text_ram wNameBuffer
-	text "に"
-	line "ニックネームを　つけますか？"
-	done
+	text_far _DoYouWantToNicknameText
+	text_end
 
 DisplayNameRaterScreen::
 	ld hl, wBuffer
@@ -447,7 +445,7 @@ PrintNamingText:
 	call PlaceString
 	ld hl, $1
 	add hl, bc
-	ld [hl], 'の'
+	ld [hl], 'の' ; leftover from Japanese; blank tile $c9 in English
 	hlcoord 4, 3
 	ld de, NicknameTextString
 	jr .placeString
@@ -460,13 +458,13 @@ PrintNamingText:
 	jp PlaceString
 
 YourTextString:
-	db "あなた@"
+	db "YOUR @"
 
 RivalsTextString:
-	db "ライバル@"
+	db "RIVAL's @"
 
 NameTextString:
-	db "のなまえは？@"
+	db "NAME?@"
 
 NicknameTextString:
-	db "ニックネームは？@"
+	db "NICKNAME?@"

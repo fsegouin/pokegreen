@@ -135,7 +135,7 @@ LoadTownMap_Nest:
 	ret
 
 MonsNestText:
-	db "の　すみか@"
+	db " NEST@" ; の　すみか
 
 LoadTownMap_Fly::
 	call ClearSprites
@@ -165,7 +165,7 @@ LoadTownMap_Fly::
 	ld hl, wFlyLocationsList
 	decoord 9, 1
 .townMapFlyLoop
-	ld a, '　'
+	ld a, ' '
 	ld [de], a
 	push hl
 	push hl
@@ -173,7 +173,7 @@ LoadTownMap_Fly::
 	ld de, FourSpacesText
 	call PlaceString
 	hlcoord 3, 1
-	ld a, '　'
+	ld a, ' '
 	ld [hli], a
 	ld [hl], a
 	pop hl
@@ -251,11 +251,16 @@ LoadTownMap_Fly::
 	ld hl, wFlyLocationsList + NUM_CITY_MAPS
 	jr .pressedDown
 
+; ToText is printed at (5, 1), after the place name in Japanese ("<name>へ　とぶ").
+; English place names are up to 9 letters long and overwrite that spot, so the
+; "fly to" prompt goes in FourSpacesText instead: it is printed above the name,
+; on the row that holds the dakuten of Japanese names, which English names leave
+; empty.
 ToText:
-	db "へ　とぶ@"
+	db "    @" ; へ　とぶ
 
 FourSpacesText:
-	db "　　　　@"
+	db "FLY TO@"
 
 BuildFlyLocationsList:
 	ld hl, wFlyAnimUsingCoordList
@@ -425,7 +430,7 @@ DisplayWildLocations:
 	jp CopyData
 
 AreaUnknownText:
-	db "　せいそくち　ふめい@"
+	db " AREA UNKNOWN@" ; 　せいそくち　ふめい
 
 TownMapCoordsToOAMCoords:
 ; in: lower nybble of a = x, upper nybble of a = y

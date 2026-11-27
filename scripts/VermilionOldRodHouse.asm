@@ -36,50 +36,23 @@ VermilionOldRodHouseFishingGuruText:
 	jp TextScriptEnd
 
 .DoYouLikeToFishText:
-	text "わしは　つりおやじ　じゃ！"
-
-	para "もう　しぬほど"
-	line "つりが　すき　なんだが"
-
-	para "きみは　つり　すき　かな？"
-	done
+	text_far _VermilionOldRodHouseFishingGuruDoYouLikeToFishText
+	text_end
 
 .TakeThisText:
-	text "そうか！"
-	line "きみとは　きが　あいそうだ！"
-
-	para "これ　あげるから"
-	line "きみも　つり　まくりなさいよ！"
-
-	para "<PLAYER>は　つりおやじから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text_far _VermilionOldRodHouseFishingGuruTakeThisText
 	sound_get_item_1
-	text_start
-
-	para "つり　こそ"
-	line "おとこの　ロマン　だ！"
-
-	para "うみでも　かわでも！"
-
-	para "えんりょ　なく"
-	line "つりざおを　つかって　くれい！"
-	done
+	text_far _VermilionOldRodHouseFishingGuruFishingIsAWayOfLifeText
+	text_end
 
 .ThatsSoDisappointingText:
-	text "なんじゃ<⋯>　がっかりだ"
-	done
+	text_far _VermilionOldRodHouseFishingGuruThatsSoDisappointingText
+	text_end
 
 .HowAreTheFishBitingText:
-	text "やー　<PLAYER>くん！"
-
-	para "つり　まくっとる　かね！"
-	done
+	text_far _VermilionOldRodHouseFishingGuruHowAreTheFishBitingText
+	text_end
 
 .NoRoomText:
-	text "ありゃー！"
-
-	para "いいもの　あげようと　したのに"
-	line "にもつが　いっぱいじゃ！"
-	done
+	text_far _VermilionOldRodHouseFishingGuruNoRoomText
+	text_end

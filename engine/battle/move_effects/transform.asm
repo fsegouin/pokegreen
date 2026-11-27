@@ -142,8 +142,5 @@ TransformEffect_:
 	jp EffectCallBattleCore
 
 TransformedText:
-	text "<USER>は"
-	line "@"
-	text_ram wNameBuffer
-	text "に　へんしんした！"
-	prompt
+	text_far _TransformedText
+	text_end

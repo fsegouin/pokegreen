@@ -102,15 +102,13 @@ Route18Gate1FGuardText:
 	jp TextScriptEnd
 
 .YouNeedABicycleText:
-	text "サイクリング　ロード　には"
-	line "じてんしゃで　いって　ください！"
-	done
+	text_far _Route18Gate1FGuardYouNeedABicycleText
+	text_end
 
 .CyclingRoadUphillText:
-	text "サイクリング　ロード"
-	line "こちら　からは　のぼり　ざか　です"
-	done
+	text_far _Route18Gate1FGuardCyclingRoadUphillText
+	text_end
 
 Route18Gate1FGuardExcuseMeText:
-	text "<⋯>　ちょっと　すいません！"
-	done
+	text_far _Route18Gate1FGuardExcuseMeText
+	text_end

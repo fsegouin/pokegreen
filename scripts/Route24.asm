@@ -139,61 +139,32 @@ Route24CooltrainerM1Text:
 	jp TextScriptEnd
 
 .YouBeatOurContestText:
-	text "おみごとーッ！"
-	line "５にんぬき　おめでとう！@"
+	text_far _Route24CooltrainerM1YouBeatOurContestText
 	sound_get_item_1
-	text_start
-
-	para "しょうひんに"
-	line "これを　プレゼント　しよう！"
-	prompt
+	text_far _Route24CooltrainerM1YouJustEarnedAPrizeText
+	text_end
 
 .ReceivedNuggetText:
-	text "<PLAYER>は　なぞの<TRAINER>から"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text_far _Route24CooltrainerM1ReceivedNuggetText
 	sound_get_item_1
 	text_promptbutton
 	text_end
 
 .NoRoomText:
-	text "もちものが　いっぱいだ"
-	done
+	text_far _Route24CooltrainerM1NoRoomText
+	text_end
 
 .JoinTeamRocketText:
-	text "ところで<⋯>　ここだけの　はなし"
-	line "<ROCKET>に　はいらない？"
-
-	para "おれたちは"
-	line "#を　わるいことに"
-	cont "つかおうっていう　グループだ！"
-
-	para "はいりなよ"
-
-	para "はいらないの？"
-
-	para "はいってよ！"
-
-	para "はいれよ！"
-
-	para "<⋯>　ことわるって　かお　してんな"
-
-	para "それなら<⋯>！"
-	line "むりやり　いれて　やる！"
-	cont "うりゃーッ！"
-	done
+	text_far _Route24CooltrainerM1JoinTeamRocketText
+	text_end
 
 .DefeatedText:
-	text "こぞう<⋯>！"
-	line "ホント　つええな！"
-	prompt
+	text_far _Route24CooltrainerM1DefeatedText
+	text_end
 
 .YouCouldBecomeATopLeaderText:
-	text "それだけの　うでが　あれば"
-	line "<ROCKET>　でも"
-	cont "えらく　なれるのに　もったいないぜ！"
-	done
+	text_far _Route24CooltrainerM1YouCouldBecomeATopLeaderText
+	text_end
 
 Route24CooltrainerM2Text:
 	text_asm
@@ -202,18 +173,16 @@ Route24CooltrainerM2Text:
 	jp TextScriptEnd
 
 Route24CooltrainerM2BattleText:
-	text "ふふ<⋯>ッ！　くさむらから"
-	line "きみの　かつやくを　みてたよ"
-	done
+	text_far _Route24CooltrainerM2BattleText
+	text_end
 
 Route24CooltrainerM2EndBattleText:
-	text "<⋯>　やっぱり　だめだ"
-	prompt
+	text_far _Route24CooltrainerM2EndBattleText
+	text_end
 
 Route24CooltrainerM2AfterBattleText:
-	text "<⋯>　はしを　わたるのが　こわくて"
-	line "ずっと　ここに　かくれてたんだ"
-	done
+	text_far _Route24CooltrainerM2AfterBattleText
+	text_end
 
 Route24CooltrainerM3Text:
 	text_asm
@@ -222,18 +191,16 @@ Route24CooltrainerM3Text:
 	jp TextScriptEnd
 
 Route24CooltrainerM3BattleText:
-	text "きえーいッ！　５にんめ！"
-	line "おれが　あいてだあ！"
-	done
+	text_far _Route24CooltrainerM3BattleText
+	text_end
 
 Route24CooltrainerM3EndBattleText:
-	text "たいした　もんだ！"
-	prompt
+	text_far _Route24CooltrainerM3EndBattleText
+	text_end
 
 Route24CooltrainerM3AfterBattleText:
-	text "ベストを　つくしたんだ"
-	line "くいは　ない！"
-	done
+	text_far _Route24CooltrainerM3AfterBattleText
+	text_end
 
 Route24CooltrainerF1Text:
 	text_asm
@@ -242,19 +209,16 @@ Route24CooltrainerF1Text:
 	jp TextScriptEnd
 
 Route24CooltrainerF1BattleText:
-	text "４にんめは　わたしよ！"
-	line "そろそろ　ばてて"
-	cont "きたんじゃない？"
-	done
+	text_far _Route24CooltrainerF1BattleText
+	text_end
 
 Route24CooltrainerF1EndBattleText:
-	text "わたしも　まけたのね"
-	prompt
+	text_far _Route24CooltrainerF1EndBattleText
+	text_end
 
 Route24CooltrainerF1AfterBattleText:
-	text "ベストを　つくしたんだから"
-	line "くいは　ないわ！"
-	done
+	text_far _Route24CooltrainerF1AfterBattleText
+	text_end
 
 Route24Youngster1Text:
 	text_asm
@@ -263,18 +227,16 @@ Route24Youngster1Text:
 	jp TextScriptEnd
 
 Route24Youngster1BattleText:
-	text "３にんめ　とうじょう！"
-	line "そう　かんたんには　いかないぜ！"
-	done
+	text_far _Route24Youngster1BattleText
+	text_end
 
 Route24Youngster1EndBattleText:
-	text "へろへろ　もう　ダメ"
-	prompt
+	text_far _Route24Youngster1EndBattleText
+	text_end
 
 Route24Youngster1AfterBattleText:
-	text "ベストを　つくしたんだ"
-	line "くいは　ない！"
-	done
+	text_far _Route24Youngster1AfterBattleText
+	text_end
 
 Route24CooltrainerF2Text:
 	text_asm
@@ -283,18 +245,16 @@ Route24CooltrainerF2Text:
 	jp TextScriptEnd
 
 Route24CooltrainerF2BattleText:
-	text "ふたりめは　わたし！"
-	line "これからが　ほんばん　よ！"
-	done
+	text_far _Route24CooltrainerF2BattleText
+	text_end
 
 Route24CooltrainerF2EndBattleText:
-	text "しんじらんなーい"
-	prompt
+	text_far _Route24CooltrainerF2EndBattleText
+	text_end
 
 Route24CooltrainerF2AfterBattleText:
-	text "ベストを　つくしたんだから"
-	line "くいは　ないわ！"
-	done
+	text_far _Route24CooltrainerF2AfterBattleText
+	text_end
 
 Route24Youngster2Text:
 	text_asm
@@ -303,21 +263,13 @@ Route24Youngster2Text:
 	jp TextScriptEnd
 
 Route24Youngster2BattleText:
-	text "この　はしは　ひと　よんで"
-	line "ゴールデンボール　ブリッジ！"
-
-	para "５にん　かちぬけば"
-	line "ごうかな　しょうひんが　もらえる！"
-
-	para "さて！"
-	line "おまえに　ぬけられるかな？"
-	done
+	text_far _Route24Youngster2BattleText
+	text_end
 
 Route24Youngster2EndBattleText:
-	text "なかなか　やるじゃん"
-	prompt
+	text_far _Route24Youngster2EndBattleText
+	text_end
 
 Route24Youngster2AfterBattleText:
-	text "ベストを　つくしたんだ"
-	line "くいは　ない！"
-	done
+	text_far _Route24Youngster2AfterBattleText
+	text_end

@@ -42,16 +42,13 @@ StartSlotMachine:
 	ret
 
 GameCornerOutOfOrderText::
-	text "こしょう　ちゅう！"
-	line "<⋯>　ざんねん　だけど　こわれてる"
-	done
+	text_far _GameCornerOutOfOrderText
+	text_end
 
 GameCornerOutToLunchText::
-	text "おしょくじ　ちゅう！"
-	line "<⋯>　の　フダが　かけてある！"
-	done
+	text_far _GameCornerOutToLunchText
+	text_end
 
 GameCornerSomeonesKeysText::
-	text "カギが　おいてある<⋯>"
-	line "きっと　これは　だれかの　だいだ！"
-	done
+	text_far _GameCornerSomeonesKeysText
+	text_end

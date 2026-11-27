@@ -47,18 +47,16 @@ Route11Gambler1Text:
 	jp TextScriptEnd
 
 Route11Gambler1BattleText:
-	text "かつか　まけるか　しょうぶ！"
-	done
+	text_far _Route11Gambler1BattleText
+	text_end
 
 Route11Gambler1EndBattleText:
-	text "ちッ！"
-	line "きょうは　ついて　ない"
-	prompt
+	text_far _Route11Gambler1EndBattleText
+	text_end
 
 Route11Gambler1AfterBattleText:
-	text "#は　じんせい　だ！"
-	line "じんせいは　ギャンブル　だ！"
-	done
+	text_far _Route11Gambler1AfterBattleText
+	text_end
 
 Route11Gambler2Text:
 	text_asm
@@ -67,19 +65,16 @@ Route11Gambler2Text:
 	jp TextScriptEnd
 
 Route11Gambler2BattleText:
-	text "しょうぶ　ごとが　すきでよ！"
-	line "だから　あいては　えらばねえ！"
-	done
+	text_far _Route11Gambler2BattleText
+	text_end
 
 Route11Gambler2EndBattleText:
-	text "くそッ！"
-	line "かてると　ふんだ　が　だめか！"
-	prompt
+	text_far _Route11Gambler2EndBattleText
+	text_end
 
 Route11Gambler2AfterBattleText:
-	text "まけを　こわがって　たら"
-	line "#は　できねえ　もんな！"
-	done
+	text_far _Route11Gambler2AfterBattleText
+	text_end
 
 Route11Youngster1Text:
 	text_asm
@@ -88,19 +83,16 @@ Route11Youngster1Text:
 	jp TextScriptEnd
 
 Route11Youngster1BattleText:
-	text "#に　ずるは　なし　だよ！"
-	line "せいせい　どうどう　やろう！"
-	done
+	text_far _Route11Youngster1BattleText
+	text_end
 
 Route11Youngster1EndBattleText:
-	text "ありゃ？"
-	line "こんな　はずじゃ<⋯>"
-	prompt
+	text_far _Route11Youngster1EndBattleText
+	text_end
 
 Route11Youngster1AfterBattleText:
-	text "せいせい　どうどう　やった！"
-	line "こうかいは　しないよ！"
-	done
+	text_far _Route11Youngster1AfterBattleText
+	text_end
 
 Route11SuperNerd1Text:
 	text_asm
@@ -109,19 +101,16 @@ Route11SuperNerd1Text:
 	jp TextScriptEnd
 
 Route11SuperNerd1BattleText:
-	text "こんちは！"
-	line "おたくの　でんき　あんぜん　ですか？"
-	done
+	text_far _Route11SuperNerd1BattleText
+	text_end
 
 Route11SuperNerd1EndBattleText:
-	text "おじさんを"
-	line "まかす　なんて　すごいな！"
-	prompt
+	text_far _Route11SuperNerd1EndBattleText
+	text_end
 
 Route11SuperNerd1AfterBattleText:
-	text "ひとこと　いい　わすれてた！"
-	line "でんきは　たいせつに！"
-	done
+	text_far _Route11SuperNerd1AfterBattleText
+	text_end
 
 Route11Youngster2Text:
 	text_asm
@@ -130,20 +119,16 @@ Route11Youngster2Text:
 	jp TextScriptEnd
 
 Route11Youngster2BattleText:
-	text "ぼくは　#　<TRAINER>に"
-	line "なった　ばかり　だ！"
-	cont "でも　かつ　じしん　あるよ！"
-	done
+	text_far _Route11Youngster2BattleText
+	text_end
 
 Route11Youngster2EndBattleText:
-	text "まける　なんて<⋯>　まだ"
-	line "#　そだって　ないのか　なあ"
-	prompt
+	text_far _Route11Youngster2EndBattleText
+	text_end
 
 Route11Youngster2AfterBattleText:
-	text "なんだよー"
-	line "おまえなんか　あっちいけよー！"
-	done
+	text_far _Route11Youngster2AfterBattleText5
+	text_end
 
 Route11Gambler3Text:
 	text_asm
@@ -152,19 +137,16 @@ Route11Gambler3Text:
 	jp TextScriptEnd
 
 Route11Gambler3BattleText:
-	text "ははーは！　わたしは"
-	line "いままで　まけた　ことが　ないぞ！"
-	done
+	text_far _Route11Gambler3BattleText
+	text_end
 
 Route11Gambler3EndBattleText:
-	text "はッ！"
-	line "はじめて　まけたーッ！"
-	prompt
+	text_far _Route11Gambler3EndBattleText
+	text_end
 
 Route11Gambler3AfterBattleText:
-	text "しょうぶは　ときの　うん　だ！"
-	line "そう　おもわないと　おちこむよ"
-	done
+	text_far _Route11Gambler3AfterBattleText
+	text_end
 
 Route11Gambler4Text:
 	text_asm
@@ -173,19 +155,16 @@ Route11Gambler4Text:
 	jp TextScriptEnd
 
 Route11Gambler4BattleText:
-	text "わたしは"
-	line "いままで　かった　ことが　ない<⋯>"
-	done
+	text_far _Route11Gambler4BattleText
+	text_end
 
 Route11Gambler4EndBattleText:
-	text "<⋯>　がく！"
-	line "やっぱり　まけた！"
-	prompt
+	text_far _Route11Gambler4EndBattleText
+	text_end
 
 Route11Gambler4AfterBattleText:
-	text "しょうぶは　ときの　うん　だ<⋯>"
-	line "そう　おもわないと　おちこむよ"
-	done
+	text_far _Route11Gambler4AfterBattleText
+	text_end
 
 Route11Youngster3Text:
 	text_asm
@@ -194,22 +173,16 @@ Route11Youngster3Text:
 	jp TextScriptEnd
 
 Route11Youngster3BattleText:
-	text "ぼくは　クラスで　いちばん　つよい！"
-	line "まいあさ　れんしゅうも　してるんだ！"
-	done
+	text_far _Route11Youngster3BattleText
+	text_end
 
 Route11Youngster3EndBattleText:
-	text "あちゃー！　<⋯>　もっと"
-	line "つよい　#　でなきゃ　だめだ！"
-	prompt
+	text_far _Route11Youngster3EndBattleText
+	text_end
 
 Route11Youngster3AfterBattleText:
-	text "たまに　やまから　おりてくる"
-	line "ふとった　#<⋯>"
-
-	para "あれ　つかまえたら"
-	line "つよいんじゃ　ないかな？"
-	done
+	text_far _Route11Youngster3AfterBattleText
+	text_end
 
 Route11SuperNerd2Text:
 	text_asm
@@ -218,19 +191,16 @@ Route11SuperNerd2Text:
 	jp TextScriptEnd
 
 Route11SuperNerd2BattleText:
-	text "オッース！"
-	line "でんきの　けしわすれ　して　ないか"
-	done
+	text_far _Route11SuperNerd2BattleText
+	text_end
 
 Route11SuperNerd2EndBattleText:
-	text "まいった！"
-	line "さいきんの　こどもは　つよい！"
-	prompt
+	text_far _Route11SuperNerd2EndBattleText
+	text_end
 
 Route11SuperNerd2AfterBattleText:
-	text "さてと<⋯>"
-	line "でんきこうじに　いかなくちゃ"
-	done
+	text_far _Route11SuperNerd2AfterBattleText
+	text_end
 
 Route11Youngster4Text:
 	text_asm
@@ -239,20 +209,17 @@ Route11Youngster4Text:
 	jp TextScriptEnd
 
 Route11Youngster4BattleText:
-	text "だいじに　そだてた　#！"
-	line "そろそろ　たたかわせて　みよう！"
-	done
+	text_far _Route11Youngster4BattleText
+	text_end
 
 Route11Youngster4EndBattleText:
-	text "バイバイ<⋯>！"
-	line "ありがとう　さようなら！"
-	prompt
+	text_far _Route11Youngster4EndBattleText
+	text_end
 
 Route11Youngster4AfterBattleText:
-	text "ちえッ<⋯>！"
-	line "もっと　つよいの　さがして　こよう"
-	done
+	text_far _Route11Youngster4AfterBattleText
+	text_end
 
 Route11DiglettsCaveSignText:
-	text "ディグダの　あな"
-	done
+	text_far _Route11DiglettsCaveSignText
+	text_end

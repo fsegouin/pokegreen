@@ -9,19 +9,13 @@ SafariZoneEastRestHouse_TextPointers:
 	dw_const SafariZoneEastRestHouseSilphWorkerMText, TEXT_SAFARIZONEEASTRESTHOUSE_SILPH_WORKER_M
 
 SafariZoneEastRestHouseScientistText:
-	text "おたく　なんびき　つかまえた？"
-	line "ぼくは　つかまえに　つかまえて"
-	cont "つかれて　しまったよ"
-	done
+	text_far _SafariZoneEastRestHouseScientistText
+	text_end
 
 SafariZoneEastRestHouseRockerText:
-	text "ラッキーを　つかまえたぜ！"
-
-	para "これで"
-	line "じゅーぶん　もとは　とった！"
-	done
+	text_far _SafariZoneEastRestHouseRockerText
+	text_end
 
 SafariZoneEastRestHouseSilphWorkerMText:
-	text "はあ<⋯>！"
-	line "はしゃぎ　すぎて　つかれちゃった"
-	done
+	text_far _SafariZoneEastRestHouseSilphWorkerMText
+	text_end

@@ -8,15 +8,9 @@ FuchsiaMart_TextPointers:
 	dw_const FuchsiaMartCooltrainerFText,  TEXT_FUCHSIAMART_COOLTRAINER_F
 
 FuchsiaMartMiddleAgedManText:
-	text "サファリゾーン！　と　かかれた"
-	line "ペナントは　ないのかね？"
-
-	para "ちょうちんは？"
-	line "カレンダーも　ないのか！"
-	done
+	text_far _FuchsiaMartMiddleAgedManText
+	text_end
 
 FuchsiaMartCooltrainerFText:
-	text "スピーダーは　かって　みた？"
-	line "たたかう　#の　すばやさを"
-	cont "いちじてきに　あげるの"
-	done
+	text_far _FuchsiaMartCooltrainerFText
+	text_end

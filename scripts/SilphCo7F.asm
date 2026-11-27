@@ -321,43 +321,20 @@ SilphCo7FSilphWorkerM1Text:
 	jp TextScriptEnd
 
 .HaveThisPokemonText
-	text "あ<⋯>　ひとだ！"
-	line "<ROCKET>　じゃ　ないね"
-	cont "きみ<⋯>"
-	cont "たすけに　きてくれたのか！"
-	cont "おお　ありがとう！"
-
-	para "そうだ！"
-	line "たすけに　きて　くれた　きみに"
-	cont "この　#を　わたそう！"
-	prompt
+	text_far _SilphCo7FSilphWorkerM1HaveThisPokemonText
+	text_end
 
 .LaprasDescriptionText
-	text "こいつは　ラプラスと　いって"
-	line "とても　あたまのいい　#だ！"
-
-	para "シルフの　けんきゅうしつで"
-	line "かっていたが<⋯>"
-	cont "ここに　いる　よりは"
-	cont "ずっと　いい　はずだ！"
-
-	para "きみなら　かわいがって　くれそうだし"
-	line "ラプラスも　よろこぶ　だろう！"
-
-	para "およぎが　とくい　だから"
-	line "うえに　のって"
-	cont "うみを　すすんでも　いいぞ！"
-	done
+	text_far _SilphCo7FSilphWorkerM1LaprasDescriptionText
+	text_end
 
 .IsOurPresidentOkText
-	text "さっき　<ROCKET>の　ボスが"
-	line "しゃちょうしつに　あがってったが"
-	cont "<⋯>　しゃちょうが　しんぱいだ！"
-	done
+	text_far _SilphCo7FSilphWorkerM1IsOurPresidentOkText
+	text_end
 
 .SavedText
-	text "たすかったよ　ありがと！"
-	done
+	text_far _SilphCo7FSilphWorkerM1SavedText
+	text_end
 
 SilphCo7FSilphWorkerM2Text:
 	text_asm
@@ -373,17 +350,12 @@ SilphCo7FSilphWorkerM2Text:
 	jp TextScriptEnd
 
 .AfterTheMasterBallText
-	text "<ROCKET>の　ねらいは"
-	line "#が　かならず　とれる"
-	cont "モンスターボール！"
-	cont "<⋯>　マスターボール　だろう"
-	done
+	text_far _SilphCo7FSilphWorkerM2AfterTheMasterBallText
+	text_end
 
 .CancelledTheMasterBallText
-	text "じけんの　せいで<⋯>"
-	line "マスターボールは"
-	cont "はつばい　ちゅうしに　なったよ"
-	done
+	text_far _SilphCo7FSilphWorkerM2CancelledMasterBallText
+	text_end
 
 SilphCo7FSilphWorkerM3Text:
 	text_asm
@@ -399,16 +371,12 @@ SilphCo7FSilphWorkerM3Text:
 	jp TextScriptEnd
 
 .ItWouldBeBadText
-	text "シルフも　#も<⋯>"
-	line "<ROCKET>の　いいなりに"
-	cont "なったら　やだなあ"
-	done
+	text_far _SilphCo7FSilphWorkerM3ItWouldBeBadText
+	text_end
 
 .YouChasedOffTeamRocketText
-	text "すごいなあ！"
-	line "<ROCKET>の　れんちゅうを"
-	cont "おっぱらったんだって？"
-	done
+	text_far _SilphCo7FSilphWorkerM3YouChasedOffTeamRocketText
+	text_end
 
 SilphCo7FSilphWorkerM4Text:
 	text_asm
@@ -424,15 +392,12 @@ SilphCo7FSilphWorkerM4Text:
 	jp TextScriptEnd
 
 .ItsReallyDangerousHereText
-	text "あなた<⋯>！"
-	cont "ここは　あぶないわよ！"
-	cont "たすけに　きた？"
-	cont "<⋯>　だめよ"
-	done
+	text_far _SilphCo7FSilphWorkerM4ItsReallyDangerousHereText
+	text_end
 
 .SafeAtLastText
-	text "たすかったわ　ありがと！"
-	done
+	text_far _SilphCo7FSilphWorkerM4SafeAtLastText
+	text_end
 
 SilphCo7FRocket1Text:
 	text_asm
@@ -441,18 +406,16 @@ SilphCo7FRocket1Text:
 	jp TextScriptEnd
 
 SilphCo7FRocket1BattleText:
-	text "おっとー！"
-	line "こねずみを　みつけたぞ！"
-	done
+	text_far _SilphCo7FRocket1BattleText
+	text_end
 
 SilphCo7FRocket1EndBattleText:
-	text "がっくしだ！"
-	prompt
+	text_far _SilphCo7FRocket1EndBattleText
+	text_end
 
 SilphCo7FRocket1AfterBattleText:
-	text "ちょろちょろ　してる　だけじゃ"
-	line "ボスには　たどり　つけないぜ"
-	done
+	text_far _SilphCo7FRocket1AfterBattleText
+	text_end
 
 SilphCo7FScientistText:
 	text_asm
@@ -461,20 +424,16 @@ SilphCo7FScientistText:
 	jp TextScriptEnd
 
 SilphCo7FScientistBattleText:
-	text "ふひゃひゃ！"
-
-	para "シルフの　しゃいんだと"
-	line "おもったかい？"
-	done
+	text_far _SilphCo7FScientistBattleText
+	text_end
 
 SilphCo7FScientistEndBattleText:
-	text "もう　#　ない"
-	prompt
+	text_far _SilphCo7FScientistEndBattleText
+	text_end
 
 SilphCo7FScientistAfterBattleText:
-	text "こども　なのに<⋯>"
-	line "なかなかの　つかいて　だな"
-	done
+	text_far _SilphCo7FScientistAfterBattleText
+	text_end
 
 SilphCo7FRocket2Text:
 	text_asm
@@ -483,18 +442,16 @@ SilphCo7FRocket2Text:
 	jp TextScriptEnd
 
 SilphCo7FRocket2BattleText:
-	text "おれこそは"
-	line "ロケット　４きょうだいの　ひとり！"
-	done
+	text_far _SilphCo7FRocket2BattleText
+	text_end
 
 SilphCo7FRocket2EndBattleText:
-	text "にいさん　まけたよ！"
-	prompt
+	text_far _SilphCo7FRocket2EndBattleText
+	text_end
 
 SilphCo7FRocket2AfterBattleText:
-	text "まあ　いい"
-	line "あにきが　かたきを　とって　くれる"
-	done
+	text_far _SilphCo7FRocket2AfterBattleText
+	text_end
 
 SilphCo7FRocket3Text:
 	text_asm
@@ -503,18 +460,16 @@ SilphCo7FRocket3Text:
 	jp TextScriptEnd
 
 SilphCo7FRocket3BattleText:
-	text "シルフに　しんにゅうした　こども"
-	line "<⋯>　おまえの　こと　だな！"
-	done
+	text_far _SilphCo7FRocket3BattleText
+	text_end
 
 SilphCo7FRocket3EndBattleText:
-	text "まけました！"
-	prompt
+	text_far _SilphCo7FRocket3EndBattleText
+	text_end
 
 SilphCo7FRocket3AfterBattleText:
-	text "ボスが　おこる　まえに"
-	line "かえって　ねた　ほうが　いいぞ"
-	done
+	text_far _SilphCo7FRocket3AfterBattleText
+	text_end
 
 SilphCo7FRivalText:
 	text_asm
@@ -523,63 +478,21 @@ SilphCo7FRivalText:
 	jp TextScriptEnd
 
 .Text:
-	text "<RIVAL>『まってたぜ　<PLAYER>！"
-	done
+	text_far _SilphCo7FRivalText
+	text_end
 
 SilphCo7FRivalWaitedHereText:
-	text "<RIVAL>『ひゃはは！"
-	line "ここで　まってれば"
-	cont "くるんじゃねえかと　おもったのさ"
-
-	para "しかし　<ROCKET>　あいてに"
-	line "てこずってる　みたいだな！"
-	cont "ま<⋯>　おれさまには"
-	cont "かんけいの　ないこと　だけど！"
-
-	para "ヤマブキ　シティで　<PLAYER>が"
-	line "あるいてんのを　ちょこっと"
-	cont "みかけた　もの　だからさ"
-
-	para "すこしは<⋯>　つよくなったのか"
-	line "なあーんちゃって　おもってさあ！"
-	done
+	text_far _SilphCo7FRivalWaitedHereText
+	text_end
 
 SilphCo7FRivalDefeatedText:
-	text "おう　おうッ！"
-	line "<ROCKET>の　ボスに"
-	cont "いどむだけの　ことは　あるじゃん！"
-	prompt
+	text_far _SilphCo7FRivalDefeatedText
+	text_end
 
 SilphCo7FRivalVictoryText:
-	text "<RIVAL>『おまえなあ<⋯>"
-
-	para "こんな　うでまえじゃ"
-	line "まだまだ<⋯>"
-	cont "いちにんまえ　とは　いえないぜ"
-	prompt
+	text_far _SilphCo7FRivalVictoryText
+	text_end
 
 SilphCo7FRivalGoodLuckToYouText:
-	text "ほんじゃま　<PLAYER>！"
-
-	para "おれさまは"
-	line "ひとあし　さきに　いくぜ！"
-
-	para "#ずかん　やってる　うちに"
-	line "どういう　#が　つよい　とか"
-	cont "なにに　しんか　するか　とか"
-	cont "わかって　きちゃったんだよねえ！"
-	cont "おれって　てんさい？"
-
-	para "ま<⋯>　そういう　ことで"
-	line "これからは"
-	cont "#　リーグの　してんのうを"
-	cont "ばっさ　ばっさと　たおして"
-
-	para "さいきょうの　<TRAINER>に"
-	line "なってやろう　と　きめたのさ！"
-
-	para "<PLAYER>も"
-	line "せいぜい　がんばって　くれい"
-	cont "じゃあな！"
-	cont "バイビー！"
-	done
+	text_far _SilphCo7FRivalGoodLuckToYouText
+	text_end

@@ -1,22 +1,22 @@
 UnusedBadgeNames::
-	db "かみなりバッヂ@" ; THUNDER BADGE
-	db "かいがらバッヂ@" ; SHELL BADGE
-	db "おじぞうバッヂ@" ; JIZOU BADGE
-	db "はやぶさバッヂ@" ; FALCON BADGE
-	db "ひんやりバッヂ@" ; CHILL BADGE
-	db "なかよしバッヂ@" ; FRIENDSHIP BADGE
-	db "バラバッヂ@" ; ROSE BADGE
-	db "ひのたまバッヂ@" ; FIREBALL BADGE
-	db "ゴールドバッヂ@" ; GOLD BADGE
+	db "THUNDERBADGE@" ; かみなりバッヂ
+	db "SHELLBADGE@" ; かいがらバッヂ
+	db "JIZOBADGE@" ; おじぞうバッヂ
+	db "FALCONBADGE@" ; はやぶさバッヂ
+	db "CHILLBADGE@" ; ひんやりバッヂ
+	db "FRIENDBADGE@" ; なかよしバッヂ
+	db "ROSEBADGE@" ; バラバッヂ
+	db "FIREBALLBADGE@" ; ひのたまバッヂ
+	db "GOLDBADGE@" ; ゴールドバッヂ
 
 UnusedRankingNames:
-	db "たまご@" ; EGG
-	db "ひよこ@" ; CHICK
-	db "ブロンズ@" ; BRONZE
-	db "シルバー@" ; SILVER
-	db "ゴールド@" ; GOLD
-	db "プチキャプテン@" ; PETIT CAPTAIN
-	db "キャプテン@" ; CAPTAIN
-	db "プチマスター@" ; PETIT MASTER
-	db "マスター@" ; MASTER
-	db "エクセレント" ; EXCELLENT
+	db "EGG@" ; たまご
+	db "CHICK@" ; ひよこ
+	db "BRONZE@" ; ブロンズ
+	db "SILVER@" ; シルバー
+	db "GOLD@" ; ゴールド
+	db "PETIT CAPTAIN@" ; プチキャプテン
+	db "CAPTAIN@" ; キャプテン
+	db "PETIT MASTER@" ; プチマスター
+	db "MASTER@" ; マスター
+	db "EXCELLENT" ; エクセレント

@@ -23,9 +23,9 @@ AbleToPlaySlotsCheck:
 	ret
 
 GameCornerCoinCaseText::
-	text "コインケースを　もってない！"
-	done
+	text_far _GameCornerCoinCaseText
+	text_end
 
 GameCornerNoCoinsText::
-	text "コインを　もってない！"
-	done
+	text_far _GameCornerNoCoinsText
+	text_end

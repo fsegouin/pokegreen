@@ -7,9 +7,7 @@ PrintStrengthText:
 	jp PrintText
 
 UsedStrengthText:
-	text_ram wNameBuffer
-	text "は"
-	line "かいりきを　はっきした！@"
+	text_far _UsedStrengthText
 	text_asm
 	ld a, [wCurPartySpecies]
 	call PlayCry
@@ -17,10 +15,8 @@ UsedStrengthText:
 	jp TextScriptEnd
 
 CanMoveBouldersText:
-	text_ram wNameBuffer
-	text "の　かいりきの　おかげで"
-	line "いわを　おせるように　なった！"
-	prompt
+	text_far _CanMoveBouldersText
+	text_end
 
 IsSurfingAllowed:
 ; Returns whether surfing is allowed in BIT_SURF_ALLOWED of wStatusFlags1.
@@ -54,11 +50,9 @@ SeafoamIslandsB4FStairsCoords:
 	db -1 ; end
 
 CurrentTooFastText:
-	text "ながれが　はやくて"
-	line "ダメだ！"
-	prompt
+	text_far _CurrentTooFastText
+	text_end
 
 CyclingIsFunText:
-	text "せっかくの　サイクリング！"
-	line "<⋯>　なみのりは　やめとこう"
-	prompt
+	text_far _CyclingIsFunText
+	text_end

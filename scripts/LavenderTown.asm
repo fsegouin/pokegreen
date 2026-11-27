@@ -28,58 +28,37 @@ LavenderTownLittleGirlText:
 	jp TextScriptEnd
 
 .DoYouBelieveInGhostsText:
-	text "あなた"
-	line "ゆうれいは　いると　おもう？"
-	done
+	text_far _LavenderTownLittleGirlDoYouBelieveInGhostsText
+	text_end
 
 .SoThereAreBelieversText:
-	text "<⋯>ふーん"
-	line "しんじてる　ひとって　いるんだ"
-	done
+	text_far _LavenderTownLittleGirlSoThereAreBelieversText
+	text_end
 
 .HaHaGuessNotText:
-	text "あはは　そうよね！"
-
-	para "あなたの　みぎかたに"
-	line "しろい　てが　おかれてる　なんて"
-	cont "<⋯>あたしの　みまちがいよね"
-	done
+	text_far _LavenderTownLittleGirlHaHaGuessNotText
+	text_end
 
 LavenderTownCooltrainerMText:
-	text "ここは　#の　おはかで"
-	line "ゆうめいな　タウンだ<⋯>"
-
-	para "かっていた　#が　しんだとき"
-	line "#　タワーに　もっていって"
-	cont "めいふくを　いのるのさ<⋯>"
-	done
+	text_far _LavenderTownCooltrainerMText
+	text_end
 
 LavenderTownSuperNerdText:
-	text "さいきん　#　タワーに"
-	line "ゆうれいが　でる　らしいんだ<⋯>"
-
-	para "どうも　<ROCKET>に　ころされた"
-	line "#の　ゆうれい　らしい<⋯>"
-	done
+	text_far _LavenderTownSuperNerdText
+	text_end
 
 LavenderTownSignText:
-	text "ここは　シオン　タウン"
-	line "シオンは　むらさき　とうとい　いろ"
-	done
+	text_far _LavenderTownSignText
+	text_end
 
 LavenderTownSilphScopeSignText:
-	text "みえない　#も　よくみえる？"
-	line "しん　せいひん！　シルフスコープ！"
-
-	para "<⋯>　シルフ　カンパニー"
-	done
+	text_far _LavenderTownSilphScopeSignText
+	text_end
 
 LavenderTownPokemonHouseSignText:
-	text "ここは　あいの　ボランティア"
-	line "#　ハウス"
-	done
+	text_far _LavenderTownPokemonHouseSignText
+	text_end
 
 LavenderTownPokemonTowerSignText:
-	text "ここは　#の　れいはい　とう"
-	line "#　タワー"
-	done
+	text_far _LavenderTownPokemonTowerSignText
+	text_end

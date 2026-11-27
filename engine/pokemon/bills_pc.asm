@@ -85,12 +85,12 @@ DisplayPCMainMenu::
 	ldh [hAutoBGTransferEnabled], a
 	ret
 
-SomeonesPCText:   db "だれかの　<PC>@"
-BillsPCText:      db "マサキの　<PC>@"
-PlayersPCText:    db "の　<PC>@"
-OaksPCText:       db "オーキドの　<PC>@"
-PKMNLeaguePCText: db "ポケモン　リーグ@"
-LogOffPCText:     db "スイッチを　きる@"
+SomeonesPCText:   db "SOMEONE's PC@" ; だれかの　<PC>
+BillsPCText:      db "BILL's PC@" ; マサキの　<PC>
+PlayersPCText:    db "'s PC@" ; の　<PC>
+OaksPCText:       db "OAK's PC@" ; オーキドの　<PC>
+PKMNLeaguePCText: db "<PKMN>LEAGUE@" ; ポケモン　リーグ
+LogOffPCText:     db "LOG OFF@" ; スイッチを　きる
 
 BillsPC_::
 	ld hl, wStatusFlags5
@@ -152,7 +152,7 @@ BillsPCMenu:
 	call TextBoxBorder
 	ld a, [wCurrentBoxNum]
 	and BOX_NUM_MASK
-	add '１'
+	add '1'
 	ldcoord_a 18, 16
 	hlcoord 10, 16
 	ld de, BoxNoPCText
@@ -227,7 +227,7 @@ BillsPCDeposit:
 	ld a, [wCurrentBoxNum]
 	and BOX_NUM_MASK
 	ld hl, wBoxNumString
-	add '１'
+	add '1'
 	ld [hli], a
 	ld [hl], '@'
 	ld hl, MonWasStoredText
@@ -320,14 +320,14 @@ DisplayMonListMenu:
 	ret
 
 BillsPCMenuText:
-	db   "#を　つれていく"
-	next "#を　あずける"
-	next "#を　にがす"
-	next "ボックスを　かえる"
-	next "さようなら@"
+	db   "WITHDRAW <PKMN>" ; #を　つれていく
+	next "DEPOSIT <PKMN>" ; #を　あずける
+	next "RELEASE <PKMN>" ; #を　にがす
+	next "CHANGE BOX" ; ボックスを　かえる
+	next "SEE YA!@" ; さようなら
 
 BoxNoPCText:
-	db "いまのボックス@"
+	db "BOX No.@" ; いまのボックス
 
 KnowsHMMove::
 ; returns whether mon with party index [wWhichPokemon] knows an HM move
@@ -425,85 +425,59 @@ DisplayDepositWithdrawMenu:
 	call LoadGBPal
 	jr .loop
 
-DepositPCText:  db "あずける@"
-WithdrawPCText: db "ひきとる@"
+DepositPCText:  db "STORE@" ; あずける
+WithdrawPCText: db "TAKE@" ; ひきとる
 StatsCancelPCText:
-	db   "つよさをみる"
-	next "キャンセル@"
+	db   "STATS" ; つよさをみる
+	next "CANCEL@" ; キャンセル
 
 SwitchOnText:
-	text "スイッチ　オン！"
-	prompt
+	text_far _SwitchOnText
+	text_end
 
 WhatText:
-	text "なんに　するん？"
-	done
+	text_far _WhatText
+	text_end
 
 DepositWhichMonText: ; unreferenced
-	text "どの　#を"
-	line "あずけたいんや？"
-	done
+	text_far _DepositWhichMonText
+	text_end
 
 MonWasStoredText:
-	text_ram wStringBuffer
-	text "を　ボックス@"
-	text_ram wBoxNumString
-	text "に"
-	line "あずけた！"
-	prompt
+	text_far _MonWasStoredText
+	text_end
 
 CantDepositLastMonText:
-	text "それ　あずけたら"
-	line "こまるん　ちゃう？"
-	prompt
+	text_far _CantDepositLastMonText
+	text_end
 
 BoxFullText:
-	text "あちゃ！　ウチは"
-	line "#で　いっぱいや"
-	prompt
+	text_far _BoxFullText
+	text_end
 
 MonIsTakenOutText:
-	text_ram wStringBuffer
-	text "を"
-	line "また　つれていく　ことにした！"
-	cont "@"
-	text_ram wStringBuffer
-	text "を　うけとった！"
-	prompt
+	text_far _MonIsTakenOutText
+	text_end
 
 NoMonText:
-	text "なに？"
-	line "ウチは　なんも　あずかっとらんで？"
-	prompt
+	text_far _NoMonText
+	text_end
 
 CantTakeMonText:
-	text "そんなん　いうても"
-	line "#　もちきれへんやんけ！"
-
-	para "とりあえず　あずけるか　にがすか"
-	line "したら　ええんちゃう？"
-	prompt
+	text_far _CantTakeMonText
+	text_end
 
 ReleaseWhichMonText: ; unreferenced
-	text "どの　#を"
-	line "にがすんや？"
-	done
+	text_far _ReleaseWhichMonText
+	text_end
 
 OnceReleasedText:
-	text "にがすと　@"
-	text_ram wStringBuffer
-	text "は"
-	line "もう　もどってこんで　ええんか？"
-	done
+	text_far _OnceReleasedText
+	text_end
 
 MonWasReleasedText:
-	text_ram wStringBuffer
-	text "を"
-	line "そとに　にがして　あげた！"
-	cont "ばいばい　@"
-	text_ram wStringBuffer
-	text "！"
-	prompt
+	text_far _MonWasReleasedText
+	text_end
 
 CableClubLeftGameboy::
 	ldh a, [hSerialConnectionStatus]
@@ -540,8 +514,8 @@ CableClubRightGameboy::
 	tx_pre_jump JustAMomentText
 
 JustAMomentText::
-	text "ちょっと　まってね"
-	done
+	text_far _JustAMomentText
+	text_end
 
 UnusedOpenBillsPC: ; unreferenced
 	ld a, [wSpritePlayerStateData1FacingDirection]

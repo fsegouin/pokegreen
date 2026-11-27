@@ -92,19 +92,16 @@ Route16Biker1Text:
 	jp TextScriptEnd
 
 Route16Biker1BattleText:
-	text "っだと　こらあ！"
-	done
+	text_far _Route16Biker1BattleText
+	text_end
 
 Route16Biker1EndBattleText:
-	text "ってんじゃねえぞ！"
-	prompt
+	text_far _Route16Biker1EndBattleText
+	text_end
 
 Route16Biker1AfterBattleText:
-	text "っせーな！"
-	line "おれたちゃ　はしる　より"
-	cont "ここで　だらだら　してる　ほうが"
-	cont "たのしいんだよ！"
-	done
+	text_far _Route16Biker1AfterBattleText
+	text_end
 
 Route16Biker2Text:
 	text_asm
@@ -113,18 +110,16 @@ Route16Biker2Text:
 	jp TextScriptEnd
 
 Route16Biker2BattleText:
-	text "おう　おうッ！"
-	line "その　じてんしゃ　おれに　くれ！"
-	done
+	text_far _Route16Biker2BattleText
+	text_end
 
 Route16Biker2EndBattleText:
-	text "ノック　アウト！"
-	prompt
+	text_far _Route16Biker2EndBattleText
+	text_end
 
 Route16Biker2AfterBattleText:
-	text "もう　いい！"
-	line "じてんしゃは　いらねえ！"
-	done
+	text_far _Route16Biker2AfterBattleText
+	text_end
 
 Route16Biker3Text:
 	text_asm
@@ -133,18 +128,16 @@ Route16Biker3Text:
 	jp TextScriptEnd
 
 Route16Biker3BattleText:
-	text "かわいがって　やろう！"
-	done
+	text_far _Route16Biker3BattleText
+	text_end
 
 Route16Biker3EndBattleText:
-	text "この　やろう！"
-	prompt
+	text_far _Route16Biker3EndBattleText
+	text_end
 
 Route16Biker3AfterBattleText:
-	text "よくも　やって　くれたな！"
-	line "おれは　まけるのが"
-	cont "だい　きらい　なんだ！"
-	done
+	text_far _Route16Biker3AfterBattleText
+	text_end
 
 Route16Biker4Text:
 	text_asm
@@ -153,20 +146,16 @@ Route16Biker4Text:
 	jp TextScriptEnd
 
 Route16Biker4BattleText:
-	text "こら　まて！"
-	line "ぶつかって　おいて　にげるな！"
-	done
+	text_far _Route16Biker4BattleText
+	text_end
 
 Route16Biker4EndBattleText:
-	text "ボンバー！"
-	prompt
+	text_far _Route16Biker4EndBattleText
+	text_end
 
 Route16Biker4AfterBattleText:
-	text "おれたち　いつも　ここに　いるぜ！"
-	line "こわかったら　クチバ　から"
-	cont "うみぞい　まわって"
-	cont "セキチクへ　いくんだな！"
-	done
+	text_far _Route16Biker4AfterBattleText
+	text_end
 
 Route16Biker5Text:
 	text_asm
@@ -175,20 +164,16 @@ Route16Biker5Text:
 	jp TextScriptEnd
 
 Route16Biker5BattleText:
-	text "おれは　いま　きげんが　わるい！"
-	line "ウサ　ばらしが　してえ！"
-	done
+	text_far _Route16Biker5BattleText
+	text_end
 
 Route16Biker5EndBattleText:
-	text "なまいきな　こぞうだ！"
-	prompt
+	text_far _Route16Biker5EndBattleText
+	text_end
 
 Route16Biker5AfterBattleText:
-	text "どうせ　#　やるなら"
-	line "きょうぼうな　やつが　ほしいぜ！"
-	cont "それで　あいてを"
-	cont "ボロボロに　してやる！"
-	done
+	text_far _Route16Biker5AfterBattleText
+	text_end
 
 Route16Biker6Text:
 	text_asm
@@ -197,44 +182,33 @@ Route16Biker6Text:
 	jp TextScriptEnd
 
 Route16Biker6BattleText:
-	text "ひょひょーッ！"
-	line "すこし　あそんでって　やるぜ！"
-	done
+	text_far _Route16Biker6BattleText
+	text_end
 
 Route16Biker6EndBattleText:
-	text "おれを　おこらすなよ！"
-	prompt
+	text_far _Route16Biker6EndBattleText
+	text_end
 
 Route16Biker6AfterBattleText:
-	text "おう　おうッ！"
-	line "#で　おどかしたり"
-	cont "かみつかせたり　いたずら　したり"
-	cont "するのが　すきだぜ！"
-	done
+	text_far _Route16Biker6AfterBattleText
+	text_end
 
 Route16SnorlaxText:
-	text "#が　とても"
-	line "きもちよさそうに　ねています"
-	done
+	text_far _Route16Text7
+	text_end
 
 Route16SnorlaxWokeUpText:
-	text "カビゴンは　めを　さました！"
-
-	para "ねぼけた　カビゴンが"
-	line "おそってきた！"
-	done
+	text_far _Route16SnorlaxWokeUpText
+	text_end
 
 Route16SnorlaxReturnedToMountainsText:
-	text "カビゴンは　おおきな　あくびをして"
-	line "やまのおくへ　さっていった<⋯>"
-	done
+	text_far _Route16SnorlaxReturnedToMountainsText
+	text_end
 
 Route16CyclingRoadSignText:
-	text "さかみちを　たのしもう！"
-	line "サイクリング　ロード！"
-	done
+	text_far _Route16CyclingRoadSignText
+	text_end
 
 Route16SignText:
-	text "ここは　１６ばん　どうろ"
-	line "タマムシ　<⋯>　セキチク"
-	done
+	text_far _Route16SignText
+	text_end

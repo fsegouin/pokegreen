@@ -144,21 +144,16 @@ RocketHideoutB3FRocket1Text:
 	jp TextScriptEnd
 
 RocketHideoutB3FRocket1BattleText:
-	text "あまり　<ROCKET>の"
-	line "じゃまを　しない　ほうが"
-	cont "みの　ため　だぜ！"
-	done
+	text_far _RocketHideoutB3FRocket1BattleText
+	text_end
 
 RocketHideoutB3FRocket1EndBattleText:
-	text "くッ　やられた！"
-	prompt
+	text_far _RocketHideoutB3FRocket1EndBattleText
+	text_end
 
 RocketHideoutB3FRocket1AfterBattleText:
-	text "<⋯>　シルフスコープ？　ああ！"
-	line "ボスが　シルフ　カンパニーで"
-	cont "ぬすんで　きた　マシンの　ことか！"
-	cont "<⋯>　どこかに　ある　はず　だぜ"
-	done
+	text_far _RocketHideoutB3FRocket1AfterBattleText
+	text_end
 
 RocketHideoutB3FRocket2Text:
 	text_asm
@@ -167,17 +162,13 @@ RocketHideoutB3FRocket2Text:
 	jp TextScriptEnd
 
 RocketHideoutB3FRocket2BattleText:
-	text "<⋯>　きたな？"
-	line "うえの　フロア　から"
-	cont "れんらくが　きてるぜ！"
-	done
+	text_far _RocketHideout3BattleText
+	text_end
 
 RocketHideoutB3FRocket2EndBattleText:
-	text "まけた<⋯>　ばかな！"
-	prompt
+	text_far _RocketHideout3EndBattleText3
+	text_end
 
 RocketHideoutB3FRocket2AfterBattleText:
-	text "いく　なら　いって　みろ！"
-	line "しかし　エレベータは"
-	cont "カギが　ないと　つかえないぜ！"
-	done
+	text_far _RocketHide3AfterBattleText3
+	text_end

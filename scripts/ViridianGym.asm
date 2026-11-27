@@ -11,10 +11,10 @@ ViridianGym_Script:
 	ret
 
 .CityName:
-	db "トキワ@"
+	db "VRDN@" ; トキワ
 
 .LeaderName:
-	db "サカキ@"
+	db "GIOVN@" ; サカキ
 
 ViridianGymResetScripts:
 	xor a
@@ -238,85 +238,32 @@ ViridianGymGiovanniText:
 	jp TextScriptEnd
 
 .PreBattleText:
-	text "ははははーッ！"
-	line "ここは　おれの　かくれが　だ！"
-
-	para "<ROCKET>　ふっかつの　ひ　まで"
-	line "この　ジムで"
-	cont "たいせいを　たてなおすのだ！"
-
-	para "しかし<⋯>　きみに"
-	line "みつかって　しまっては"
-	cont "しょうがない！"
-	cont "こんどは　てかげん　なしだ！"
-	cont "では<⋯>"
-
-	para "いま　いちど！"
-	line "さいきょうの　<TRAINER>"
-	cont "サカキの　うでまえを　みよ！"
-	done
+	text_far _ViridianGymGiovanniPreBattleText
+	text_end
 
 .ReceivedEarthBadgeText:
-	text "はー　はーッ！"
-	line "はげしい　たたかい　だった！"
-	cont "きみの　かちだ！"
-	cont "いま<⋯>"
-	cont "その　あかしに"
-	cont "グリーン　バッジを　わたそう！@"
+	text_far _ViridianGymGiovanniReceivedEarthBadgeText
 	sound_level_up ; probably supposed to play SFX_GET_ITEM_1 but the wrong music bank is loaded
 	text_end
 
 .PostBattleAdviceText:
-	text "このような　まけかたを　しては"
-	line "ぶかたちに　しめしが　つかない！"
-	cont "<ROCKET>は<⋯>"
-	cont "ほんじつを　もって　かいさんする！"
-
-	para "わたしは"
-	line "#の　しゅぎょうを"
-	cont "いちから　しなおす　つもりだ！"
-
-	para "いつの　ひか<⋯>"
-	line "また　あおう！"
-	cont "<⋯>　さらばだ！@"
+	text_far _ViridianGymGiovanniPostBattleAdviceText
 	text_waitbutton
 	text_end
 
 ViridianGymGiovanniEarthBadgeInfoText:
-	text "グリーンバッジさえ　あれば"
-	line "どんなに　レベルの　たかい"
-	cont "#も　いうことを　きく！"
-
-	para "きみが　いちにんまえの"
-	line "<TRAINER>に　なった　あかしだ！"
-
-	para "これで　#リーグに"
-	line "いどむ　ことが　できるだろう"
-
-	para "この　<TM>は<⋯>！"
-	line "#リーグへ　いどむ"
-	cont "きみへ　せんべつだ！"
-	done
+	text_far _ViridianGymGiovanniEarthBadgeInfoText
+	text_end
 
 ViridianGymGiovanniReceivedTM27Text:
-	text "<PLAYER>は　サカキから"
-	line "<TM>２７を　もらった！@"
+	text_far _ViridianGymGiovanniReceivedTM27Text
 	sound_get_item_1
-	text_start
-
-	para "<TM>２７は　じわれ　だ！"
-	line "じわれに　さそいこまれた　てきは"
-	cont "いちげきで　ダウン　する！"
-	cont "さいきょうの　わざだ！"
-
-	para "おれが　むかし<⋯>　ここで"
-	line "#　ジムを　やってる　とき"
-	cont "つくった　ものだ<⋯>"
-	done
+	text_far _ViridianGymGiovanniTM27ExplanationText
+	text_end
 
 ViridianGymGiovanniTM27NoRoomText:
-	text "にもつが　いっぱいだ！"
-	done
+	text_far _ViridianGymGiovanniTM27NoRoomText
+	text_end
 
 ViridianGymCooltrainerM1Text:
 	text_asm
@@ -325,19 +272,16 @@ ViridianGymCooltrainerM1Text:
 	jp TextScriptEnd
 
 ViridianGymCooltrainerM1BattleText:
-	text "<⋯>　さて！"
-	line "そろそろ<⋯>"
-	cont "バテて　きたんじゃないか"
-	done
+	text_far _ViridianGymCooltrainerM1BattleText
+	text_end
 
 ViridianGymCooltrainerM1EndBattleText:
-	text "<⋯>　ちから　つきた"
-	prompt
+	text_far _ViridianGymCooltrainerM1EndBattleText
+	text_end
 
 ViridianGymCooltrainerM1AfterBattleText:
-	text "たいりょくが　ないと"
-	line "とても　リーダーには　かてないぜ！"
-	done
+	text_far _ViridianGymCooltrainerM1AfterBattleText
+	text_end
 
 ViridianGymHiker1Text:
 	text_asm
@@ -346,19 +290,16 @@ ViridianGymHiker1Text:
 	jp TextScriptEnd
 
 ViridianGymHiker1BattleText:
-	text "うおーッ！"
-	line "おれの　イカリは"
-	cont "さいこうちょう　だあッ！"
-	done
+	text_far _ViridianGymHiker1BattleText
+	text_end
 
 ViridianGymHiker1EndBattleText:
-	text "ぬうおーッ！"
-	prompt
+	text_far _ViridianGymHiker1EndBattleText
+	text_end
 
 ViridianGymHiker1AfterBattleText:
-	text "ウオースッ！"
-	line "まだまだ　れんしゅう　たりないッス"
-	done
+	text_far _ViridianGymHiker1AfterBattleText
+	text_end
 
 ViridianGymRocker1Text:
 	text_asm
@@ -367,20 +308,16 @@ ViridianGymRocker1Text:
 	jp TextScriptEnd
 
 ViridianGymRocker1BattleText:
-	text "おれと　#の"
-	line "コンビネーション！"
-	cont "バツグン　だぜ！"
-	done
+	text_far _ViridianGymRocker1BattleText
+	text_end
 
 ViridianGymRocker1EndBattleText:
-	text "<⋯>　おまえと"
-	line "#も　いきが　あってるな"
-	prompt
+	text_far _ViridianGymRocker1EndBattleText
+	text_end
 
 ViridianGymRocker1AfterBattleText:
-	text "おまえは　ここの　リーダーが"
-	line "だれか　しって　いるのか<⋯>？"
-	done
+	text_far _ViridianGymRocker1AfterBattleText
+	text_end
 
 ViridianGymHiker2Text:
 	text_asm
@@ -389,19 +326,16 @@ ViridianGymHiker2Text:
 	jp TextScriptEnd
 
 ViridianGymHiker2BattleText:
-	text "カラテ　こそ！"
-	line "せかい　さいきょうの　かくとうぎ！"
-	done
+	text_far _ViridianGymHiker2BattleText
+	text_end
 
 ViridianGymHiker2EndBattleText:
-	text "チェーストー！"
-	prompt
+	text_far _ViridianGymHiker2EndBattleText
+	text_end
 
 ViridianGymHiker2AfterBattleText:
-	text "ウィオッス！"
-	line "#が　おれ　くらい"
-	cont "カラテ　できれば　いいんだが<⋯>"
-	done
+	text_far _ViridianGymHiker2AfterBattleText
+	text_end
 
 ViridianGymCooltrainerM2Text:
 	text_asm
@@ -410,18 +344,16 @@ ViridianGymCooltrainerM2Text:
 	jp TextScriptEnd
 
 ViridianGymCooltrainerM2BattleText:
-	text "しんに　つよい　<TRAINER>は"
-	line "かちかたも　うつくしい　ものだ！"
-	done
+	text_far _ViridianGymCooltrainerM2BattleText
+	text_end
 
 ViridianGymCooltrainerM2EndBattleText:
-	text "てが　すべった<⋯>！"
-	prompt
+	text_far _ViridianGymCooltrainerM2EndBattleText
+	text_end
 
 ViridianGymCooltrainerM2AfterBattleText:
-	text "こんな　まけかた　したら<⋯>"
-	line "<⋯>　リーダーに　おこられる！"
-	done
+	text_far _ViridianGymCooltrainerM2AfterBattleText
+	text_end
 
 ViridianGymHiker3Text:
 	text_asm
@@ -430,20 +362,16 @@ ViridianGymHiker3Text:
 	jp TextScriptEnd
 
 ViridianGymHiker3BattleText:
-	text "キング　オブ　カラテ！"
-	cont "ここから　さきへは"
-	cont "いかせないぜ！"
-	done
+	text_far _ViridianGymHiker3BattleText
+	text_end
 
 ViridianGymHiker3EndBattleText:
-	text "ドッセーッ！"
-	prompt
+	text_far _ViridianGymHiker3EndBattleText
+	text_end
 
 ViridianGymHiker3AfterBattleText:
-	text "ウィース！"
-	line "#　リーグ　めざしてるのか！"
-	cont "ませた　こどもだ！"
-	done
+	text_far _ViridianGymHiker3AfterBattleText
+	text_end
 
 ViridianGymRocker2Text:
 	text_asm
@@ -452,19 +380,16 @@ ViridianGymRocker2Text:
 	jp TextScriptEnd
 
 ViridianGymRocker2BattleText:
-	text "ピシ　ピシッ！"
-	line "ほら！"
-	cont "ビビってるんじゃないよ！"
-	done
+	text_far _ViridianGymRocker2BattleText
+	text_end
 
 ViridianGymRocker2EndBattleText:
-	text "<⋯>　い　いてて！"
-	prompt
+	text_far _ViridianGymRocker2EndBattleText
+	text_end
 
 ViridianGymRocker2AfterBattleText:
-	text "まあ　まて！"
-	line "ゆだん　した　だけだ！"
-	done
+	text_far _ViridianGymRocker2AfterBattleText
+	text_end
 
 ViridianGymCooltrainerM3Text:
 	text_asm
@@ -473,21 +398,16 @@ ViridianGymCooltrainerM3Text:
 	jp TextScriptEnd
 
 ViridianGymCooltrainerM3BattleText:
-	text "トキワ　ジムは"
-	line "ずっと　へいさ　していたが"
-	cont "リーダーが　かえってきて"
-	cont "きょうから　ふっかつだ！"
-	done
+	text_far _ViridianGymCooltrainerM3BattleText
+	text_end
 
 ViridianGymCooltrainerM3EndBattleText:
-	text "<⋯>　さすがだ！"
-	prompt
+	text_far _ViridianGymCooltrainerM3EndBattleText
+	text_end
 
 ViridianGymCooltrainerM3AfterBattleText:
-	text "きみが<⋯>"
-	line "トキワ　リーダーに　かてれば"
-	cont "#リーグに　すすめる　だろう"
-	done
+	text_far _ViridianGymCooltrainerM3AfterBattleText
+	text_end
 
 ViridianGymGymGuideText:
 	text_asm
@@ -503,24 +423,9 @@ ViridianGymGymGuideText:
 	jp TextScriptEnd
 
 ViridianGymGuidePreBattleText:
-	text "おーす！"
-	line "みらいの　チャンピオン！"
-
-	para "トキワ　リーダーの　しょうたいは"
-	line "おれにも　わからん！"
-
-	para "たしかなのは"
-	line "いままでの　リーダーの"
-	cont "だれよりも　つよいって　ことだ！"
-
-	para "それと<⋯>"
-	line "どうも　この　ジムには"
-	cont "じめん　タイプ　#の"
-	cont "つかいてが　あつまってる　らしいぜ"
-	done
+	text_far _ViridianGymGuidePreBattleText
+	text_end
 
 ViridianGymGuidePostBattleText:
-	text "たまげたぜ！"
-	line "トキワの　リーダーが"
-	cont "サカキ　だったとは！"
-	done
+	text_far _ViridianGymGuidePostBattleText
+	text_end

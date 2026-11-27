@@ -16,15 +16,9 @@ LavenderPokecenterNurseText:
 	script_pokecenter_nurse
 
 LavenderPokecenterGentlemanText:
-	text "<ROCKET>の　れんちゅう<⋯>"
-	line "おかね　もうけの　ためなら"
-	cont "どんな　わるい　ことでも　やるのさ"
-	done
+	text_far _LavenderPokecenterGentlemanText
+	text_end
 
 LavenderPokecenterLittleGirlText:
-	text "カラカラの　おかあさんが"
-	line "<ROCKET>から　にげる　ところ"
-	cont "わたしも　みたわ<⋯>"
-
-	para "にげる　とちゅうで　ころされたわ"
-	done
+	text_far _LavenderPokecenterLittleGirlText
+	text_end

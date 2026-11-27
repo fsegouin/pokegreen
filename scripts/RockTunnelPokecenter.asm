@@ -13,15 +13,12 @@ RockTunnelPokecenterNurseText:
 	script_pokecenter_nurse
 
 RockTunnelPokecenterGentlemanText:
-	text "#は　タイプに　よって"
-	line "ゆうりに　たたかえる　あいてと"
-	cont "にがてな　あいてが　いるのだ"
-	done
+	text_far _RockTunnelPokecenterGentlemanText
+	text_end
 
 RockTunnelPokecenterFisherText:
-	text "つかいみち　ないから　きんのたまを"
-	line "うったら　５０００円で　うれた！"
-	done
+	text_far _RockTunnelPokecenterFisherText
+	text_end
 
 RockTunnelPokecenterLinkReceptionistText:
 	script_cable_club_receptionist

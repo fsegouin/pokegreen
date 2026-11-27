@@ -15,9 +15,8 @@ Route16Gate2FLittleBoyText:
 	jp TextScriptEnd
 
 .Text:
-	text "しんぴん　じてんしゃで"
-	line "かのじょと　サイクリングさ！"
-	done
+	text_far _Route16Gate2FLittleBoyText
+	text_end
 
 Route16Gate2FLittleGirlText:
 	text_asm
@@ -26,9 +25,8 @@ Route16Gate2FLittleGirlText:
 	jp TextScriptEnd
 
 .Text:
-	text "うふふ！"
-	line "これから　サイクリングに　いくの"
-	done
+	text_far _Route16Gate2FLittleGirlText
+	text_end
 
 Route16Gate2FLeftBinocularsText:
 	text_asm
@@ -36,10 +34,8 @@ Route16Gate2FLeftBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "タマムシ　デパートが　みえる！"
-	done
+	text_far _Route16Gate2FLeftBinocularsText
+	text_end
 
 Route16Gate2FRightBinocularsText:
 	text_asm
@@ -47,8 +43,5 @@ Route16Gate2FRightBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "むこうに　うみの　うえを　とおる"
-	line "ながーい　みちが　みえる！"
-	done
+	text_far _Route16Gate2FRightBinocularsText
+	text_end

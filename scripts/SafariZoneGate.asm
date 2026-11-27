@@ -142,15 +142,11 @@ SafariZoneGate_TextPointers:
 	dw_const SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText,  TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_GOOD_HAUL_COME_AGAIN
 
 SafariZoneGateSafariZoneWorker1Text:
-	text "サファリ　ゾーンに　ようこそ！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1Text
+	text_end
 
 SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
-	text "この　ひろい　サファリで"
-	line "いろんな　#　とりほうだいの"
-	cont "ゲームが　たった　５００円！"
-
-	para "さっそく　やりますか？@"
+	text_far _SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText
 	text_asm
 	ld a, MONEY_BOX
 	ld [wTextBoxID], a
@@ -213,34 +209,21 @@ SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	jp TextScriptEnd
 
 .MakePaymentText
-	text "それでは<⋯>！"
-	line "５００円　いただきまーす！"
-
-	para "ここでは　サファリ　せんようの"
-	line "モンスターボールを　つかいます！"
-	cont "<⋯>　これです！"
-
-	para "<PLAYER>は　うけつけ　から"
-	line "サファリボール　３０こ　もらった！@"
+	text_far _SafariZoneGateSafariZoneWorker1ThatllBe500PleaseText
 	sound_get_item_1
-	text_start
-
-	para "のこり　じかんが　なくなるか！"
-	line "サファリボールが　なくなったら"
-	cont "メガホンで　しらせます！"
-	cont "では<⋯>！　ぐっど　らっく！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1CallYouOnThePAText
+	text_end
 
 .PleaseComeAgainText
-	text "そうか<⋯>！　また　きて　ください"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1PleaseComeAgainText
+	text_end
 
 .NotEnoughMoneyText
-	text "あッ　おかねが　たりない！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1NotEnoughMoneyText
+	text_end
 
 SafariZoneGateSafariZoneWorker1LeavingEarlyText:
-	text "もう　おわりに　する？@"
+	text_far _SafariZoneGateSafariZoneWorker1LeavingEarlyText
 	text_asm
 	call YesNoChoice
 	ld a, [wCurrentMenuItem]
@@ -273,19 +256,16 @@ SafariZoneGateSafariZoneWorker1LeavingEarlyText:
 	jp TextScriptEnd
 
 .ReturnSafariBallsText
-	text "サファリボールの"
-	line "のこりは　ぜんぶ　ひきとります！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1ReturnSafariBallsText
+	text_end
 
 .GoodLuckText
-	text "では　がんばって！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1GoodLuckText
+	text_end
 
 SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText:
-	text "ごくろうさま！"
-	line "#　たくさん　とれたかな？"
-	cont "また　あそびに　きてね！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText
+	text_end
 
 SafariZoneGateSafariZoneWorker2Text:
 	text_asm
@@ -302,25 +282,13 @@ SafariZoneGateSafariZoneWorker2Text:
 	jp TextScriptEnd
 
 .FirstTimeHereText
-	text "こんちわ！"
-	line "サファリ　ゲームは　はじめて？"
-	done
+	text_far _SafariZoneGateSafariZoneWorker2FirstTimeHereText
+	text_end
 
 .SafariZoneExplanationText
-	text "サファリ　ゲームは"
-	line "４つの　ゾーンに　わかれてます！"
-
-	para "それぞれに　めずらしい　#が"
-	line "せいそく　してますから"
-	cont "せんようの　サファリボールで"
-	cont "つかまえて　ください！"
-
-	para "ただし　じかんが　なくなるか"
-	line "サファリボールを　ぜんぶ　なげたら"
-	cont "ゲームは　おわり　だよ！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker2SafariZoneExplanationText
+	text_end
 
 .YoureARegularHereText
-	text "おっと　しつれい！"
-	line "じょうれん　さん　だったね！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker2YoureARegularHereText
+	text_end

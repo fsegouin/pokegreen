@@ -9,23 +9,13 @@ CeladonChiefHouse_TextPointers:
 	dw_const CeladonChiefHouseSailorText, TEXT_CELADONCHIEFHOUSE_SAILOR
 
 CeladonChiefHouseChiefText:
-	text "けへへ<⋯>！"
-	line "スロットは　だい　はんじょう！"
-	cont "もうかって　しかたないわ！"
-	done
+	text_far _CeladonChiefHouseChiefText
+	text_end
 
 CeladonChiefHouseRocketText:
-	text "チーフ！"
-
-	para "きょうも　スロットの　うりあげで"
-	line "しいれた　#　２０００ひき"
-	cont "しゅっか　しやした！"
-	done
+	text_far _CeladonChiefHouseRocketText
+	text_end
 
 CeladonChiefHouseSailorText:
-	text "ゲーム　コーナーに　はって　ある"
-	line "ポスターには　さわんな！"
-
-	para "うらに　スイッチが　かくして　ある"
-	line "なんて　こと　ないから！"
-	done
+	text_far _CeladonChiefHouseSailorText
+	text_end

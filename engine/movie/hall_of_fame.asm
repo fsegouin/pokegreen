@@ -8,7 +8,7 @@ AnimateHallOfFame:
 	call DisableLCD
 	ld hl, vBGMap0
 	ld bc, 2 * TILEMAP_AREA
-	ld a, '　'
+	ld a, ' '
 	call FillMemory
 	call EnableLCD
 	ld hl, rLCDC
@@ -92,7 +92,7 @@ AnimateHallOfFame:
 	ret
 
 HallOfFameText:
-	db "でんどう　いり　おめでとう！@"
+	db "HALL OF FAME@"
 
 HoFShowMonOrPlayer:
 	call ClearScreen
@@ -178,9 +178,9 @@ HoFDisplayMonInfo:
 	jp PlayCry
 
 HoFMonInfoText:
-	db   "　レベル／"
-	next "タイプ１／"
-	next "タイプ２／@"
+	db   "LEVEL/"
+	next "TYP1/"
+	next "TYP2/@"
 
 HoFLoadPlayerPics:
 	ld de, RedPicFront
@@ -227,7 +227,7 @@ HoFDisplayPlayerStats:
 	ld de, wPlayTimeHours
 	lb bc, 1, 3
 	call PrintNumber
-	ld [hl], ':'
+	ld [hl], '<COLON>'
 	inc hl
 	ld de, wPlayTimeMinutes
 	lb bc, LEADING_ZEROES | 1, 2
@@ -239,7 +239,7 @@ HoFDisplayPlayerStats:
 	ld de, wPlayerMoney
 	ld c, 3 | LEADING_ZEROES
 	call PrintBCDNumber
-	ld [hl], '円'
+	ld [hl], '¥'
 	ld hl, DexSeenOwnedText
 	call HoFPrintTextAndDelay
 	ld hl, DexRatingText
@@ -250,33 +250,32 @@ HoFPrintTextAndDelay:
 	call PrintText
 	ld c, 120
 	call DelayFrames ; BUG: it should be jp
-; On return from DelayFrames, falls through and starts reading HoFPlayTimeText
-; as code. The resulting sequence is 8 bytes long:
-;		ld b, d
-;		and a
-;		add c
-;		inc l
-;		or [hl]
-;		sbc $50
-;		ret
+; On return from DelayFrames, falls through into the bytes that follow. In the
+; Japanese release these were HoFPlayTimeText ("プレイじかん@") and the first
+; byte of HoFMoneyText, which ran as this 8-byte sequence. The translation keeps
+; the sequence as code, so the bug behaves as in the original, and the English
+; text follows it.
+	ld b, d
+	and a
+	add c
+	inc l
+	or [hl]
+	sbc $50
+	ret
 
 HoFPlayTimeText:
-	db "プレイじかん@"
+	db "PLAY TIME@"
 
 HoFMoneyText:
-	db "のこった　おこづかい@"
+	db "MONEY@"
 
 DexSeenOwnedText:
-	text "#ずかん:みつけたかず@"
-	text_decimal wDexRatingNumMonsSeen, 1, 3
-	text_start
-	line "　　　　　　　つかまえたかず@"
-	text_decimal wDexRatingNumMonsOwned, 1, 3
+	text_far _DexSeenOwnedText
 	text_end
 
 DexRatingText:
-	text "#ずかん　ひょうか:"
-	done
+	text_far _DexRatingText
+	text_end
 
 HoFRecordMonInfo:
 	ld hl, wHallOfFame

@@ -4,9 +4,5 @@ PrintMagazinesText:
 	ret
 
 MagazinesText::
-	text "#　ざっしが　ならんでる！"
-
-	para "<⋯>#　てちょう"
-
-	para "<⋯>#　グラフ"
-	done
+	text_far _MagazinesText
+	text_end

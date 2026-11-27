@@ -32,13 +32,9 @@ Route2GateOaksAideText:
 	jp TextScriptEnd
 
 .FlashExplanationText:
-	text "ひでんの　フラッシュで"
-	line "どんなに　くらいばしょでも"
-	cont "バッチリ　あかるく　なります"
-	done
+	text_far _Route2GateOaksAideFlashExplanationText
+	text_end
 
 Route2GateYoungsterText:
-	text "#が"
-	line "フラッシュを　おぼえたら"
-	cont "イワヤマトンネルが　とおれるね"
-	done
+	text_far _Route2GateYoungsterText
+	text_end

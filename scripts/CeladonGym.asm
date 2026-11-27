@@ -17,10 +17,10 @@ CeladonGym_Script:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "タマムシ@"
+	db "CLDN@" ; タマムシ
 
 .LeaderName:
-	db "エリカ@"
+	db "ERIKA@" ; エリカ
 
 CeladonGymResetScripts:
 	xor a ; SCRIPT_CELADONGYM_DEFAULT
@@ -130,80 +130,28 @@ CeladonGymErikaText:
 	jp TextScriptEnd
 
 .PreBattleText:
-	text "はあーい<⋯>"
-	line "よい　おてんきね"
-	cont "きもち　いい<⋯>"
-
-	para "<⋯>　すー<⋯>　すー"
-	line "<⋯>　あら　いけない"
-	cont "ねて　しまったわ<⋯>　ようこそ"
-
-	para "わたくし　タマムシ　ジムの"
-	line "エリカと　もうします"
-
-	para "おはなを　いけるのが　しゅみで"
-	line "#は　くさタイプ　ばかり"
-
-	para "<⋯>　あら　やだ"
-	line "しあいの　もうしこみ　ですの？"
-
-	para "そんな<⋯>"
-	line "わたくし　まけませんわよ"
-	done
+	text_far _CeladonGymErikaPreBattleText
+	text_end
 
 .ReceivedRainbowBadgeText:
-	text "<⋯>！"
-	line "まいり　ましたわ"
-
-	para "さすが"
-	line "とのがたは　おつよい　ですわ"
-
-	para "この　レインボーバッジ"
-	line "さしあげ　なくては　なりませんね"
-	prompt
+	text_far _CeladonGymErikaReceivedRainbowBadgeText
+	text_end
 
 .PostBattleAdviceText:
-	text "あら　まあ<⋯>"
-	line "ずかんを　つくって　ますのね"
-	cont "ほんとに　えらいわ"
-
-	para "わたし　でしたら"
-	line "きれいな　#しか"
-	cont "ほしく　なりません　もの"
-	done
+	text_far _CeladonGymErikaPostBattleAdviceText
+	text_end
 
 CeladonGymRainbowBadgeInfoText:
-	text "レインボー　バッジで"
-	line "レベル５０　までの　#が"
-	cont "おとなしく　いうこと　きき　ます"
-
-	para "そして<⋯>　かいりきの　わざが"
-	line "たたかって　なくても　つかえます"
-
-	para "それから<⋯>"
-	line "よろしかったら"
-	cont "これも　おつかいに　なって！"
-	done
+	text_far _CeladonGymRainbowBadgeInfoText
+	text_end
 
 CeladonGymReceivedTM21Text:
-	text "<PLAYER>は　エリカ　から"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_item_1
-	text_start
-
-	para "<TM>２１の　なかは"
-	line "メガドレイン　です"
-
-	para "あたえた　ダメージの　はんぶんが"
-	line "#の　えいように　なる"
-	cont "すばらしい　わざ　です"
-	done
+	text_far _CeladonGymReceivedTM21Text
+	text_end
 
 CeladonGymTM21NoRoomText:
-	text "おにもつ　いっぱい"
-	done
+	text_far _CeladonGymTM21NoRoomText
+	text_end
 
 CeladonGymCooltrainerF1Text:
 	text_asm
@@ -212,21 +160,16 @@ CeladonGymCooltrainerF1Text:
 	jp TextScriptEnd
 
 CeladonGymCooltrainerF1BattleText:
-	text "あッ！　おとこ！"
-
-	para "ここは　ねー！　おんなのこ　しか"
-	line "はいっちゃ　いけないの！"
-	done
+	text_far _CeladonGymCooltrainerF1BattleText
+	text_end
 
 CeladonGymCooltrainerF1EndBattleText:
-	text "らんぼう　なんだから"
-	prompt
+	text_far _CeladonGymCooltrainerF1EndBattleText
+	text_end
 
 CeladonGymCooltrainerF1AfterBattleText:
-	text "ベー！"
-	line "エリカさんに"
-	cont "やられ　ちゃえば　いいのよ"
-	done
+	text_far _CeladonGymCooltrainerF1AfterBattleText
+	text_end
 
 CeladonGymBeauty1Text:
 	text_asm
@@ -235,22 +178,16 @@ CeladonGymBeauty1Text:
 	jp TextScriptEnd
 
 CeladonGymBeauty1BattleText:
-	text "あら！"
-	line "おんな　ばっかりで"
-	cont "たいくつ　してたのよ！"
-	done
+	text_far _CeladonGymBeauty1BattleText
+	text_end
 
 CeladonGymBeauty1EndBattleText:
-	text "やんなっちゃう"
-	prompt
+	text_far _CeladonGymBeauty1EndBattleText
+	text_end
 
 CeladonGymBeauty1AfterBattleText:
-	text "くさに　よわい　のは"
-	line "みず　タイプ　だけ　じゃ　ないわ"
-
-	para "じめん　タイプ　と　いわ　タイプも"
-	line "わたし　たちの　えじきよ！"
-	done
+	text_far _CeladonGymBeauty1AfterBattleText
+	text_end
 
 CeladonGymCooltrainerF2Text:
 	text_asm
@@ -259,19 +196,16 @@ CeladonGymCooltrainerF2Text:
 	jp TextScriptEnd
 
 CeladonGymCooltrainerF2BattleText:
-	text "あれー！　あんた　さっき"
-	line "ここ　のぞいてた　おとこ　じゃない？"
-	done
+	text_far _CeladonGymCooltrainerF2BattleText
+	text_end
 
 CeladonGymCooltrainerF2EndBattleText:
-	text "おめめ　ぱちくり"
-	prompt
+	text_far _CeladonGymCooltrainerF2EndBattleText
+	text_end
 
 CeladonGymCooltrainerF2AfterBattleText:
-	text "あんた"
-	line "ほんとに　のぞき　じゃない？"
-	cont "さいきん　おおい　のよ"
-	done
+	text_far _CeladonGymCooltrainerF2AfterBattleText
+	text_end
 
 CeladonGymBeauty2Text:
 	text_asm
@@ -280,24 +214,16 @@ CeladonGymBeauty2Text:
 	jp TextScriptEnd
 
 CeladonGymBeauty2BattleText:
-	text "ねえ<⋯>　みて！"
-	line "これ　わたしの　#！"
-
-	para "くさ　タイプは　そだてる　のが"
-	line "らくな　ところが　いいわ"
-	done
+	text_far _CeladonGymBeauty2BattleText
+	text_end
 
 CeladonGymBeauty2EndBattleText:
-	text "やーん！"
-	prompt
+	text_far _CeladonGymBeauty2EndBattleText
+	text_end
 
 CeladonGymBeauty2AfterBattleText:
-	text "うちの　ジムは　つかう　#"
-	line "ぜーんぶ　くさ　タイプ！"
-
-	para "だって　#の　ほかに"
-	line "いけばな　きょうしつ　やってるから"
-	done
+	text_far _CeladonGymBeauty2AfterBattleText
+	text_end
 
 CeladonGymCooltrainerF3Text:
 	text_asm
@@ -306,20 +232,16 @@ CeladonGymCooltrainerF3Text:
 	jp TextScriptEnd
 
 CeladonGymCooltrainerF3BattleText:
-	text "こら！　むし　#　とか"
-	line "ほのお　#　は　きらい　なの"
-	cont "ここに　もち　こまないでよ！"
-	done
+	text_far _CeladonGymCooltrainerF3BattleText
+	text_end
 
 CeladonGymCooltrainerF3EndBattleText:
-	text "あ！　こいつう！"
-	prompt
+	text_far _CeladonGymCooltrainerF3EndBattleText
+	text_end
 
 CeladonGymCooltrainerF3AfterBattleText:
-	text "きみねー！　リーダーの　エリカさんは"
-	line "おしとやか　だけど　このへん　じゃ"
-	cont "ゆうめいな　<TRAINER>　なんだから！"
-	done
+	text_far _CeladonGymCooltrainerF3AfterBattleText
+	text_end
 
 CeladonGymBeauty3Text:
 	text_asm
@@ -328,20 +250,16 @@ CeladonGymBeauty3Text:
 	jp TextScriptEnd
 
 CeladonGymBeauty3BattleText:
-	text "あなた　ごしゅみは<⋯>？"
-	line "<⋯>　はい！"
-	cont "#を　しょうしょう"
-	done
+	text_far _CeladonGymBeauty3BattleText
+	text_end
 
 CeladonGymBeauty3EndBattleText:
-	text "けっこうな　おてまえで"
-	prompt
+	text_far _CeladonGymBeauty3EndBattleText
+	text_end
 
 CeladonGymBeauty3AfterBattleText:
-	text "わたし　らいしゅう　おみあい　なの"
-	line "#　さそわれても　はしたない"
-	cont "たたかい　しない　ように　しなきゃ"
-	done
+	text_far _CeladonGymBeauty3AfterBattleText
+	text_end
 
 CeladonGymCooltrainerF4Text:
 	text_asm
@@ -350,19 +268,13 @@ CeladonGymCooltrainerF4Text:
 	jp TextScriptEnd
 
 CeladonGymCooltrainerF4BattleText:
-	text "タマムシ　ジムに　ようこそ！"
-
-	para "おんなのこ　だからって"
-	line "ゆだん　しない　ほうが　いいわよ！"
-	done
+	text_far _CeladonGymCooltrainerF4BattleText
+	text_end
 
 CeladonGymCooltrainerF4EndBattleText:
-	text "やる　じゃない！"
-	prompt
+	text_far _CeladonGymCooltrainerF4EndBattleText
+	text_end
 
 CeladonGymCooltrainerF4AfterBattleText:
-	text "きょうは　つよい　#"
-	line "もって　こなかった　から<⋯>"
-
-	para "こんど　やる　ときは　まけないわ"
-	done
+	text_far _CeladonGymCooltrainerF4AfterBattleText
+	text_end

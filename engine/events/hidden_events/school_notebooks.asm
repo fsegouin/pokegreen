@@ -6,18 +6,7 @@ PrintNotebookText:
 	jp PrintPredefTextID
 
 TMNotebook::
-	text "<TM>の　パンフレットだ！"
-	line "<⋯>　<⋯>"
-
-	para "<TM>は"
-	line "ぜんぶで　５０しゅるい！"
-
-	para "ひでんマシンは"
-	line "つかっても　なくならない　タイプ"
-	cont "ぜんぶで　５しゅるい　あります"
-
-	para "<⋯>　シルフ　カンパニー@"
-	text_waitbutton
+	text_far _TMNotebook
 	text_end
 
 ViridianSchoolNotebook::
@@ -50,62 +39,25 @@ TurnPageSchoolNotebook:
 	ret
 
 TurnPageText:
-	text "つぎのページ　あけちゃおうか？"
-	done
+	text_far _TurnPageText
+	text_end
 
 ViridianSchoolNotebookText5:
-	text "おんなのこ『あー！"
-	line "ノート　みちゃ　だめ！@"
-	text_waitbutton
+	text_far _ViridianSchoolNotebookText5
 	text_end
 
 ViridianSchoolNotebookText1:
-	text "ノートを　のぞいた！"
-
-	para "１ページめ　<⋯>"
-
-	para "#は"
-	line "モンスターボールで　つかまえて"
-	cont "６つまで　もち　あるける"
-
-	para "#を　そだてて　たたかわせる"
-	line "ひとを　#　<TRAINER>という"
-	prompt
+	text_far _ViridianSchoolNotebookText1
+	text_end
 
 ViridianSchoolNotebookText2:
-	text "２ページめ　<⋯>"
-
-	para "#を　つかまえる　ときは"
-	line "まず　よわらせてから！"
-	cont "どくや　やけどで"
-
-	para "よわらせても　いいよ！"
-	line "げんきだと　うまく　とれないかも"
-	prompt
+	text_far _ViridianSchoolNotebookText2
+	text_end
 
 ViridianSchoolNotebookText3:
-	text "３ページめ　<⋯>"
-
-	para "#どうしを　たたかわせ"
-	line "かつことは　<TRAINER>に　とって"
-	cont "さいこうの　よろこび　である！"
-
-	para "かくちの　#　ジムでは"
-	line "いつも　はげしい"
-	cont "たたかいが　くりひろげられてる！"
-	prompt
+	text_far _ViridianSchoolNotebookText3
+	text_end
 
 ViridianSchoolNotebookText4:
-	text "４ページめ　<⋯>"
-
-	para "#<TRAINER>の　もくひょうは"
-	line "かくちの　ジムに　いる"
-
-	para "つよい　<TRAINER>"
-	line "８にんしゅうを　たおすこと！"
-
-	para "さらに　#リーグ　ほんぶには"
-	line "<⋯>　もうれつに　つよい！"
-
-	para "してんのうが　くんりん　してる！"
-	prompt
+	text_far _ViridianSchoolNotebookText4
+	text_end

@@ -6,26 +6,24 @@ TextScriptEnd::
 	ret
 
 ExclamationText::
-	text "！"
-	done
+	text_far _ExclamationText
+	text_end
 
 GroundRoseText::
-	text "どこかで　じめんがもりあがった！"
-	done
+	text_far _GroundRoseText
+	text_end
 
 BoulderText::
-	text "「かいりき」　で　うごかせるかも<⋯>"
-	done
+	text_far _BoulderText
+	text_end
 
 MartSignText::
-	text "#　グッズが　いっぱい！"
-	line "フレンドリィショップ"
-	done
+	text_far _MartSignText
+	text_end
 
 PokeCenterSignText::
-	text "#の　たいりょく　かいふく！"
-	line "#センター"
-	done
+	text_far _PokeCenterSignText
+	text_end
 
 PickUpItemText::
 	text_asm

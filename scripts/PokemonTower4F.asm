@@ -35,19 +35,16 @@ PokemonTower4FChanneler1Text:
 	jp TextScriptEnd
 
 PokemonTower4FChanneler1BattleText:
-	text "うぐぐ<⋯>　ゆうれいめ<⋯>"
-	line "<⋯>ケーッ！"
-	done
+	text_far _PokemonTower4FChanneler1BattleText
+	text_end
 
 PokemonTower4FChanneler1EndBattleText:
-	text "はっ！"
-	line "ゆ　ゆうれいは　どこじゃ"
-	prompt
+	text_far _PokemonTower4FChanneler1EndBattleText
+	text_end
 
 PokemonTower4FChanneler1AfterBattleText:
-	text "むう<⋯>"
-	line "ゆめを　みてた　ようじゃ"
-	done
+	text_far _PokemonTower4FChanneler1AfterBattleText
+	text_end
 
 PokemonTower4FChanneler2Text:
 	text_asm
@@ -56,18 +53,16 @@ PokemonTower4FChanneler2Text:
 	jp TextScriptEnd
 
 PokemonTower4FChanneler2BattleText:
-	text "イッ<⋯>　ショ<⋯>　ニ<⋯>"
-	line "<⋯>　ノロ<⋯>ワレ！"
-	done
+	text_far _PokemonTower4FChanneler2BattleText
+	text_end
 
 PokemonTower4FChanneler2EndBattleText:
-	text "<⋯>はっ！"
-	prompt
+	text_far _PokemonTower4FChanneler2EndBattleText
+	text_end
 
 PokemonTower4FChanneler2AfterBattleText:
-	text "<⋯>どうしても　ゆうれいの"
-	line "しょうたいが　わからない<⋯>"
-	done
+	text_far _PokemonTower4FChanneler2AfterBattleText
+	text_end
 
 PokemonTower4FChanneler3Text:
 	text_asm
@@ -76,15 +71,13 @@ PokemonTower4FChanneler3Text:
 	jp TextScriptEnd
 
 PokemonTower4FChanneler3BattleText:
-	text "フフフッ<⋯>！"
-	line "<⋯>　カテ<⋯>　ルカーッ！"
-	done
+	text_far _PokemonTower4FChanneler3BattleText
+	text_end
 
 PokemonTower4FChanneler3EndBattleText:
-	text "<⋯>ん　わしは？"
-	prompt
+	text_far _PokemonTower4FChanneler3EndBattleText
+	text_end
 
 PokemonTower4FChanneler3AfterBattleText:
-	text "ふう！　#の"
-	line "さまよえる　れいよ　やすらかに<⋯>"
-	done
+	text_far _PokemonTower4FChanneler3AfterBattleText
+	text_end

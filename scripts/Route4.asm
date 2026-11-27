@@ -27,10 +27,8 @@ Route4_TextPointers:
 	db -1 ; end
 
 Route4CooltrainerF1Text:
-	text "いたッ！"
-	line "つまづいて　ころんじゃった"
-	cont "#の　イシツブテだわ！"
-	done
+	text_far _Route4CooltrainerF1Text
+	text_end
 
 Route4CooltrainerF2Text:
 	text_asm
@@ -39,28 +37,21 @@ Route4CooltrainerF2Text:
 	jp TextScriptEnd
 
 Route4CooltrainerF2BattleText:
-	text "わたし　オツキミやまに"
-	line "キノコの　#　とりに　きたの！"
-	done
+	text_far _Route4CooltrainerF2BattleText
+	text_end
 
 Route4CooltrainerF2EndBattleText:
-	text "せっかく　とったのに！"
-	prompt
+	text_far _Route4CooltrainerF2EndBattleText
+	text_end
 
 Route4CooltrainerF2AfterBattleText:
-	text "このあたりは"
-	line "もう　キノコ　みつかんないかも"
-
-	para "だって　あたしが"
-	line "ぜんぶ　とっちゃったもん"
-	done
+	text_far _Route4CooltrainerF2AfterBattleText
+	text_end
 
 Route4MtMoonSignText:
-	text "ここは　オツキミやま"
-	line "<⋯>　どうくつ　いりぐち"
-	done
+	text_far _Route4MtMoonSignText
+	text_end
 
 Route4SignText:
-	text "ここは　４ばん　どうろ"
-	line "オツキミやま　<⋯>　ハナダ　シティ"
-	done
+	text_far _Route4SignText
+	text_end

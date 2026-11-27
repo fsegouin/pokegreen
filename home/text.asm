@@ -19,7 +19,7 @@ TextBoxBorder::
 	push hl
 	ld a, '│'
 	ld [hli], a
-	ld a, '　'
+	ld a, ' '
 	call .PlaceChars
 	ld [hl], '│'
 	pop hl
@@ -90,7 +90,7 @@ PlaceNextChar::
 	dict '<TM>',      TMChar
 	dict '<TRAINER>', TrainerChar
 	dict '<CONT>',    ContText
-	dict '<⋯>',      SixDotsChar
+	dict '<……>',      SixDotsChar
 	dict '<DONE>',    DoneText
 	dict '<PROMPT>',  PromptText
 	dict '<TARGET>',  PlaceMoveTargetsName
@@ -182,9 +182,8 @@ NullChar::
 	ret
 
 TextIDErrorText:: ; "[hTextID] ERROR."
-	text_decimal hTextID, 1, 2
-	text "エラー"
-	done
+	text_far _TextIDErrorText
+	text_end
 
 MACRO print_name
 	push de
@@ -234,13 +233,13 @@ PlaceCommandCharacter::
 	inc de
 	jp PlaceNextChar
 
-TMCharText::      db "わざマシン@"
-TrainerCharText:: db "トレーナー@"
-PCCharText::      db "パソコン@"
-RocketCharText::  db "ロケットだん@"
-PlacePOKeText::   db "ポケモン@"
-SixDotsCharText:: db "⋯⋯@"
-EnemyText::       db "てきの　@"
+TMCharText::      db "TM@" ; わざマシン
+TrainerCharText:: db "TRNR@" ; トレーナー: in-game trades store this code as the OT name, which has 5 tiles
+PCCharText::      db "PC@" ; パソコン
+RocketCharText::  db "ROCKET@" ; ロケットだん
+PlacePOKeText::   db "POKé@" ; ポケモン
+SixDotsCharText:: db "……@"
+EnemyText::       db "Enemy @" ; てきの
 
 ContText::
 	push de
@@ -267,7 +266,7 @@ PromptText::
 .ok
 	call ProtectedDelay3
 	call ManualTextScroll
-	ld a, '　'
+	ld a, ' '
 	ldcoord_a 18, 16
 
 DoneText::
@@ -301,7 +300,7 @@ _ContText::
 	push de
 	call ManualTextScroll
 	pop de
-	ld a, '　'
+	ld a, ' '
 	ldcoord_a 18, 16
 _ContTextNoPause::
 	push de
@@ -326,7 +325,7 @@ ScrollTextUpOneLine::
 	dec b
 	jr nz, .copyText
 	hlcoord 1, 16
-	ld a, '　'
+	ld a, ' '
 	ld b, SCREEN_WIDTH - 2
 .clearText
 	ld [hli], a
@@ -467,7 +466,7 @@ TextCommand_PROMPT_BUTTON::
 	push bc
 	call ManualTextScroll ; blink arrow and wait for A or B to be pressed
 	pop bc
-	ld a, '　'
+	ld a, ' '
 	ldcoord_a 18, 16 ; overwrite down arrow with blank space
 	pop hl
 	jp NextTextCommand
@@ -475,7 +474,7 @@ TextCommand_PROMPT_BUTTON::
 TextCommand_SCROLL::
 ; pushes text up two lines and sets the BC cursor to the border tile
 ; below the first character column of the text box.
-	ld a, '　'
+	ld a, ' '
 	ldcoord_a 18, 16 ; place blank space in lower right corner of dialogue text box
 	call ScrollTextUpOneLine
 	call ScrollTextUpOneLine
@@ -590,7 +589,7 @@ TextCommand_DOTS::
 	ld l, c
 
 .loop
-	ld a, '⋯'
+	ld a, '…'
 	ld [hli], a
 	push de
 	call Joypad
@@ -615,6 +614,32 @@ TextCommand_WAIT_BUTTON::
 	call ManualTextScroll
 	pop bc
 	pop hl
+	jp NextTextCommand
+
+TextCommand_FAR::
+; write text from a different bank (little endian)
+	pop hl
+	ldh a, [hLoadedROMBank]
+	push af
+
+	ld a, [hli]
+	ld e, a
+	ld a, [hli]
+	ld d, a
+	ld a, [hli]
+
+	ldh [hLoadedROMBank], a
+	ld [rROMB], a
+
+	push hl
+	ld l, e
+	ld h, d
+	call TextCommandProcessor
+	pop hl
+
+	pop af
+	ldh [hLoadedROMBank], a
+	ld [rROMB], a
 	jp NextTextCommand
 
 TextCommandJumpTable::
@@ -642,3 +667,4 @@ TextCommandJumpTable::
 	dw TextCommand_SOUND         ; TX_SOUND_CRY_NIDORINA
 	dw TextCommand_SOUND         ; TX_SOUND_CRY_PIDGEOT
 	dw TextCommand_SOUND         ; TX_SOUND_CRY_DEWGONG
+	dw TextCommand_FAR           ; TX_FAR

@@ -11,27 +11,21 @@ CinnabarLab_TextPointers:
 	dw_const CinnabarLabTestingRoomSignText, TEXT_CINNABARLAB_TESTING_ROOM_SIGN
 
 CinnabarLabFishingGuruText:
-	text "ここでは　まいにち"
-	line "#の　けんきゅうを　してます"
-
-	para "あと　めずらしい　#などを"
-	line "もちこんでくる　おきゃくさんも"
-	cont "いらっしゃい　ますね"
-	done
+	text_far _CinnabarLabFishingGuruText
+	text_end
 
 CinnabarLabPhotoText:
-	text "グレン　ラボラトリーの　そうせつしゃ"
-	line "フジはかせの　しゃしんだ！"
-	done
+	text_far _CinnabarLabPhotoText
+	text_end
 
 CinnabarLabMeetingRoomSignText:
-	text "#　ラボ　おうせつしつ"
-	done
+	text_far _CinnabarLabMeetingRoomSignText
+	text_end
 
 CinnabarLabRAndDSignText:
-	text "#　ラボ　けんきゅうしつ"
-	done
+	text_far _CinnabarLabRAndDSignText
+	text_end
 
 CinnabarLabTestingRoomSignText:
-	text "#　ラボ　じっけんしつ"
-	done
+	text_far _CinnabarLabTestingRoomSignText
+	text_end

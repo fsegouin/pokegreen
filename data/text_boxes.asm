@@ -37,52 +37,52 @@ TextBoxTextAndCoordTable:
 	text_box_text JP_POKEDEX_MENU_TEMPLATE,          11,  8, 19, 17, PokedexMenuText,         12, 10
 
 BuySellQuitText:
-	db   "かいに　きた"
-	next "うりに　きた"
-	next "べつに　いいです@"
+	db   "BUY"
+	next "SELL"
+	next "QUIT@"
 
 	db "@" ; unused
 
 UseTossText:
-	db   "つかう"
-	next "すてる@"
+	db   "USE" ; つかう
+	next "TOS@" ; すてる
 
 SaveMessageText:
-	db   "きろく"
-	next "メッセージ@"
+	db   "SAVE" ; きろく
+	next "TEXT@" ; メッセージ
 
 SpeedOptionsText:
-	db   "はやい"
-	next "おそい@"
+	db   "FST" ; はやい
+	next "SLW@" ; おそい
 
 MoneyText:
-	db "おかね@"
+	db "MONEY@"
 
 MochimonoText:
-	db "もちもの@"
+	db "ITEMS@" ; もちもの
 
 MainMenuText:
-	db   "つづきから"
-	next "さいしょから@"
+	db   "CONTINUE"
+	next "NEW GAME@"
 
 BattleMenuText:
-	db   "たたかう　どうぐ"
-	next "#　にげる@"
+	db   "FGHT BAG" ; たたかう　どうぐ
+	next "<PK><MN>   RUN@" ; #　にげる
 
 SafariZoneBattleMenuText:
-	db   "サファリボール×　　　エサをなげる"
-	next "いしをなげる　　　　　にげる@"
+	db   "BALL   ×   BAIT"
+	next "THROW ROCK RUN@"
 
 SwitchStatsCancelText:
-	db   "とりかえる"
-	next "つよさをみる"
-	next "キャンセル@"
+	db   "SWITCH"
+	next "STATS"
+	next "CANCEL@"
 
 AhText:
-	db "アッ！@"
+	db "AH!@"
 
 PokedexMenuText:
-	db   "データをみる"
-	next "なきごえ"
-	next "ぶんぷをみる"
-	next "キャンセル@"
+	db   "DATA"
+	next "CRY"
+	next "AREA"
+	next "CANCEL@"

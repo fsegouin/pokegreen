@@ -76,34 +76,24 @@ PokemonMansion2FSuperNerdText:
 	jp TextScriptEnd
 
 PokemonMansion2FSuperNerdBattleText:
-	text "この　やしき　しかけが　してあって"
-	line "なかなか　すすめませんぜ！"
-	done
+	text_far _PokemonMansion2FSuperNerdBattleText
+	text_end
 
 PokemonMansion2FSuperNerdEndBattleText:
-	text "わーッ！"
-	line "ふろしきの　なかみが"
-	prompt
+	text_far _PokemonMansion2FSuperNerdEndBattleText
+	text_end
 
 PokemonMansion2FSuperNerdAfterBattleText:
-	text "ひみつの　スイッチを　おすと"
-	line "ふたつの　とびらが"
-	cont "たがい　ちがいに　ひらくんでさ"
-	done
+	text_far _PokemonMansion2FSuperNerdAfterBattleText
+	text_end
 
 PokemonMansion2FDiary1Text:
-	text "にっき　７がつ５か"
-	line "ここは　みなみアメリカの　ギアナ"
-
-	para "ジャングルの　おくちで"
-	line "しんしゅの　#を　はっけん"
-	done
+	text_far _PokemonMansion2FDiary1Text
+	text_end
 
 PokemonMansion2FDiary2Text:
-	text "にっき　７がつ１０か"
-	line "しんはっけんの　#を"
-	cont "わたしは　ミュウと　なづけた"
-	done
+	text_far _PokemonMansion2FDiary2Text
+	text_end
 
 PokemonMansion2FSwitchText:
 	text_asm
@@ -132,15 +122,13 @@ PokemonMansion2FSwitchText:
 	jp TextScriptEnd
 
 .Text:
-	text "ひみつの　スイッチが　ある！"
-
-	para "おして　みますか？"
-	done
+	text_far _PokemonMansion2FSwitchText
+	text_end
 
 .PressedText:
-	text "おしてみよう！　<⋯>ポチッとな"
-	prompt
+	text_far _PokemonMansion2FSwitchPressedText
+	text_end
 
 .NotPressed:
-	text "おすのは　あきらめた"
-	done
+	text_far _PokemonMansion2FSwitchNotPressedText
+	text_end

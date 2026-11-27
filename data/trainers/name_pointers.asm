@@ -51,24 +51,24 @@ TrainerNamePointers:
 	dw wTrainerName
 	assert_table_length NUM_TRAINERS
 
-.YoungsterName:     db "たんパン@"
-.BugCatcherName:    db "むしとり@"
-.LassName:          db "ミニスカ@"
-.JrTrainerMName:    db "ボーイ@"
-.JrTrainerFName:    db "ガール@"
-.PokemaniacName:    db "マニア@"
-.SuperNerdName:     db "りかけい@"
-.BurglarName:       db "どろぼう@"
-.EngineerName:      db "オヤジ@"
-.UnusedJugglerName: db "ジャック@"
-.SwimmerName:       db "かいパン@"
-.BeautyName:        db "おねえさん@"
-.RockerName:        db "グループ@"
-.JugglerName:       db "ジャグラー@"
-.BlackbeltName:     db "からて@"
-.ProfOakName:       db "オーキド@"
-.ChiefName:         db "チーフ@"
-.ScientistName:     db "けんきゅういん@"
-.RocketName:        db "だんいん@"
-.CooltrainerMName:  db "エリート♂@"
-.CooltrainerFName:  db "エリート♀@"
+.YoungsterName:     db "YOUNGSTER@" ; たんパン
+.BugCatcherName:    db "BUGCATCHER@" ; むしとり
+.LassName:          db "LASS@" ; ミニスカ
+.JrTrainerMName:    db "JR.TRNR♂@" ; ボーイ
+.JrTrainerFName:    db "JR.TRNR♀@" ; ガール
+.PokemaniacName:    db "MANIAC@" ; マニア
+.SuperNerdName:     db "NERD@" ; りかけい
+.BurglarName:       db "BURGLAR@" ; どろぼう
+.EngineerName:      db "ENGINEER@" ; オヤジ
+.UnusedJugglerName: db "JACK@" ; ジャック
+.SwimmerName:       db "SWIMMER@" ; かいパン
+.BeautyName:        db "BEAUTY@" ; おねえさん
+.RockerName:        db "ROCKER@" ; グループ
+.JugglerName:       db "JUGGLER@" ; ジャグラー
+.BlackbeltName:     db "KARATE@" ; からて
+.ProfOakName:       db "OAK@" ; オーキド
+.ChiefName:         db "CHIEF@" ; チーフ
+.ScientistName:     db "SCIENTIST@" ; けんきゅういん
+.RocketName:        db "GRUNT@" ; だんいん
+.CooltrainerMName:  db "ELITE♂@" ; エリート♂
+.CooltrainerFName:  db "ELITE♀@" ; エリート♀

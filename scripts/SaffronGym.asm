@@ -17,10 +17,10 @@ SaffronGym_Script:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "ヤマブキ@"
+	db "SFRN@" ; ヤマブキ
 
 .LeaderName:
-	db "ナツメ@"
+	db "SABRN@" ; ナツメ
 
 SaffronGymResetScripts:
 	xor a ; SCRIPT_SAFFRONGYM_DEFAULT
@@ -130,72 +130,32 @@ SaffronGymSabrinaText:
 	jp TextScriptEnd
 
 .Text:
-	text "<⋯>　やっぱり　きたわ！"
-	line "よかんが　したのよ！"
-
-	para "なにげに　スプーンを　なげたら"
-	line "まがって　いらい<⋯>　わたし"
-	cont "エスパー　しょうじょ　なの"
-
-	para "たたかうの　すき　じゃない　けど"
-	line "あなたが　のぞむ　なら"
-	cont "わたしの　ちから"
-	cont "みせて　あげる！"
-	done
+	text_far _SaffronGymSabrinaText
+	text_end
 
 .ReceivedMarshBadgeText:
-	text "まける　なんて<⋯>！"
-	line "とても　ショック！"
-	cont "でも　まけは　まけ<⋯>！"
-
-	para "わたしの　しょうぶの　あまさを"
-	line "いさぎよく　みとめるわ！"
-
-	para "かった　あかしに"
-	line "ゴールド　バッジを"
-	cont "あなたに　さしあげ　ましょう@"
+	text_far _SaffronGymSabrinaReceivedMarshBadgeText
 	sound_get_key_item ; actually plays the second channel of SFX_BALL_POOF due to the wrong music bank being loaded
 	text_promptbutton
 	text_end
 
 .PostBattleAdviceText:
-	text "ちょうのうりょくは　かぎられた"
-	line "ひとの　ちから　では　ないわ！"
-	cont "だれでも　もってるのよ！"
-	cont "ただ　それに　きが　つかない　だけ"
-	done
+	text_far _SaffronGymSabrinaPostBattleAdviceText
+	text_end
 
 SaffronGymSabrinaMarshBadgeInfoText:
-	text "ゴールド　バッジで"
-	line "レベル７０　までの　#が"
-	cont "いうことを　ききます！"
-
-	para "それ　いじょう"
-	line "つよい　#は"
-	cont "ソッポ　むいたり　ふてね　したり"
-	cont "あつかいが　たいへん　です！"
-
-	para "だけど　そだて　すぎなきゃ"
-	line "そういう　しんぱいは　むようよ！"
-
-	para "それから<⋯>！"
-	line "<TM>を　もって　いって"
-	done
+	text_far _SaffronGymSabrinaMarshBadgeInfoText
+	text_end
 
 SaffronGymSabrinaReceivedTM46Text:
-	text "<PLAYER>は　ナツメから"
-	line "<TM>４６を　もらった！@"
+	text_far _SaffronGymSabrinaReceivedTM46Text
 	sound_get_item_1
-	text_start
-
-	para "<TM>４６は　サイコウェーブ！"
-	line "きょうりょくな　ねんぱが"
-	cont "おおきな　ダメージを　あたえるわ！"
-	done
+	text_far _TM46ExplanationText
+	text_end
 
 SaffronGymSabrinaTM46NoRoomText:
-	text "あ　にもつが　いっぱいよ"
-	done
+	text_far _SaffronGymSabrinaTM46NoRoomText
+	text_end
 
 SaffronGymChanneler1Text:
 	text_asm
@@ -204,23 +164,16 @@ SaffronGymChanneler1Text:
 	jp TextScriptEnd
 
 SaffronGymChanneler1BattleText:
-	text "ナツメは<⋯>　わたし　より"
-	line "だいぶ　としした　だが！"
-	cont "かのじょを　そんけい　している！"
-	done
+	text_far _SaffronGymChanneler1BattleText
+	text_end
 
 SaffronGymChanneler1EndBattleText:
-	text "およばなかったか！"
-	prompt
+	text_far _SaffronGymChanneler1EndBattleText
+	text_end
 
 SaffronGymChanneler1AfterBattleText:
-	text "しょうぶが　ごかくの　ときは"
-	line "きもちが　つよい　ほうが　かつ！"
-
-	para "ナツメに　かちたい　なら"
-	line "きみも　かちたいッ！　と"
-	cont "つよく　ねんじた　ほうが　いい"
-	done
+	text_far _SaffronGymChanneler1AfterBattleText
+	text_end
 
 SaffronGymYoungster1Text:
 	text_asm
@@ -229,20 +182,16 @@ SaffronGymYoungster1Text:
 	jp TextScriptEnd
 
 SaffronGymYoungster1BattleText:
-	text "みえない　ちからを　つかう"
-	line "エスパーを　こわいと　おもうか！"
-	done
+	text_far _SaffronGymYoungster1BattleText
+	text_end
 
 SaffronGymYoungster1EndBattleText:
-	text "こういう　ことも"
-	line "あるのか<⋯>"
-	prompt
+	text_far _SaffronGymYoungster1EndBattleText
+	text_end
 
 SaffronGymYoungster1AfterBattleText:
-	text "エスパーに　ゆうりな　もの？"
-	line "<⋯>　はははーッ！"
-	cont "ゆうれい　や　むし　くらい　だぜ！"
-	done
+	text_far _SaffronGymYoungster1AfterBattleText
+	text_end
 
 SaffronGymChanneler2Text:
 	text_asm
@@ -251,22 +200,16 @@ SaffronGymChanneler2Text:
 	jp TextScriptEnd
 
 SaffronGymChanneler2BattleText:
-	text "#は"
-	line "かいぬしに　にるって　しってるか？"
-
-	para "という　ことは<⋯>"
-	line "おまえの　#は　つよいかな？"
-	done
+	text_far _SaffronGymChanneler2BattleText
+	text_end
 
 SaffronGymChanneler2EndBattleText:
-	text "わかった！"
-	prompt
+	text_far _SaffronGymChanneler2EndBattleText
+	text_end
 
 SaffronGymChanneler2AfterBattleText:
-	text "わたしも　まだ　まだ　だ<⋯>"
-	line "サイコキネシス　マスター　して"
-	cont "#に　おしえて　なくては！"
-	done
+	text_far _SaffronGymChanneler2AfterBattleText
+	text_end
 
 SaffronGymYoungster2Text:
 	text_asm
@@ -275,21 +218,16 @@ SaffronGymYoungster2Text:
 	jp TextScriptEnd
 
 SaffronGymYoungster2BattleText:
-	text "きみは　わかってる　だろ？"
-	line "#は　パワー　だけ"
-	cont "あったって　かて　ない　ことを！"
-	done
+	text_far _SaffronGymYoungster2BattleText
+	text_end
 
 SaffronGymYoungster2EndBattleText:
-	text "<⋯>　おれが"
-	line "まける　なんて　ばかな！"
-	prompt
+	text_far _SaffronGymYoungster2EndBattleText
+	text_end
 
 SaffronGymYoungster2AfterBattleText:
-	text "となりの　カラテ　だいおう　だって"
-	line "うちの　ナツメさんに"
-	cont "コテンパンに　やられたんだぜ"
-	done
+	text_far _SaffronGymYoungster2AfterBattleText
+	text_end
 
 SaffronGymChanneler3Text:
 	text_asm
@@ -298,20 +236,16 @@ SaffronGymChanneler3Text:
 	jp TextScriptEnd
 
 SaffronGymChanneler3BattleText:
-	text "きみは　わたしと"
-	line "#を　たたかわせる<⋯>！"
-	done
+	text_far _SaffronGymChanneler3BattleText
+	text_end
 
 SaffronGymChanneler3EndBattleText:
-	text "くっ<⋯>！"
-	line "やはり　わたしが　やぶれたか"
-	prompt
+	text_far _SaffronGymChanneler3EndBattleText
+	text_end
 
 SaffronGymChanneler3AfterBattleText:
-	text "こういう　けっかは　わかってた<⋯>"
-	line "<⋯>　そう！"
-	cont "これが　よち　のうりょく　だ"
-	done
+	text_far _SaffronGymChanneler3AfterBattleText
+	text_end
 
 SaffronGymYoungster3Text:
 	text_asm
@@ -320,25 +254,16 @@ SaffronGymYoungster3Text:
 	jp TextScriptEnd
 
 SaffronGymYoungster3BattleText:
-	text "ナツメさんは　わかく　して"
-	line "この　#　ジムを　しきる"
-	cont "じつりょくしゃ！"
-
-	para "かんたん　には　あわせ　ないぜ！"
-	done
+	text_far _SaffronGymYoungster3BattleText
+	text_end
 
 SaffronGymYoungster3EndBattleText:
-	text "まけて　しまった！"
-	prompt
+	text_far _SaffronGymYoungster3EndBattleText
+	text_end
 
 SaffronGymYoungster3AfterBattleText:
-	text "おしえて　やろう<⋯>"
-	line "かつて　ヤマブキ　には"
-	cont "ふたつの　#　ジムが　あった"
-
-	para "とういつ　しあいに　まけた　のが"
-	line "となりの　かくとう　どうじょうだ！"
-	done
+	text_far _SaffronGymYoungster3AfterBattleText
+	text_end
 
 SaffronGymYoungster4Text:
 	text_asm
@@ -347,25 +272,16 @@ SaffronGymYoungster4Text:
 	jp TextScriptEnd
 
 SaffronGymYoungster4BattleText:
-	text "ヤマブキ　ジム！"
-	cont "またの　なを"
-	cont "エスパー　ようせい　じょ"
-	cont "おまえ<⋯>"
-
-	para "<⋯>　ナツメに　あおうと　してるな？"
-	line "そうだろ！"
-	cont "わかってるんだ！"
-	done
+	text_far _SaffronGymYoungster4BattleText
+	text_end
 
 SaffronGymYoungster4EndBattleText:
-	text "ぐわああ<⋯>！"
-	prompt
+	text_far _SaffronGymYoungster4EndBattleText
+	text_end
 
 SaffronGymYoungster4AfterBattleText:
-	text "<⋯>　そうだ！"
-	line "ひとの　こころを　よむ"
-	cont "のうりょくを　テレパス　という！"
-	done
+	text_far _SaffronGymYoungster4AfterBattleText
+	text_end
 
 SaffronGymGymGuideText:
 	text_asm
@@ -381,23 +297,9 @@ SaffronGymGymGuideText:
 	jp TextScriptEnd
 
 .ChampInMakingText:
-	text "おーす！"
-	line "みらいの　チャンピオン！"
-
-	para "ナツメの　#は"
-	line "ちょうのうりょくを　つかって"
-	cont "おまえの　#を　まどわすぜ！"
-
-	para "とくに<⋯>！　かくとう　#は"
-	line "あいしょうが　わるい！"
-
-	para "パワーを　はっきする　まえに"
-	line "エジキに　なっちまう　からな！"
-	done
+	text_far _SaffronGymGuideChampInMakingText
+	text_end
 
 .BeatSabrinaText:
-	text "ちょうのうりょく<⋯>　か！"
-
-	para "おれに　そんな　ものが　あったら"
-	line "スロットで　あてほうだい　だぜ！"
-	done
+	text_far _SaffronGymGuideBeatSabrinaText
+	text_end

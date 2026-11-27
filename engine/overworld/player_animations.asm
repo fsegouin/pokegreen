@@ -460,17 +460,16 @@ FishingAnim:
 	ret
 
 NoNibbleText:
-	text "つれないなー<⋯>"
-	prompt
+	text_far _NoNibbleText
+	text_end
 
 NothingHereText:
-	text "なにも　いない　みたい<⋯>"
-	prompt
+	text_far _NothingHereText
+	text_end
 
 ItsABiteText:
-	text "おっ！"
-	line "ひいてる　ひいてる！"
-	prompt
+	text_far _ItsABiteText
+	text_end
 
 FishingRodOAM:
 ; specifies how the fishing rod should be drawn on the screen

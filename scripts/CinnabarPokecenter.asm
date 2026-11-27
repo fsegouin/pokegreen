@@ -13,24 +13,12 @@ CinnabarPokecenterNurseText:
 	script_pokecenter_nurse
 
 CinnabarPokecenterCooltrainerFText:
-	text "しんか　キャンセル　つかってる？"
-
-	para "しんか　しようと　するのを"
-	line "とちゅうで　やめさせて"
-	cont "そのままの　かたちで"
-	cont "そだてる　テクニックよ"
-	done
+	text_far _CinnabarPokecenterCooltrainerFText
+	text_end
 
 CinnabarPokecenterGentlemanText:
-	text "きみには　ともだちは　いるかな？"
-
-	para "ともだちと　こうかんして"
-	line "もらった　#は"
-	cont "とても　はやく　そだつと　いう"
-
-	para "ためして　みる　かちは"
-	line "あると　おもうがね"
-	done
+	text_far _CinnabarPokecenterGentlemanText
+	text_end
 
 CinnabarPokecenterLinkReceptionistText:
 	script_cable_club_receptionist

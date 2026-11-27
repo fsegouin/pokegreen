@@ -192,9 +192,8 @@ StartMenu_Pokemon::
 	call GBPalWhiteOutWithDelay3
 	jp .goBackToMap
 .flashLightsAreaText
-	text "まばゆい　ひかりが"
-	line "あたりを　あかるく　てらす<⋯>"
-	prompt
+	text_far _FlashLightsAreaText
+	text_end
 .dig
 	ld a, ESCAPE_ROPE
 	ld [wCurItem], a
@@ -228,21 +227,14 @@ StartMenu_Pokemon::
 	call GBPalWhiteOutWithDelay3
 	jp .goBackToMap
 .warpToLastPokemonCenterText
-	text "さいごに　やすんだ"
-	line "#センターへ　とびます！"
-	done
+	text_far _WarpToLastPokemonCenterText
+	text_end
 .cannotUseTeleportNowText
-	text "ここでは　@"
-	text_ram wNameBuffer
-	text "で"
-	line "テレポートすることは　できません！"
-	prompt
+	text_far _CannotUseTeleportNowText
+	text_end
 .cannotFlyHereText
-	text "ここでは　@"
-	text_ram wNameBuffer
-	text "で"
-	line "そらを　とぶことは　できません！"
-	prompt
+	text_far _CannotFlyHereText
+	text_end
 .softboiled
 	ld hl, wPartyMon1MaxHP
 	ld a, [wWhichPokemon]
@@ -280,8 +272,8 @@ StartMenu_Pokemon::
 	call PrintText
 	jp .loop
 .notHealthyEnoughText
-	text "たいりょくが　たりません！"
-	prompt
+	text_far _NotHealthyEnoughText
+	text_end
 .goBackToMap
 	call RestoreScreenTilesAndReloadTilePatterns
 	jp CloseTextDisplay
@@ -290,9 +282,8 @@ StartMenu_Pokemon::
 	call PrintText
 	jp .loop
 .newBadgeRequiredText
-	text "あたらしい　バッジを　てにするまで"
-	line "まだ　つかえません！"
-	prompt
+	text_far _NewBadgeRequiredText
+	text_end
 
 ; writes a blank tile to all possible menu cursor positions on the party menu
 ErasePartyMenuCursors::
@@ -300,7 +291,7 @@ ErasePartyMenuCursors::
 	ld bc, 2 * SCREEN_WIDTH ; menu cursor positions are 2 rows apart
 	ld a, 6 ; 6 menu cursor positions
 .loop
-	ld [hl], '　'
+	ld [hl], ' '
 	add hl, bc
 	dec a
 	jr nz, .loop
@@ -340,7 +331,7 @@ StartMenu_Item::
 	jp RedisplayStartMenu
 .choseItem
 ; erase menu cursor (blank each tile in front of an item name)
-	ld a, '　'
+	ld a, ' '
 	ldcoord_a 5, 4
 	ldcoord_a 5, 6
 	ldcoord_a 5, 8
@@ -450,13 +441,12 @@ StartMenu_Item::
 	jp ItemMenuLoop
 
 CannotUseItemsHereText:
-	text "ここでは　どうぐを"
-	line "つかうことは　できません"
-	prompt
+	text_far _CannotUseItemsHereText
+	text_end
 
 CannotGetOffHereText:
-	text "おりることが　できない！"
-	prompt
+	text_far _CannotGetOffHereText
+	text_end
 
 INCLUDE "data/items/use_party.asm"
 
@@ -493,7 +483,7 @@ DrawTrainerInfo:
 	predef DisplayPicCenteredOrUpperRight
 	call DisableLCD
 	hlcoord 0, 2
-	ld a, '　'
+	ld a, ' '
 	call TrainerInfo_DrawVerticalLine
 	hlcoord 1, 2
 	call TrainerInfo_DrawVerticalLine
@@ -566,7 +556,7 @@ DrawTrainerInfo:
 	ld de, wPlayerMoney
 	ld c, 3 | LEADING_ZEROES | LEFT_ALIGN
 	call PrintBCDNumber
-	ld [hl], '円'
+	ld [hl], '¥'
 	hlcoord 9, 6
 	ld de, wPlayTimeHours
 	lb bc, LEFT_ALIGN | 1, 3
@@ -582,9 +572,9 @@ TrainerInfo_FarCopyData:
 	jp FarCopyData2
 
 TrainerInfo_NameMoneyTimeText:
-	db   "なまえ／"
-	next "おこづかい／"
-	next "プレイじかん／@"
+	db   "NM/" ; なまえ／
+	next "MONEY/"
+	next "TIME/@"
 
 ; $76 is a circle tile
 TrainerInfo_BadgesText:
@@ -684,7 +674,7 @@ SwitchPartyMon_ClearGfx:
 	ld bc, SCREEN_WIDTH * 2
 	call AddNTimes
 	ld c, SCREEN_WIDTH * 2
-	ld a, '　'
+	ld a, ' '
 .clearMonBGLoop ; clear the mon's row in the party menu
 	ld [hli], a
 	dec c

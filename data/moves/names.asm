@@ -1,168 +1,168 @@
 MoveNames::
 	list_start MOVE_NAME_LENGTH - 1
-	li "はたく"
-	li "からてチョップ"
-	li "おうふくビンタ"
-	li "れんぞくパンチ"
-	li "メガトンパンチ"
-	li "ネコにこばん"
-	li "ほのおのパンチ"
-	li "れいとうパンチ"
-	li "かみなりパンチ"
-	li "ひっかく"
-	li "はさむ"
-	li "ハサミギロチン"
-	li "かまいたち"
-	li "つるぎのまい"
-	li "いあいぎり"
-	li "かぜおこし"
-	li "つばさでうつ"
-	li "ふきとばし"
-	li "そらをとぶ"
-	li "しめつける"
-	li "たたきつける"
-	li "つるのムチ"
-	li "ふみつけ"
-	li "にどげり"
-	li "メガトンキック"
-	li "とびげり"
-	li "まわしげり"
-	li "すなかけ"
-	li "ずつき"
-	li "つのでつく"
-	li "みだれづき"
-	li "つのドリル"
-	li "たいあたり"
-	li "のしかかり"
-	li "まきつく"
-	li "とっしん"
-	li "あばれる"
-	li "すてみタックル"
-	li "しっぽをふる"
-	li "どくばり"
-	li "ダブルニードル"
-	li "ミサイルばり"
-	li "にらみつける"
-	li "かみつく"
-	li "なきごえ"
-	li "ほえる"
-	li "うたう"
-	li "ちょうおんぱ"
-	li "ソニックブーム"
-	li "かなしばり"
-	li "ようかいえき"
-	li "ひのこ"
-	li "かえんほうしゃ"
-	li "しろいきり"
-	li "みずでっぽう"
-	li "ハイドロポンプ"
-	li "なみのり"
-	li "れいとうビーム"
-	li "ふぶき"
-	li "サイケこうせん"
-	li "バブルこうせん"
-	li "オーロラビーム"
-	li "はかいこうせん"
-	li "つつく"
-	li "ドリルくちばし"
-	li "じごくぐるま　"
-	li "けたぐり"
-	li "カウンター"
-	li "ちきゅうなげ"
-	li "かいりき"
-	li "すいとる"
-	li "メガドレイン"
-	li "やどりぎのタネ"
-	li "せいちょう"
-	li "はっぱカッター"
-	li "ソーラービーム"
-	li "どくのこな"
-	li "しびれごな"
-	li "ねむりごな"
-	li "はなびらのまい"
-	li "いとをはく"
-	li "りゅうのいかり"
-	li "ほのおのうず"
-	li "でんきショック"
-	li "１０まんボルト"
-	li "でんじは"
-	li "かみなり"
-	li "いわおとし"
-	li "じしん"
-	li "じわれ"
-	li "あなをほる"
-	li "どくどく"
-	li "ねんりき"
-	li "サイコキネシス"
-	li "さいみんじゅつ"
-	li "ヨガのポーズ"
-	li "こうそくいどう"
-	li "でんこうせっか"
-	li "いかり"
-	li "テレポート"
-	li "ナイトヘッド"
-	li "ものまね"
-	li "いやなおと"
-	li "かげぶんしん"
-	li "じこさいせい"
-	li "かたくなる"
-	li "ちいさくなる"
-	li "えんまく"
-	li "あやしいひかり"
-	li "からにこもる"
-	li "まるくなる"
-	li "バリアー"
-	li "ひかりのかべ"
-	li "くろいきり"
-	li "リフレクター"
-	li "きあいだめ"
-	li "がまん"
-	li "ゆびをふる"
-	li "オウムがえし"
-	li "じばく"
-	li "タマゴばくだん"
-	li "したでなめる"
-	li "スモッグ"
-	li "ヘドロこうげき"
-	li "ホネこんぼう"
-	li "だいもんじ"
-	li "たきのぼり"
-	li "からではさむ"
-	li "スピードスター"
-	li "ロケットずつき"
-	li "とげキャノン"
-	li "からみつく"
-	li "ドわすれ"
-	li "スプーンまげ"
-	li "タマゴうみ"
-	li "とびひざげり"
-	li "へびにらみ"
-	li "ゆめくい"
-	li "どくガス"
-	li "たまなげ"
-	li "きゅうけつ"
-	li "あくまのキッス"
-	li "ゴッドバード"
-	li "へんしん"
-	li "あわ"
-	li "ピヨピヨパンチ"
-	li "キノコのほうし"
-	li "フラッシュ"
-	li "サイコウェーブ"
-	li "はねる"
-	li "とける"
-	li "クラブハンマー"
-	li "だいばくはつ"
-	li "みだれひっかき"
-	li "ホネブーメラン"
-	li "ねむる"
-	li "いわなだれ"
-	li "ひっさつまえば"
-	li "かくばる"
-	li "テクスチャー"
-	li "トライアタック"
-	li "いかりのまえば"
-	li "きりさく"
-	li "みがわり"
-	li "わるあがき"
+	li "POUND" ; はたく
+	li "KRTCHOP" ; からてチョップ
+	li "DBLSLAP" ; おうふくビンタ
+	li "CMTPNCH" ; れんぞくパンチ
+	li "MEGAPCH" ; メガトンパンチ
+	li "PAY DAY" ; ネコにこばん
+	li "FIREPCH" ; ほのおのパンチ
+	li "ICEPNCH" ; れいとうパンチ
+	li "THNDPCH" ; かみなりパンチ
+	li "SCRATCH" ; ひっかく
+	li "VICEGRP" ; はさむ
+	li "GUILLTN" ; ハサミギロチン
+	li "RZRWIND" ; かまいたち
+	li "SWRDDNC" ; つるぎのまい
+	li "CUT" ; いあいぎり
+	li "GUST" ; かぜおこし
+	li "WINGATK" ; つばさでうつ
+	li "WHRLWND" ; ふきとばし
+	li "FLY" ; そらをとぶ
+	li "BIND" ; しめつける
+	li "SLAM" ; たたきつける
+	li "VINEWHP" ; つるのムチ
+	li "STOMP" ; ふみつけ
+	li "DBLKICK" ; にどげり
+	li "MEGAKCK" ; メガトンキック
+	li "JUMPKCK" ; とびげり
+	li "ROLLKCK" ; まわしげり
+	li "SANDATK" ; すなかけ
+	li "HEADBUT" ; ずつき
+	li "HORNATK" ; つのでつく
+	li "FURYATK" ; みだれづき
+	li "HRNDRIL" ; つのドリル
+	li "TACKLE" ; たいあたり
+	li "BODYSLM" ; のしかかり
+	li "WRAP" ; まきつく
+	li "TAKEDWN" ; とっしん
+	li "THRASH" ; あばれる
+	li "DBLEDGE" ; すてみタックル
+	li "TAILWHP" ; しっぽをふる
+	li "PSNSTNG" ; どくばり
+	li "TWNEEDL" ; ダブルニードル
+	li "PINMSSL" ; ミサイルばり
+	li "LEER" ; にらみつける
+	li "BITE" ; かみつく
+	li "GROWL" ; なきごえ
+	li "ROAR" ; ほえる
+	li "SING" ; うたう
+	li "SUPRSNC" ; ちょうおんぱ
+	li "SNCBOOM" ; ソニックブーム
+	li "DISABLE" ; かなしばり
+	li "ACID" ; ようかいえき
+	li "EMBER" ; ひのこ
+	li "FLMTHRW" ; かえんほうしゃ
+	li "MIST" ; しろいきり
+	li "WATRGUN" ; みずでっぽう
+	li "HYDPUMP" ; ハイドロポンプ
+	li "SURF" ; なみのり
+	li "ICEBEAM" ; れいとうビーム
+	li "BLIZZRD" ; ふぶき
+	li "PSYBEAM" ; サイケこうせん
+	li "BBLBEAM" ; バブルこうせん
+	li "AURBEAM" ; オーロラビーム
+	li "HYPBEAM" ; はかいこうせん
+	li "PECK" ; つつく
+	li "DRLPECK" ; ドリルくちばし
+	li "SUBMISN" ; じごくぐるま　
+	li "LOWKICK" ; けたぐり
+	li "COUNTER" ; カウンター
+	li "SSMTOSS" ; ちきゅうなげ
+	li "STRNGTH" ; かいりき
+	li "ABSORB" ; すいとる
+	li "MEGADRN" ; メガドレイン
+	li "LCHSEED" ; やどりぎのタネ
+	li "GROWTH" ; せいちょう
+	li "RZRLEAF" ; はっぱカッター
+	li "SLRBEAM" ; ソーラービーム
+	li "PSNPOWD" ; どくのこな
+	li "STNSPOR" ; しびれごな
+	li "SLPPOWD" ; ねむりごな
+	li "PTLDNCE" ; はなびらのまい
+	li "STRSHOT" ; いとをはく
+	li "DRGRAGE" ; りゅうのいかり
+	li "FIRESPN" ; ほのおのうず
+	li "THNDSHK" ; でんきショック
+	li "THNDBLT" ; １０まんボルト
+	li "THNDWAV" ; でんじは
+	li "THUNDER" ; かみなり
+	li "RCKTHRW" ; いわおとし
+	li "ERTHQKE" ; じしん
+	li "FISSURE" ; じわれ
+	li "DIG" ; あなをほる
+	li "TOXIC" ; どくどく
+	li "CONFUSN" ; ねんりき
+	li "PSYCHIC" ; サイコキネシス
+	li "HYPNOSS" ; さいみんじゅつ
+	li "MEDITAT" ; ヨガのポーズ
+	li "AGILITY" ; こうそくいどう
+	li "QCKATK" ; でんこうせっか
+	li "RAGE" ; いかり
+	li "TELPORT" ; テレポート
+	li "NGTSHDE" ; ナイトヘッド
+	li "MIMIC" ; ものまね
+	li "SCREECH" ; いやなおと
+	li "DBLTEAM" ; かげぶんしん
+	li "RECOVER" ; じこさいせい
+	li "HARDEN" ; かたくなる
+	li "MINIMIZ" ; ちいさくなる
+	li "SMKSCRN" ; えんまく
+	li "CNFSRAY" ; あやしいひかり
+	li "WTHDRAW" ; からにこもる
+	li "DEFCURL" ; まるくなる
+	li "BARRIER" ; バリアー
+	li "LGTSCRN" ; ひかりのかべ
+	li "HAZE" ; くろいきり
+	li "REFLECT" ; リフレクター
+	li "FCSENRG" ; きあいだめ
+	li "BIDE" ; がまん
+	li "METRNOM" ; ゆびをふる
+	li "MIRMOVE" ; オウムがえし
+	li "SLFDSTR" ; じばく
+	li "EGGBOMB" ; タマゴばくだん
+	li "LICK" ; したでなめる
+	li "SMOG" ; スモッグ
+	li "SLUDGE" ; ヘドロこうげき
+	li "BONECLB" ; ホネこんぼう
+	li "FIRBLST" ; だいもんじ
+	li "WATRFLL" ; たきのぼり
+	li "CLAMP" ; からではさむ
+	li "SWIFT" ; スピードスター
+	li "SKLBASH" ; ロケットずつき
+	li "SPKCNON" ; とげキャノン
+	li "CNSTRCT" ; からみつく
+	li "AMNESIA" ; ドわすれ
+	li "KINESIS" ; スプーンまげ
+	li "SFTBOIL" ; タマゴうみ
+	li "HIJUMPK" ; とびひざげり
+	li "GLARE" ; へびにらみ
+	li "DRMEATR" ; ゆめくい
+	li "PSN GAS" ; どくガス
+	li "BARRAGE" ; たまなげ
+	li "LCHLIFE" ; きゅうけつ
+	li "LVLKISS" ; あくまのキッス
+	li "SKYATK" ; ゴッドバード
+	li "TRNSFRM" ; へんしん
+	li "BUBBLE" ; あわ
+	li "DZYPNCH" ; ピヨピヨパンチ
+	li "SPORE" ; キノコのほうし
+	li "FLASH" ; フラッシュ
+	li "PSYWAVE" ; サイコウェーブ
+	li "SPLASH" ; はねる
+	li "ACDARMR" ; とける
+	li "CRBHMMR" ; クラブハンマー
+	li "EXPLOSN" ; だいばくはつ
+	li "FRYSWPE" ; みだれひっかき
+	li "BONMRNG" ; ホネブーメラン
+	li "REST" ; ねむる
+	li "RCKSLDE" ; いわなだれ
+	li "HYPFANG" ; ひっさつまえば
+	li "SHARPEN" ; かくばる
+	li "CONVRSN" ; テクスチャー
+	li "TRIATK" ; トライアタック
+	li "SPRFANG" ; いかりのまえば
+	li "SLASH" ; きりさく
+	li "SUBSTIT" ; みがわり
+	li "STRUGGL" ; わるあがき
 	assert_list_length NUM_ATTACKS

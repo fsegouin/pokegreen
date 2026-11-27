@@ -12,33 +12,21 @@ SafariZoneNorth_TextPointers:
 	dw_const SafariZoneNorthTrainerTips3Text,  TEXT_SAFARIZONENORTH_TRAINER_TIPS_3
 
 SafariZoneNorthRestHouseSignText:
-	text "きゅうけい　ハウス　<⋯>　いこい"
-	done
+	text_far _SafariZoneNorthRestHouseSignText
+	text_end
 
 SafariZoneNorthTrainerTips1Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "トレジャー　ハウスは"
-	line "まだ　さきだ！　がんばろう！"
-	done
+	text_far _SafariZoneNorthTrainerTips1Text
+	text_end
 
 SafariZoneNorthSignText:
-	text "ここは　だい２　エリア"
-	done
+	text_far _SafariZoneNorthSignText
+	text_end
 
 SafariZoneNorthTrainerTips2Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "#は　くさむらの　なかに"
-	line "このんで　かくれる！"
-
-	para "なかなか　みつからない　ときは"
-	line "くさむらを　ジグザグに　あるこう！"
-	done
+	text_far _SafariZoneNorthTrainerTips2Text
+	text_end
 
 SafariZoneNorthTrainerTips3Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "トレジャー　ハウスを　みつけると"
-	line "ひでんマシンが　もらえるぞ！"
-	done
+	text_far _SafariZoneNorthTrainerTips3Text
+	text_end

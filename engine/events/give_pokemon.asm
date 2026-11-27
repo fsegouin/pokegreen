@@ -20,7 +20,7 @@ _GivePokemon::
 	callfar SendNewMonToBox
 	ld a, [wCurrentBoxNum]
 	and BOX_NUM_MASK
-	add '１'
+	add '1'
 	ld hl, wStringBuffer
 	ld [hli], a
 	ld [hl], '@'
@@ -60,29 +60,13 @@ SetPokedexOwnedFlag:
 	jp PrintText
 
 GotMonText:
-	text "<PLAYER>は"
-	line "@"
-	text_ram wNameBuffer
-	text "を　てにいれた！@"
-	sound_get_item_1
+	text_far _GotMonText
 	text_end
 
 SentToBoxText:
-	text "#を　もちきれないので"
-	line "<PC>の　ボックス@"
-	text_ram wStringBuffer
-	text "　に"
-	cont "@"
-	text_ram wBoxMonNicks
-	text "を　てんそうした！"
-	done
+	text_far _SentToBoxText
+	text_end
 
 BoxIsFullText:
-	text "#を　もちきれません！"
-
-	para "ボックスも　いっぱいで"
-	line "てんそうできません！"
-
-	para "#センターなどで"
-	line "ボックスを　かえてきて　ください"
-	done
+	text_far _BoxIsFullText
+	text_end

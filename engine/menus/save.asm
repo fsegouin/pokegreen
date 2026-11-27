@@ -26,9 +26,8 @@ TryLoadSaveFile:
 	ret
 
 FileDataDestroyedText:
-	text "フアイルの　データが"
-	line "こわれています！"
-	prompt
+	text_far _FileDataDestroyedText
+	text_end
 
 LoadMainData:
 	ld a, RAMG_SRAM_ENABLE
@@ -186,20 +185,16 @@ SaveTheGame_YesOrNo:
 	ret
 
 WouldYouLikeToSaveText:
-	text "ここまでの　かつやくを"
-	line "#レポートに　かきこみますか？"
-	done
+	text_far _WouldYouLikeToSaveText
+	text_end
 
 GameSavedText:
-	text "<PLAYER>は"
-	line "レポートに　しっかり　かきのこした！"
-	done
+	text_far _GameSavedText
+	text_end
 
 OlderFileWillBeErasedText:
-	text "まえに　かかれた　レポートが"
-	line "きえて　しまいますが"
-	cont "うえから　かいても　いいですか？"
-	done
+	text_far _OlderFileWillBeErasedText
+	text_end
 
 SaveMainData:
 	ld a, RAMG_SRAM_ENABLE
@@ -373,11 +368,8 @@ ChangeBox::
 	ret
 
 WhenYouChangeBoxText:
-	text "#　ボックスを　かえると"
-	line "どうじに　レポートが　かかれます"
-
-	para "<⋯>　それでも　いいですか？"
-	done
+	text_far _WhenYouChangeBoxText
+	text_end
 
 CopyBoxToOrFromSRAM:
 ; copy an entire box from hl to de with b as the SRAM bank
@@ -441,7 +433,7 @@ DisplayChangeBoxMenu:
 	call PlaceString
 	ld a, [wCurrentBoxNum]
 	and BOX_NUM_MASK
-	add '１'
+	add '1'
 	ldcoord_a 9, 2
 	hlcoord 1, 2
 	ld de, BoxNoText
@@ -468,22 +460,21 @@ DisplayChangeBoxMenu:
 	ret
 
 ChooseABoxText:
-	text "#　ボックスを　"
-	line "えらんでください@"
+	text_far _ChooseABoxText
 	text_end
 
 BoxNames:
-	db   "ボックス１"
-	next "ボックス２"
-	next "ボックス３"
-	next "ボックス４"
-	next "ボックス５"
-	next "ボックス６"
-	next "ボックス７"
-	next "ボックス８@"
+	db   "BOX 1"
+	next "BOX 2"
+	next "BOX 3"
+	next "BOX 4"
+	next "BOX 5"
+	next "BOX 6"
+	next "BOX 7"
+	next "BOX 8@"
 
 BoxNoText:
-	db "いまのボックス@"
+	db "BOX No.@" ; いまのボックス
 
 EmptyAllSRAMBoxes:
 ; marks all boxes in SRAM as empty (initialisation for the first time the

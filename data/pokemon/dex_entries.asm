@@ -198,1212 +198,1212 @@ PokedexEntryPointers:
 ; text entry
 
 RhydonDexEntry:
-	db "ドリル@"
+	db "DRILL@" ; ドリル
 	db 19
 	dw 1200
-	db   "しんかして　うしろあし　だけで"
-	next "たつようになった。ツノで　つかれると"
-	next "がんせきにも　あながあいてしまう。@"
+	db   "It evolved to walk"
+	next "on its hind legs."
+	next "Horn pierces rock.@"
 
 KangaskhanDexEntry:
-	db "おやこ@"
+	db "PARENT@" ; おやこ
 	db 22
 	dw 800
-	db   "メスは　おなかの　ふくろに"
-	next "こどもを　いれて　そだてる。"
-	next "れんぞくパンチ　こうげきが　とくい。@"
+	db   "The female raises"
+	next "young in a pouch."
+	next "A COMET PUNCH ace.@"
 
 NidoranMDexEntry:
-	db "どくばり@"
+	db "POISON PIN@" ; どくばり
 	db 5
 	dw 90
-	db   "みみが　おおきく　とおくの　おとを"
-	next "きくとき　はばたくように　うごく。"
-	next "おこると　どくばりを　だす。@"
+	db   "Flaps its big ears"
+	next "to listen afar. If"
+	next "angry, it stings.@"
 
 ClefairyDexEntry:
-	db "ようせい@"
+	db "FAIRY@" ; ようせい
 	db 6
 	dw 75
-	db   "あいくるしい　すがたから"
-	next "ペットように　にんきが　ある。"
-	next "ただし　なかなか　みつけられない。@"
+	db   "Cute looks make it"
+	next "a popular pet, but"
+	next "it's hard to find.@"
 
 SpearowDexEntry:
-	db "ことり@"
+	db "TINY BIRD@" ; ことり
 	db 3
 	dw 20
-	db   "いそがしく　あちこちを　とびまわる。"
-	next "たいりょくは　すくないが"
-	next "オウムがえしを　つかうと　てごわい。@"
+	db   "Flits all around."
+	next "Weak, but tough"
+	next "with MIRROR MOVE.@"
 
 VoltorbDexEntry:
-	db "ボール@"
+	db "BALL@" ; ボール
 	db 5
 	dw 104
-	db   "しょうたい　ふめいの　いきもの。"
-	next "いやなおとを　だしたり　とつぜん"
-	next "じばくする　ことも　あるという。@"
+	db   "A mystery being."
+	next "Said to screech or"
+	next "suddenly explode.@"
 
 NidokingDexEntry:
-	db "ドリル@"
+	db "DRILL@" ; ドリル
 	db 14
 	dw 620
-	db   "いしのように　かたい　ひふと"
-	next "ながく　のびた　ツノが　とくちょう。"
-	next "ツノには　どくもあるので　ちゅうい。@"
+	db   "Has rock-hard skin"
+	next "and a long horn."
+	next "Beware, it's toxic!@"
 
 SlowbroDexEntry:
-	db "やどかり@"
+	db "HERMITCRAB@" ; やどかり
 	db 16
 	dw 785
-	db   "ヤドンが　うみへ　エサを"
-	next "とりにいったとき　シェルダーに"
-	next "しっぽをかまれ　ヤドランになった。@"
+	db   "SLOWPOKE evolved"
+	next "when SHELLDER bit"
+	next "its tail at sea.@"
 
 IvysaurDexEntry:
-	db "たね@"
+	db "SEED@" ; たね
 	db 10
 	dw 130
-	db   "つぼみが　せなかに　ついていて"
-	next "ようぶんを　きゅうしゅうしていくと"
-	next "おおきな　はなが　さくという。@"
+	db   "Has a bud on its"
+	next "back. As it feeds,"
+	next "a big bloom opens.@"
 
 ExeggutorDexEntry:
-	db "やしのみ@"
+	db "COCONUT@" ; やしのみ
 	db 20
 	dw 1200
-	db   "あるく　ねったいうりん　とよばれる。"
-	next "みの　ひとつひとつに　かおがあって"
-	next "それぞれ　いしを　もっている。@"
+	db   "Called the walking"
+	next "jungle. Its heads"
+	next "each have a mind.@"
 
 LickitungDexEntry:
-	db "なめまわし@"
+	db "LICKING@" ; なめまわし
 	db 12
 	dw 655
-	db   "したが　しんちょうの　２ばいもある。"
-	next "エサをとったり　こうげきをしたりと"
-	next "まるで　てのように　うごかせる。@"
+	db   "Its tongue, twice"
+	next "its height, works"
+	next "like a hand.@"
 
 ExeggcuteDexEntry:
-	db "たまご@"
+	db "EGG@" ; たまご
 	db 4
 	dw 25
-	db   "なにかの　たまごの　ようだが"
-	next "じつは　しょくぶつの　タネにちかい"
-	next "いきもの　であることが　わかった。@"
+	db   "Looks like eggs,"
+	next "but it is closer"
+	next "to plant seeds.@"
 
 GrimerDexEntry:
-	db "ヘドロ@"
+	db "SLUDGE@" ; ヘドロ
 	db 9
 	dw 300
-	db   "つきからの　エックスせんをあびた"
-	next "ヘドロが　ベトベターにへんかした。"
-	next "きたないモノが　だいこうぶつ。@"
+	db   "Sludge hit by moon"
+	next "X-rays became it."
+	next "It loves filth.@"
 
 GengarDexEntry:
-	db "シャドー@"
+	db "SHADOW@" ; シャドー
 	db 15
 	dw 405
-	db   "やまで　そうなんしたとき"
-	next "いのちをうばいに　くらやみから"
-	next "あらわれることが　あるという。@"
+	db   "Lost in mountains?"
+	next "It may come out of"
+	next "the dark to kill.@"
 
 NidoranFDexEntry:
-	db "どくばり@"
+	db "POISON PIN@" ; どくばり
 	db 4
 	dw 70
-	db   "ちいさくても　どくばりの　いりょくは"
-	next "きょうれつで　ちゅういが　ひつよう。"
-	next "メスのほうが　つのが　ちいさい。@"
+	db   "Its barbs are very"
+	next "toxic. The female"
+	next "has smaller horns.@"
 
 NidoqueenDexEntry:
-	db "ドリル@"
+	db "DRILL@" ; ドリル
 	db 13
 	dw 60 ; BUG, should be 600
-	db   "かたくて　はりのような　ウロコが"
-	next "からだを　おおっている。"
-	next "こうふんすると　はりが　さかだつ。@"
+	db   "Needle-like scales"
+	next "cover its body and"
+	next "rise when excited.@"
 
 CuboneDexEntry:
-	db "こどく@"
+	db "LONELY@" ; こどく
 	db 4
 	dw 65
-	db   "しにわかれた　ははおやの　ほねを"
-	next "あたまに　かぶっている。さびしいとき"
-	next "おおごえで　なくという。@"
+	db   "Wears its dead"
+	next "mother's skull."
+	next "Wails when lonely.@"
 
 RhyhornDexEntry:
-	db "とげとげ@"
+	db "SPIKES@" ; とげとげ
 	db 10
 	dw 1150
-	db   "あたまは　わるいが　ちからが　つよく"
-	next "こうそうビルも　たいあたりで"
-	next "コナゴナに　ふんさいする。@"
+	db   "Dim, but strong."
+	next "Its TACKLE can"
+	next "smash skyscrapers.@"
 
 LaprasDexEntry:
-	db "のりもの@"
+	db "TRANSPORT@" ; のりもの
 	db 25
 	dw 2200
-	db   "ひとのことばを　りかいする　たかい"
-	next "ちのうをもつ。うみの　うえを"
-	next "ひとをのせて　すすむのが　すき。@"
+	db   "Understands human"
+	next "speech. Loves to"
+	next "ferry people.@"
 
 ArcanineDexEntry:
-	db "でんせつ@"
+	db "LEGENDARY@" ; でんせつ
 	db 19
 	dw 1550
-	db   "ちゅうごくの　いいつたえにある"
-	next "でんせつの　ポケモン。ものすごい"
-	next "スピードで　はしるという。@"
+	db   "A #MON of old"
+	next "Chinese legend. It"
+	next "runs blazing fast.@"
 
 MewDexEntry:
-	db "しんしゅ@"
+	db "NEW SPECIE@" ; しんしゅ
 	db 4
 	dw 40
-	db   "みなみアメリカに　せいそくする"
-	next "ぜつめつしたはずの　#。"
-	next "ちのうがたかく　なんでも　おぼえる。@"
+	db   "Thought extinct,"
+	next "it lives in South"
+	next "America. It's wise.@"
 
 GyaradosDexEntry:
-	db "きょうあく@"
+	db "ATROCIOUS@" ; きょうあく
 	db 65
 	dw 2350
-	db   "ひじょうに　きょうぼうな　せいかく。"
-	next "くちからだす　はかいこうせんは"
-	next "すべてのものを　やきつくす。@"
+	db   "Extremely vicious."
+	next "Its HYPER BEAM"
+	next "burns everything.@"
 
 ShellderDexEntry:
-	db "２まいがい@"
+	db "BIVALVE@" ; ２まいがい
 	db 3
 	dw 40
-	db   "ダイヤモンドよりも　かたいカラに"
-	next "おおわれている。しかし　なかは"
-	next "いがいと　やわらかい。@"
+	db   "Has a shell harder"
+	next "than diamond, but"
+	next "it's soft inside.@"
 
 TentacoolDexEntry:
-	db "くらげ@"
+	db "JELLYFISH@" ; くらげ
 	db 9
 	dw 455
-	db   "すいしょうの　ように　すきとおった"
-	next "めだまから　ふしぎな　ひかりの"
-	next "ビームを　はっしゃする。@"
+	db   "Its eyes, clear as"
+	next "crystal, shoot odd"
+	next "beams of light.@"
 
 GastlyDexEntry:
-	db "ガスじょう@"
+	db "GAS@" ; ガスじょう
 	db 13
 	dw 1
-	db   "うすい　ガスじょうの　せいめいたい。"
-	next "ガスに　つつまれると"
-	next "インドぞうも　２びょうで　たおれる。@"
+	db   "A thin gas being."
+	next "Its gas fells an"
+	next "elephant in 2 sec.@"
 
 ScytherDexEntry:
-	db "かまきり@"
+	db "MANTIS@" ; かまきり
 	db 15
 	dw 560
-	db   "するどいカマで　えものを　きりさき"
-	next "いきのねを　とめる。ごくまれに"
-	next "ハネをつかって　とぶ。@"
+	db   "Its sharp scythes"
+	next "slay prey. It very"
+	next "rarely flies.@"
 
 StaryuDexEntry:
-	db "ほしがた@"
+	db "STARSHAPE@" ; ほしがた
 	db 8
 	dw 345
-	db   "うみべに　おおく　あらわれ"
-	next "よるになると　ちゅうしんが"
-	next "あかく　てんめつする。@"
+	db   "Common on shores."
+	next "At night, its core"
+	next "blinks red.@"
 
 BlastoiseDexEntry:
-	db "こうら@"
+	db "SHELLFISH@" ; こうら
 	db 16
 	dw 855
-	db   "からだが　おもたく　のしかかって"
-	next "あいてを　きぜつさせる。"
-	next "ピンチの　ときは　カラに　かくれる。@"
+	db   "Crushes foes with"
+	next "its heavy body. In"
+	next "a pinch, it hides.@"
 
 PinsirDexEntry:
-	db "くわがた@"
+	db "STAGBEETLE@" ; くわがた
 	db 15
 	dw 550
-	db   "２ほんの　ながい　ツノは　パワフル。"
-	next "いちど　はさまれて　しまったら"
-	next "ちぎれるまで　はなさない。@"
+	db   "Its 2 strong horns"
+	next "won't let go of"
+	next "prey till it rips.@"
 
 TangelaDexEntry:
-	db "ツルじょう@"
+	db "VINE@" ; ツルじょう
 	db 10
 	dw 350
-	db   "ブルーの　つるしょくぶつが"
-	next "からみあい　しょうたいは　みえない。"
-	next "ちかずくものに　からみついてくる。@"
+	db   "Blue vines tangle,"
+	next "hiding its form."
+	next "It snares anyone.@"
 
 GrowlitheDexEntry:
-	db "こいぬ@"
+	db "PUPPY@" ; こいぬ
 	db 7
 	dw 190
-	db   "ひとなつこく　せいじつな　せいかく。"
-	next "てきには　ほえて　かみつき"
-	next "おいはらおう　とする。@"
+	db   "Friendly, loyal."
+	next "Barks and bites to"
+	next "drive off enemies.@"
 
 OnixDexEntry:
-	db "いわへび@"
+	db "ROCK SNAKE@" ; いわへび
 	db 88
 	dw 2100
-	db   "ふだんは　つちのなかに　すんでいる。"
-	next "ちちゅうを　じそく　８０キロで"
-	next "ほりながら　エサを　さがす。@"
+	db   "Lives underground."
+	next "Burrows at 80 km/h"
+	next "in search of food.@"
 
 FearowDexEntry:
-	db "くちばし@"
+	db "BEAK@" ; くちばし
 	db 12
 	dw 380
-	db   "おおきな　つばさで　おおぞらを"
-	next "とびつづけることが　できる。"
-	next "１にち　おりなくても　だいじょうぶ。@"
+	db   "Its big wings let"
+	next "it fly for a whole"
+	next "day without rest.@"
 
 PidgeyDexEntry:
-	db "ことり@"
+	db "TINY BIRD@" ; ことり
 	db 3
 	dw 18
-	db   "たたかいは　すきではない。"
-	next "くさむらの　なかに　かくれて"
-	next "ちいさい　むしなどを　とらえる。@"
+	db   "Dislikes fighting."
+	next "Hides in the grass"
+	next "to catch bugs.@"
 
 SlowpokeDexEntry:
-	db "まぬけ@"
+	db "DOPEY@" ; まぬけ
 	db 12
 	dw 360
-	db   "いつも　ボーッとしていて　なにを"
-	next "かんがえているか　わからない。"
-	next "しっぽで　エサを　つるのが　とくい。@"
+	db   "Always vacant. Its"
+	next "mind is a mystery."
+	next "Fishes using tail.@"
 
 KadabraDexEntry:
-	db "ねんりき@"
+	db "PSI@" ; ねんりき
 	db 13
 	dw 565
-	db   "あるあさのこと。　ちょうのうりょく"
-	next "しょうねんが　ベットから　めざめると"
-	next "ユンゲラーに　へんしん　していた。@"
+	db   "One morning, a"
+	next "psychic boy awoke"
+	next "as a KADABRA.@"
 
 GravelerDexEntry:
-	db "がんせき@"
+	db "ROCK@" ; がんせき
 	db 10
 	dw 1050
-	db   "やまのなかの　さかみちを"
-	next "あるいていると　ゴローンが"
-	next "ころがって　くることが　ある。@"
+	db   "On mountain paths,"
+	next "GRAVELER may come"
+	next "rolling down.@"
 
 ChanseyDexEntry:
-	db "たまご@"
+	db "EGG@" ; たまご
 	db 11
 	dw 346
-	db   "１にちに　いくつか　たまごを　うむ。"
-	next "その　たまごは　えいよう　まんてんで"
-	next "ものすごく　おいしい　らしい。@"
+	db   "Lays a few eggs a"
+	next "day. Nutritious,"
+	next "they taste great.@"
 
 MachokeDexEntry:
-	db "かいりき@"
+	db "SUPERPOWER@" ; かいりき
 	db 15
 	dw 705
-	db   "つかれることのない　きょうじんな"
-	next "にくたいを　もつ。おもい　にもつの"
-	next "うんぱんなどの　しごとを　てつだう。@"
+	db   "Its tough body"
+	next "never tires. It"
+	next "hauls heavy cargo.@"
 
 MrMimeDexEntry:
-	db "バリアー@"
+	db "BARRIER@" ; バリアー
 	db 13
 	dw 545
-	db   "ひとを　しんじこませるのが　うまい。"
-	next "パントマイムで　つくったカベが"
-	next "ほんとうに　あらわれるという。@"
+	db   "A gifted mime. Its"
+	next "mimed walls are"
+	next "said to be real.@"
 
 HitmonleeDexEntry:
-	db "キック@"
+	db "KICKING@" ; キック
 	db 15
 	dw 498
-	db   "あしが　じゆうに　のびちぢみして"
-	next "とおく　はなれている　ばあいでも"
-	next "あいてを　けりあげることが　できる。@"
+	db   "Its legs stretch"
+	next "freely to kick"
+	next "even far-off foes.@"
 
 HitmonchanDexEntry:
-	db "パンチ@"
+	db "PUNCHING@" ; パンチ
 	db 14
 	dw 502
-	db   "プロボクサーの　たましいが"
-	next "のりうつっている。パンチのスピードは"
-	next "しんかんせんよりも　はやい。@"
+	db   "Has a pro boxer's"
+	next "soul. Its punches"
+	next "outspeed trains.@"
 
 ArbokDexEntry:
-	db "コブラ@"
+	db "COBRA@" ; コブラ
 	db 35
 	dw 650
-	db   "おなかの　もようが　こわいかおに"
-	next "みえる。よわいてきは　そのもようを"
-	next "みただけで　にげだしてしまう。@"
+	db   "Its belly shows a"
+	next "scary face. Weak"
+	next "foes flee from it.@"
 
 ParasectDexEntry:
-	db "きのこ@"
+	db "MUSHROOM@" ; きのこ
 	db 10
 	dw 295
-	db   "キノコの　カサから　どくほうしを"
-	next "まきちらす。しかし　ちゅうごくでは"
-	next "このほうしを　かんぽうやくに　する。@"
+	db   "Spreads toxic"
+	next "spores. In China,"
+	next "they are medicine.@"
 
 PsyduckDexEntry:
-	db "あひる@"
+	db "DUCK@" ; あひる
 	db 8
 	dw 196
-	db   "いつも　ずつうに　なやまされている。"
-	next "この　ずつうが　はげしくなると"
-	next "ふしぎな　ちからを　つかいはじめる。@"
+	db   "Always suffers"
+	next "headaches. If bad,"
+	next "odd powers emerge.@"
 
 DrowzeeDexEntry:
-	db "さいみん@"
+	db "HYPNOSIS@" ; さいみん
 	db 10
 	dw 324
-	db   "ユメを　たべるという　でんせつの　"
-	next "いきもの　バクの　しそん。"
-	next "さいみんじゅつが　とくいだ。@"
+	db   "Descended from the"
+	next "dream-eating BAKU."
+	next "Good at HYPNOSIS.@"
 
 GolemDexEntry:
-	db "メガトン@"
+	db "MEGATON@" ; メガトン
 	db 14
 	dw 3000
-	db   "がんばんのような　かたい　カラで"
-	next "おおわれている。１ねんに　１かい"
-	next "だっぴして　おおきくなる。@"
+	db   "Its shell is hard"
+	next "as bedrock. It"
+	next "molts once a year.@"
 
 MagmarDexEntry:
-	db "ひふき@"
+	db "SPITFIRE@" ; ひふき
 	db 13
 	dw 445
-	db   "かざんの　かこうちかくで"
-	next "みつかった。くちから　ほのおをはく。"
-	next "たいおんは　１２００ど　もある。@"
+	db   "A fire-breather"
+	next "seen near craters."
+	next "It's 1200 degrees!@"
 
 ElectabuzzDexEntry:
-	db "でんげき@"
+	db "ELECTRIC@" ; でんげき
 	db 11
 	dw 300
-	db   "つよい　でんきが　だいこうぶつで"
-	next "おおきな　はつでんしょ　などに　"
-	next "しばしば　あらわれる。@"
+	db   "Loves strong"
+	next "electricity. Seen"
+	next "at power plants.@"
 
 MagnetonDexEntry:
-	db "じしゃく@"
+	db "MAGNET@" ; じしゃく
 	db 10
 	dw 600
-	db   "ふくすうの　コイルが　れんけつして"
-	next "きょうりょくな　じりょくせんと"
-	next "こうでんあつを　ほうしゃする。@"
+	db   "Linked MAGNEMITE"
+	next "emit magnetism and"
+	next "high voltage.@"
 
 KoffingDexEntry:
-	db "どくガス@"
+	db "POISON GAS@" ; どくガス
 	db 6
 	dw 10
-	db   "うすい　バルーンじょうの　からだに"
-	next "もうどくの　ガスが　つまっている。"
-	next "ちかくにくると　くさい。@"
+	db   "Its thin balloon"
+	next "body is full of"
+	next "toxic, smelly gas.@"
 
 MankeyDexEntry:
-	db "ぶたざる@"
+	db "PIG MONKEY@" ; ぶたざる
 	db 5
 	dw 280
-	db   "みのこなしが　かるく　きょうぼうな"
-	next "せいかく。おこって　あばれると"
-	next "てが　つけられなくなる。@"
+	db   "Nimble and fierce."
+	next "Once angry, it"
+	next "can't be stopped.@"
 
 SeelDexEntry:
-	db "あしか@"
+	db "SEA LION@" ; あしか
 	db 11
 	dw 900
-	db   "みずいろの　たいもうに　おおわれた"
-	next "ひふは　ぶあつくて　じょうぶ。"
-	next "れいか４０ど　でも　かつどうできる。@"
+	db   "Its pale blue fur"
+	next "covers thick hide."
+	next "Fine at 40 below.@"
 
 DiglettDexEntry:
-	db "もぐら@"
+	db "MOLE@" ; もぐら
 	db 2
 	dw 8
-	db   "ちちゅうの　あさいところを　いどう。"
-	next "ほりすすんだあとは　じめんが"
-	next "もりあがっているので　すぐわかる。@"
+	db   "Moves just under"
+	next "the ground. Its"
+	next "trail is a ridge.@"
 
 TaurosDexEntry:
-	db "あばれうし@"
+	db "WILD BULL@" ; あばれうし
 	db 14
 	dw 884
-	db   "たいあたりしてくるとき"
-	next "２ほんの　しっぽで　じぶんの"
-	next "からだを　ピシピシと　たたく。@"
+	db   "When it charges,"
+	next "it whips its body"
+	next "with its 2 tails.@"
 
 FarfetchdDexEntry:
-	db "かるがも@"
+	db "WILD DUCK@" ; かるがも
 	db 8
 	dw 150
-	db   "じぶんの　すを　つくるための"
-	next "しょくぶつの　クキを　いっぽん"
-	next "いつも　もって　あるいている。@"
+	db   "Always carries a"
+	next "plant stalk to"
+	next "build its nest.@"
 
 VenonatDexEntry:
-	db "こんちゅう@"
+	db "INSECT@" ; こんちゅう
 	db 10
 	dw 300
-	db   "くらやみでも　めが　レーダーの"
-	next "やくわりをして　かつどうできる。"
-	next "めから　ビームを　はっしゃする。@"
+	db   "Its radar eyes let"
+	next "it act in the dark"
+	next "and shoot beams.@"
 
 DragoniteDexEntry:
-	db "ドラゴン@"
+	db "DRAGON@" ; ドラゴン
 	db 22
 	dw 2100
-	db   "おおきな　たいかくで　そらを　とぶ。"
-	next "ちきゅうを　やく１６じかんで"
-	next "１しゅう　してしまう。@"
+	db   "Flies with its big"
+	next "body. Circles the"
+	next "Earth in 16 hours.@"
 
 DoduoDexEntry:
-	db "ふたごどり@"
+	db "TWIN BIRD@" ; ふたごどり
 	db 14
 	dw 392
-	db   "とつぜんへんいで　みつかった"
-	next "ふたつの　あたまを　もつ　ポケモン。"
-	next "じそく　１００キロで　はしる。@"
+	db   "A 2-headed mutant"
+	next "#MON. Runs at"
+	next "100 km/h.@"
 
 PoliwagDexEntry:
-	db "おたま@"
+	db "TADPOLE@" ; おたま
 	db 6
 	dw 124
-	db   "スベスベした　くろいひふは　うすく"
-	next "しめっている。ないぞうの　いちぶが"
-	next "すけて　うずまきじょうに　みえる。@"
+	db   "Moist black skin."
+	next "Its guts show as a"
+	next "spiral through it.@"
 
 JynxDexEntry:
-	db "ひとがた@"
+	db "HUMANSHAPE@" ; ひとがた
 	db 14
 	dw 406
-	db   "にんげんのような　ことばを　はなすが"
-	next "まだ　なにをいっているか　ふめいで"
-	next "げんざい　けんきゅうされている。@"
+	db   "It speaks like a"
+	next "human, but what it"
+	next "says is a mystery.@"
 
 MoltresDexEntry:
-	db "かえん@"
+	db "FLAME@" ; かえん
 	db 20
 	dw 600
-	db   "でんせつの　とりポケモンの　ひとつ。"
-	next "オレンジいろの　もえるようなハネが"
-	next "みるものを　あっとうする。@"
+	db   "A legendary bird."
+	next "Its blazing orange"
+	next "wings amaze all.@"
 
 ArticunoDexEntry:
-	db "れいとう@"
+	db "FREEZE@" ; れいとう
 	db 17
 	dw 554
-	db   "でんせつの　とりポケモンの　ひとつ。"
-	next "ながい　しっぽが　たなびいて"
-	next "とんでいく　すがたは　すばらしい。@"
+	db   "A legendary bird."
+	next "Its long tail is"
+	next "lovely in flight.@"
 
 ZapdosDexEntry:
-	db "でんげき@"
+	db "ELECTRIC@" ; でんげき
 	db 16
 	dw 526
-	db   "でんせつの　とりポケモンの　ひとつ。"
-	next "とぶときに　バチバチと　なにかの"
-	next "はじけるような　おとがする。@"
+	db   "A legendary bird."
+	next "It crackles and"
+	next "pops as it flies.@"
 
 DittoDexEntry:
-	db "へんしん@"
+	db "TRANSFORM@" ; へんしん
 	db 3
 	dw 40
-	db   "からだの　さいぼうの　つくりを"
-	next "じぶんで　くみかえて　ほかの"
-	next "せいめいたいに　へんしんする。@"
+	db   "Rearranges its own"
+	next "cells to transform"
+	next "into other beings.@"
 
 MeowthDexEntry:
-	db "ばけねこ@"
+	db "SPOOKY CAT@" ; ばけねこ
 	db 4
 	dw 42
-	db   "ひるまは　ねてばかりいる。"
-	next "よるになると　めが　かがやき"
-	next "なわばりを　あるきまわる。@"
+	db   "Sleeps all day. At"
+	next "night, its eyes"
+	next "glow as it prowls.@"
 
 KrabbyDexEntry:
-	db "さわがに@"
+	db "RIVER CRAB@" ; さわがに
 	db 4
 	dw 65
-	db   "うみの　ちかくで　みつかる。"
-	next "おおきな　ハサミは　もぎとっても"
-	next "あとから　また　はえてくる。@"
+	db   "Found by the sea."
+	next "Its big pincers"
+	next "grow back if torn.@"
 
 VulpixDexEntry:
-	db "きつね@"
+	db "FOX@" ; きつね
 	db 6
 	dw 99
-	db   "こどもだが　６ほんの　しっぽが"
-	next "うつくしい。せいちょうすると"
-	next "さらに　しっぽが　ふえる。@"
+	db   "Young, but has 6"
+	next "lovely tails. More"
+	next "grow as it ages.@"
 
 NinetalesDexEntry:
-	db "きつね@"
+	db "FOX@" ; きつね
 	db 11
 	dw 199
-	db   "おうごんに　かがやく　たいもうと"
-	next "９ほんの　ながい　しっぽを　もつ。"
-	next "１０００ねんは　いきると　いわれる。@"
+	db   "Has golden fur, 9"
+	next "long tails. It may"
+	next "live 1000 years.@"
 
 PikachuDexEntry:
-	db "ねずみ@"
+	db "MOUSE@" ; ねずみ
 	db 4
 	dw 60
-	db   "ほっぺたの　りょうがわに"
-	next "ちいさい　でんきぶくろを　もつ。"
-	next "ピンチのときに　ほうでんする。@"
+	db   "Both cheeks hold"
+	next "small power sacs."
+	next "Zaps in a pinch.@"
 
 RaichuDexEntry:
-	db "ねずみ@"
+	db "MOUSE@" ; ねずみ
 	db 8
 	dw 300
-	db   "でんげきは　１０まんボルトに"
-	next "たっすることもあり　ヘタにさわると"
-	next "インドぞうでも　きぜつする。@"
+	db   "Its shocks can hit"
+	next "100000 volts. Even"
+	next "elephants faint.@"
 
 DratiniDexEntry:
-	db "ドラゴン@"
+	db "DRAGON@" ; ドラゴン
 	db 18
 	dw 33
-	db   "こどもでも　しんちょうは"
-	next "２メートル　いじょう。だっぴを"
-	next "くりかえして　おおきくなる。@"
+	db   "Even young, it is"
+	next "over 2 m long. It"
+	next "molts to grow.@"
 
 DragonairDexEntry:
-	db "ドラゴン@"
+	db "DRAGON@" ; ドラゴン
 	db 40
 	dw 165
-	db   "うみや　みずうみなどに　すむという。"
-	next "はねをもたないが　たまに　そらを"
-	next "とぶ　すがたが　もくげきされる。@"
+	db   "Lives in seas and"
+	next "lakes. Wingless,"
+	next "yet seen flying.@"
 
 KabutoDexEntry:
-	db "こうら@"
+	db "SHELLFISH@" ; こうら
 	db 5
 	dw 115
-	db   "こだい　せいぶつの　かせきから"
-	next "さいせいしたポケモン。"
-	next "かたい　カラで　みを　まもっている。@"
+	db   "Revived from a"
+	next "fossil. Its hard"
+	next "shell protects it.@"
 
 KabutopsDexEntry:
-	db "こうら@"
+	db "SHELLFISH@" ; こうら
 	db 13
 	dw 405
-	db   "すいちゅうを　じゆうに　およぎ"
-	next "するどい　カマで　えものを　とらえ"
-	next "たいえきを　すいとってしまう。@"
+	db   "Catches prey with"
+	next "scythes underwater"
+	next "and drains fluids.@"
 
 HorseaDexEntry:
-	db "ドラゴン@"
+	db "DRAGON@" ; ドラゴン
 	db 4
 	dw 80
-	db   "ぜんまいのように　クルクルまかれた"
-	next "しっぽで　からだの　バランスをとる。"
-	next "くちから　スミを　はくことが　ある。@"
+	db   "Its coiled tail"
+	next "keeps its balance."
+	next "May spit out ink.@"
 
 SeadraDexEntry:
-	db "ドラゴン@"
+	db "DRAGON@" ; ドラゴン
 	db 12
 	dw 250
-	db   "うかつに　さわろうとすると"
-	next "からだじゅうに　はえる　トゲに"
-	next "さされて　きぜつすることも　ある。@"
+	db   "Careless touchers"
+	next "get stung by its"
+	next "spines and faint.@"
 
 SandshrewDexEntry:
-	db "ねずみ@"
+	db "MOUSE@" ; ねずみ
 	db 6
 	dw 120
-	db   "じめんに　あなを　ほって　すむ。"
-	next "じぶんに　きけんが　せまると"
-	next "まるくなって　みを　まもる。@"
+	db   "Lives in burrows."
+	next "Curls up to guard"
+	next "itself from harm.@"
 
 SandslashDexEntry:
-	db "ねずみ@"
+	db "MOUSE@" ; ねずみ
 	db 10
 	dw 295
-	db   "すばしっこく　はしり　まわり"
-	next "せなかの　ハリと　するどい　ツメの"
-	next "こうげきが　とくい。@"
+	db   "Darts about. It"
+	next "attacks with back"
+	next "spikes and claws.@"
 
 OmanyteDexEntry:
-	db "うずまき@"
+	db "SPIRAL@" ; うずまき
 	db 4
 	dw 75
-	db   "おおむかし　うみに　すんでいた"
-	next "こだい　ポケモン。１０ぽんの　あしを"
-	next "くねらせて　およぐ。@"
+	db   "An ancient #MON"
+	next "of the sea. Swims"
+	next "with its 10 legs.@"
 
 OmastarDexEntry:
-	db "うずまき@"
+	db "SPIRAL@" ; うずまき
 	db 10
 	dw 350
-	db   "しょくしゅが　てあしの　ように"
-	next "はったつ　してる。しがみつくと"
-	next "どうじに　かみついて　くる。@"
+	db   "Its tentacles work"
+	next "as limbs. It grabs"
+	next "and bites at once.@"
 
 JigglypuffDexEntry:
-	db "ふうせん@"
+	db "BALLOON@" ; ふうせん
 	db 5
 	dw 55
-	db   "まるくて　おおきい　ひとみで"
-	next "さそいこみ　ここちよい　うたを"
-	next "うたい　あいてを　ねむらせる。@"
+	db   "Its big round eyes"
+	next "lure foes. A sweet"
+	next "song lulls them.@"
 
 WigglytuffDexEntry:
-	db "ふうせん@"
+	db "BALLOON@" ; ふうせん
 	db 10
 	dw 120
-	db   "キメ　こまかく　しなやかな"
-	next "たいもうは　うっとりするほど。"
-	next "けがわは　こうきゅうひんだ。@"
+	db   "Its soft, fine fur"
+	next "is gorgeous. Its"
+	next "pelt is a luxury.@"
 
 EeveeDexEntry:
-	db "しんか@"
+	db "EVOLUTION@" ; しんか
 	db 3
 	dw 65
-	db   "３しゅるいの　ポケモンに"
-	next "しんかする　かのうせいを　もつ"
-	next "めずらしい　ポケモンだ。@"
+	db   "This rare #MON"
+	next "can evolve into"
+	next "3 different kinds.@"
 
 FlareonDexEntry:
-	db "ほのお@"
+	db "FLAME@" ; ほのお
 	db 9
 	dw 250
-	db   "たいないに　ほのおぶくろが　あり"
-	next "ふかく　いきを　すいこんだあと"
-	next "１７００ど　の　ひを　はく。@"
+	db   "Its flame sac lets"
+	next "it breathe fire of"
+	next "1700 degrees.@"
 
 JolteonDexEntry:
-	db "かみなり@"
+	db "LIGHTNING@" ; かみなり
 	db 8
 	dw 245
-	db   "おこったり　おどろいたりすると"
-	next "ぜんしんの　けが　はりの　ように"
-	next "さかだって　あいてを　つらぬく。@"
+	db   "Angry or startled,"
+	next "its fur bristles"
+	next "to skewer foes.@"
 
 VaporeonDexEntry:
-	db "あわはき@"
+	db "BUBBLE JET@" ; あわはき
 	db 10
 	dw 290
-	db   "からだの　さいぼうの　つくりが"
-	next "みずの　ぶんしと　にている。"
-	next "みずに　とけると　みえなくなる。@"
+	db   "Its cells are like"
+	next "water molecules."
+	next "Unseen in water.@"
 
 MachopDexEntry:
-	db "かいりき@"
+	db "SUPERPOWER@" ; かいりき
 	db 8
 	dw 195
-	db   "ぜんしんが　きんにくに　なっており"
-	next "こどもほどの　おおきさしかないのに"
-	next "おとな　１００にんを　なげとばせる。@"
+	db   "Pure muscle. As"
+	next "small as a child,"
+	next "it hurls 100 men.@"
 
 ZubatDexEntry:
-	db "こうもり@"
+	db "BAT@" ; こうもり
 	db 8
 	dw 75
-	db   "りょうほうの　めが　そんざいしない。"
-	next "くちから　ちょうおんぱを　だして"
-	next "くらやみを　とびまわる。@"
+	db   "It has no eyes. It"
+	next "flies in the dark"
+	next "using ultrasonics.@"
 
 EkansDexEntry:
-	db "へび@"
+	db "SNAKE@" ; へび
 	db 20
 	dw 69
-	db   "くさちなどに　おおく　せいそくする。"
-	next "したを　チロチロ　させて　まわりの"
-	next "きけんを　かんじとる。@"
+	db   "Common in grassy"
+	next "areas. Its tongue"
+	next "flicks for danger.@"
 
 ParasDexEntry:
-	db "きのこ@"
+	db "MUSHROOM@" ; きのこ
 	db 3
 	dw 54
-	db   "むしの　せなかに　はえているのは"
-	next "とうちゅうかそう　という　キノコ。"
-	next "そだつと　キノコも　おおきくなる。@"
+	db   "Its back sprouts"
+	next "caterpillar fungi."
+	next "They grow with it.@"
 
 PoliwhirlDexEntry:
-	db "おたま@"
+	db "TADPOLE@" ; おたま
 	db 10
 	dw 200
-	db   "２ほんの　あしは　はったつしており　"
-	next "ちじょうで　くらせるのに　なぜか"
-	next "すいちゅう　せいかつが　すき。@"
+	db   "Its 2 legs let it"
+	next "live on land, but"
+	next "it prefers water.@"
 
 PoliwrathDexEntry:
-	db "おたま@"
+	db "TADPOLE@" ; おたま
 	db 13
 	dw 540
-	db   "およぎが　とくいで　クロールや"
-	next "バタフライが　できる。オリンピックの"
-	next "せんしゅも　かなわないほど　はやい。@"
+	db   "Does the crawl and"
+	next "butterfly, faster"
+	next "than Olympians.@"
 
 WeedleDexEntry:
-	db "けむし@"
+	db "HAIRY BUG@" ; けむし
 	db 3
 	dw 32
-	db   "もりや　くさちに　おおく　せいそく。"
-	next "あたまの　さきに　５センチぐらいの"
-	next "ちいさく　するどい　どくばりをもつ。@"
+	db   "Lives in forests."
+	next "Its head has a 5cm"
+	next "toxic stinger.@"
 
 KakunaDexEntry:
-	db "さなぎ@"
+	db "COCOON@" ; さなぎ
 	db 6
 	dw 100
-	db   "おとなの　からだを　つくるための"
-	next "いちじてきな　じょうたい。"
-	next "じぶんでは　ほとんど　うごけない。@"
+	db   "A temporary state"
+	next "to grow up. It can"
+	next "barely move.@"
 
 BeedrillDexEntry:
-	db "どくばち@"
+	db "POISON BEE@" ; どくばち
 	db 10
 	dw 295
-	db   "しゅうだんで　あらわれることもある。"
-	next "もうスピードで　とびまわり"
-	next "おしりの　どくばりで　さしまくる。@"
+	db   "Sometimes swarms."
+	next "Flies fast and its"
+	next "rear barb stings.@"
 
 DodrioDexEntry:
-	db "みつごどり@"
+	db "TRIPLEBIRD@" ; みつごどり
 	db 18
 	dw 852
-	db   "めったに　みつからない　ちんしゅ。"
-	next "３つの　あたまは　よろこび　かなしみ"
-	next "いかりの　かんじょうを　あらわす。@"
+	db   "Rarely found. Its"
+	next "3 heads show joy,"
+	next "sorrow and anger.@"
 
 PrimeapeDexEntry:
-	db "ぶたざる@"
+	db "PIG MONKEY@" ; ぶたざる
 	db 10
 	dw 320
-	db   "いつも　もうれつに　おこっており"
-	next "にげても　にげても"
-	next "どこまでも　おいかけてくる。@"
+	db   "Always furious. No"
+	next "matter how far you"
+	next "flee, it follows.@"
 
 DugtrioDexEntry:
-	db "もぐら@"
+	db "MOLE@" ; もぐら
 	db 7
 	dw 333
-	db   "ちちゅうを　ほりすすんで"
-	next "あいてが　ゆだんしているところを"
-	next "べつの　ばしょから　こうげきする。@"
+	db   "Digs underground"
+	next "to strike a foe"
+	next "from another spot.@"
 
 VenomothDexEntry:
-	db "どくが@"
+	db "POISONMOTH@" ; どくが
 	db 15
 	dw 125
-	db   "はねに　りんぷんが　ついていて"
-	next "ヒラヒラと　はばたくたびに"
-	next "もうどくの　こなを　ばらまく。@"
+	db   "Each flap of its"
+	next "scaly wings sheds"
+	next "a deadly powder.@"
 
 DewgongDexEntry:
-	db "あしか@"
+	db "SEA LION@" ; あしか
 	db 17
 	dw 1200
-	db   "ぜんしんが　まっしろな　けで"
-	next "おおわれている。さむさに　つよく"
-	next "むしろ　さむいほど　げんきになる。@"
+	db   "Covered in pure"
+	next "white fur. It gets"
+	next "livelier in cold.@"
 
 CaterpieDexEntry:
-	db "いもむし@"
+	db "WORM@" ; いもむし
 	db 3
 	dw 29
-	db   "みどりの　ひふに　おおわれている。"
-	next "だっぴして　せいちょうすると"
-	next "いとを　かけて　サナギに　かわる。@"
+	db   "Has green skin. It"
+	next "molts, grows, then"
+	next "spins a cocoon.@"
 
 MetapodDexEntry:
-	db "さなぎ@"
+	db "COCOON@" ; さなぎ
 	db 7
 	dw 99
-	db   "かたい　カラに　つつまれているが"
-	next "なかみは　やわらかいので"
-	next "つよい　こうげきには　たえられない。@"
+	db   "Hard shell, soft"
+	next "inside. It cannot"
+	next "bear strong blows.@"
 
 ButterfreeDexEntry:
-	db "ちょうちょ@"
+	db "BUTTERFLY@" ; ちょうちょ
 	db 11
 	dw 320
-	db   "ハネは　みずを　はじく　りんぷんに"
-	next "まもられている。あめの　ひでも"
-	next "そらを　とぶことが　できる。@"
+	db   "Its wings repel"
+	next "water with scales."
+	next "It flies in rain.@"
 
 MachampDexEntry:
-	db "かいりき@"
+	db "SUPERPOWER@" ; かいりき
 	db 16
 	dw 1300
-	db   "はったつした　４ほんの　うでは"
-	next "２びょうかんに　１０００ぱつの"
-	next "パンチを　くりだすことができる。@"
+	db   "Its 4 strong arms"
+	next "throw 1000 punches"
+	next "in 2 seconds.@"
 
 GolduckDexEntry:
-	db "あひる@"
+	db "DUCK@" ; あひる
 	db 17
 	dw 766
-	db   "てのひらが　みずかきに　なっていて"
-	next "およぐのが　とくい。みずうみなどで"
-	next "ゆうがな　すがたが　みかけられる。@"
+	db   "Webbed hands make"
+	next "it a good swimmer."
+	next "Graceful in lakes.@"
 
 HypnoDexEntry:
-	db "さいみん@"
+	db "HYPNOSIS@" ; さいみん
 	db 16
 	dw 756
-	db   "ふりこのようなものを　もちあるく。"
-	next "こどもに　さいみんじゅつを　かけて"
-	next "どこかへ　つれさるじけんが　あった。@"
+	db   "Has a pendulum. It"
+	next "once hypnotized a"
+	next "child and took it.@"
 
 GolbatDexEntry:
-	db "こうもり@"
+	db "BAT@" ; こうもり
 	db 16
 	dw 550
-	db   "するどいキバで　かみついて"
-	next "いちどに　３００シーシーの"
-	next "ちを　すいとってしまう。@"
+	db   "Its sharp fangs"
+	next "drain 300 cc of"
+	next "blood in one bite.@"
 
 MewtwoDexEntry:
-	db "いでんし@"
+	db "GENETIC@" ; いでんし
 	db 20
 	dw 1220
-	db   "けんきゅうの　ために　いでんしを"
-	next "どんどん　くみかえていった　けっか"
-	next "きょうぼうな　ポケモンに　なった。@"
+	db   "Its genes were"
+	next "spliced for study,"
+	next "making it vicious.@"
 
 SnorlaxDexEntry:
-	db "いねむり@"
+	db "SLEEPING@" ; いねむり
 	db 21
 	dw 4600
-	db   "１にちに　たべものを　４００キロ"
-	next "たべないと　きが　すまない。"
-	next "たべおわると　ねむってしまう。@"
+	db   "Must eat 400 kg of"
+	next "food a day. After"
+	next "eating, it sleeps.@"
 
 MagikarpDexEntry:
-	db "さかな@"
+	db "FISH@" ; さかな
 	db 9
 	dw 100
-	db   "ちからも　スピードも　ほとんどダメ。"
-	next "せかいで　いちばん　よわくて"
-	next "なさけない　ポケモンだ。@"
+	db   "Weak and slow, it"
+	next "is the world's most"
+	next "pathetic #MON.@"
 
 MukDexEntry:
-	db "ヘドロ@"
+	db "SLUDGE@" ; ヘドロ
 	db 12
 	dw 300
-	db   "ふだんは　じめんに　まざっていて"
-	next "わからない。からだに　さわると"
-	next "もうどくに　おかされる。@"
+	db   "Hides mixed in the"
+	next "ground. A touch"
+	next "badly poisons you.@"
 
 KinglerDexEntry:
-	db "はさみ@"
+	db "PINCER@" ; はさみ
 	db 13
 	dw 600
-	db   "かたい　ハサミは　１まんばりきの"
-	next "パワーを　もっているが"
-	next "おおきすぎて　うごきが　にぶい。@"
+	db   "Its pincer packs"
+	next "10000 hp, but it's"
+	next "so big it's slow.@"
 
 CloysterDexEntry:
-	db "２まいがい@"
+	db "BIVALVE@" ; ２まいがい
 	db 15
 	dw 1325
-	db   "カラが　ひじょうに　かたく"
-	next "ナパームだんでも　こわせない。"
-	next "こうげきするときだけ　ひらく。@"
+	db   "Napalm can't break"
+	next "its hard shell. It"
+	next "only opens to hit.@"
 
 ElectrodeDexEntry:
-	db "ボール@"
+	db "BALL@" ; ボール
 	db 12
 	dw 666
-	db   "すこしの　しげきに　はんのうして"
-	next "ばくはつする。バクダンボールという"
-	next "あだなで　こわがられて　いる。@"
+	db   "Explodes at the"
+	next "slightest touch."
+	next "Called BOMB BALL.@"
 
 ClefableDexEntry:
-	db "ようせい@"
+	db "FAIRY@" ; ようせい
 	db 13
 	dw 400
-	db   "みみが　よくて　１キロ　はなれた"
-	next "ところで　おとした　はりのおとを"
-	next "みごとに　ききわけられる。@"
+	db   "Its keen ears can"
+	next "hear a pin drop"
+	next "1 km away.@"
 
 WeezingDexEntry:
-	db "どくガス@"
+	db "POISON GAS@" ; どくガス
 	db 12
 	dw 95
-	db   "ごくまれに　とつぜんへんいで"
-	next "ふたごの　ちいさい　ドガースが"
-	next "れんけつしたまま　でることがある。@"
+	db   "Very rarely, twin"
+	next "KOFFING mutate and"
+	next "are born joined.@"
 
 PersianDexEntry:
-	db "シャムネコ@"
+	db "SIAMESE@" ; シャムネコ
 	db 10
 	dw 320
-	db   "きしょうが　はげしく　しっぽを"
-	next "まっすぐ　たてたら　よう　ちゅうい。"
-	next "とびかかって　かみつく　まえぶれだ。@"
+	db   "Fierce. Its tail"
+	next "standing up means"
+	next "it's about to bite.@"
 
 MarowakDexEntry:
-	db "ほねずき@"
+	db "BONEKEEPER@" ; ほねずき
 	db 10
 	dw 450
-	db   "からだも　ちいさく　もともと　"
-	next "よわかった。ホネを　つかうようになり"
-	next "せいかくが　きょうぼうか　した。@"
+	db   "Small and weak at"
+	next "first. Using bones"
+	next "made it vicious.@"
 
 HaunterDexEntry:
-	db "ガスじょう@"
+	db "GAS@" ; ガスじょう
 	db 16
 	dw 1
-	db   "くらやみで　だれもいないのに"
-	next "みられているような　きがしたら"
-	next "そこに　ゴーストが　いるのだ。@"
+	db   "Sense eyes in an"
+	next "empty, dark place?"
+	next "HAUNTER is there.@"
 
 AbraDexEntry:
-	db "ねんりき@"
+	db "PSI@" ; ねんりき
 	db 9
 	dw 195
-	db   "１にち　１８じかんは　ねている。"
-	next "ねむってる　あいだでも　さまざまな"
-	next "ちょうのうりょくを　つかう。@"
+	db   "Sleeps 18 hours a"
+	next "day, but uses ESP"
+	next "even while asleep.@"
 
 AlakazamDexEntry:
-	db "ねんりき@"
+	db "PSI@" ; ねんりき
 	db 15
 	dw 480
-	db   "ちからわざを　あまり　このまず"
-	next "ちょうのうりょくを　じざいに"
-	next "あやつって　あいてを　たおす。@"
+	db   "Shuns brute force,"
+	next "beating foes with"
+	next "masterful ESP.@"
 
 PidgeottoDexEntry:
-	db "とり@"
+	db "BIRD@" ; とり
 	db 11
 	dw 300
-	db   "あしの　ツメが　はったつしている。"
-	next "エサの　タマタマを　つかんで"
-	next "１００キロさきの　す　まで　はこぶ。@"
+	db   "Its strong claws"
+	next "carry EXEGGCUTE"
+	next "100km to its nest.@"
 
 PidgeotDexEntry:
-	db "とり@"
+	db "BIRD@" ; とり
 	db 15
 	dw 395
-	db   "うつくしい　ハネを　ひろげて"
-	next "あいてを　いかくする。"
-	next "マッハ２で　そらを　とびまわる。@"
+	db   "Spreads its lovely"
+	next "wings to threaten."
+	next "Flies at Mach 2.@"
 
 StarmieDexEntry:
-	db "なぞの@"
+	db "MYSTERIOUS@" ; なぞの
 	db 11
 	dw 800
-	db   "きかがくてきな　ボディーから"
-	next "うちゅうせいぶつ　ではないかと"
-	next "じもとでは　うたがわれている。@"
+	db   "Its geometric body"
+	next "makes locals think"
+	next "it is an alien.@"
 
 BulbasaurDexEntry:
-	db "たね@"
+	db "SEED@" ; たね
 	db 7
 	dw 69
-	db   "うまれたときから　せなかに"
-	next "しょくぶつの　タネが　あって"
-	next "すこしづつ　おおきく　そだつ。@"
+	db   "Born with a seed"
+	next "on its back that"
+	next "slowly grows.@"
 
 VenusaurDexEntry:
-	db "たね@"
+	db "SEED@" ; たね
 	db 20
 	dw 1000
-	db   "はなから　うっとりする　かおりが"
-	next "ただよい　たたかうものの"
-	next "きもちを　なだめてしまう。@"
+	db   "Its flower gives"
+	next "off a lovely scent"
+	next "that soothes foes.@"
 
 TentacruelDexEntry:
-	db "くらげ@"
+	db "JELLYFISH@" ; くらげ
 	db 16
 	dw 550
-	db   "８０ぽん　の　しょくしゅが　じゆうに"
-	next "うごく。さされると　どくに　おかされ"
-	next "するどい　いたみが　はしる。@"
+	db   "Its 80 tentacles"
+	next "move freely. Their"
+	next "toxic sting hurts.@"
 
 GoldeenDexEntry:
-	db "きんぎょ@"
+	db "GOLDFISH@" ; きんぎょ
 	db 6
 	dw 150
-	db   "せビレ　むなビレが　きんにくのように"
-	next "はったつしており　すいちゅうを"
-	next "５ノットの　はやさで　およぐ。@"
+	db   "Its muscular fins"
+	next "let it swim at 5"
+	next "knots underwater.@"
 
 SeakingDexEntry:
-	db "きんぎょ@"
+	db "GOLDFISH@" ; きんぎょ
 	db 13
 	dw 390
-	db   "ドリルのように　とがっているツノで"
-	next "いわはだを　くりぬき"
-	next "じぶんの　すを　つくっている。@"
+	db   "Its horn, sharp as"
+	next "a drill, digs rock"
+	next "to make its nest.@"
 
 PonytaDexEntry:
-	db "ひのうま@"
+	db "FIRE HORSE@" ; ひのうま
 	db 10
 	dw 300
-	db   "からだが　かるく　あしの　ちからが"
-	next "ものすごい。１かいの　ジャンプで"
-	next "とうきょうタワーも　とびこえる。@"
+	db   "Light, with mighty"
+	next "legs. One jump can"
+	next "clear TOKYO TOWER.@"
 
 RapidashDexEntry:
-	db "ひのうま@"
+	db "FIRE HORSE@" ; ひのうま
 	db 17
 	dw 950
-	db   "じそくは　さいこう　２４０キロ。"
-	next "メラメラ　もえながら　しんかんせんと"
-	next "おなじ　スピードで　かけぬける。@"
+	db   "Its top speed is"
+	next "240 km/h. Ablaze,"
+	next "it rivals trains.@"
 
 RattataDexEntry:
-	db "ねずみ@"
+	db "RAT@" ; ねずみ
 	db 3
 	dw 35
-	db   "キバは　ながくて　するどい。"
-	next "いっしょう　のびつづけるので"
-	next "かたい　モノを　かじって　けずる。@"
+	db   "Its fangs grow all"
+	next "its life, so it"
+	next "gnaws hard things.@"
 
 RaticateDexEntry:
-	db "ねずみ@"
+	db "RAT@" ; ねずみ
 	db 7
 	dw 185
-	db   "うしろあしの　ゆびは　３ぼんで"
-	next "ちいさな　みずかきが　ついている。"
-	next "かわを　およいで　わたる。@"
+	db   "Its hind feet have"
+	next "3 webbed toes. It"
+	next "swims over rivers.@"
 
 NidorinoDexEntry:
-	db "どくばり@"
+	db "POISON PIN@" ; どくばり
 	db 9
 	dw 195
-	db   "おこりやすい　せいかく。"
-	next "はったつした　ツノを　ふりまわして"
-	next "ダイヤモンドも　くしざしに　する。@"
+	db   "Short-tempered."
+	next "Its horn skewers"
+	next "even diamonds.@"
 
 NidorinaDexEntry:
-	db "どくばり@"
+	db "POISON PIN@" ; どくばり
 	db 8
 	dw 200
-	db   "メスなので　せいかくは　おんこう。"
-	next "くちから　だす　ちょうおんぱは"
-	next "あいてを　まどわす　ちからがある。@"
+	db   "Female, so gentle."
+	next "Ultrasonic cries"
+	next "confuse its foes.@"
 
 GeodudeDexEntry:
-	db "がんせき@"
+	db "ROCK@" ; がんせき
 	db 4
 	dw 200
-	db   "まるくて　もちやすいので　つかんで"
-	next "あいてに　なげて　ぶつける"
-	next "イシツブテ　がっせんが　できる。@"
+	db   "Round and easy to"
+	next "hold, it is thrown"
+	next "in GEODUDE fights.@"
 
 PorygonDexEntry:
-	db "シージー@"
+	db "VIRTUAL@" ; シージー
 	db 8
 	dw 365
-	db   "さいこうの　かがくりょくを　つかい"
-	next "ついに　じんこうの　ポケモンを"
-	next "つくることに　せいこうした。@"
+	db   "Cutting-edge tech"
+	next "finally made it, a"
+	next "man-made #MON.@"
 
 AerodactylDexEntry:
-	db "かせき@"
+	db "FOSSIL@" ; かせき
 	db 18
 	dw 590
-	db   "こはくに　のこされた　きょうりゅうの"
-	next "いでんしから　ふっかつさせた。"
-	next "たかいこえで　なきながら　とぶ。@"
+	db   "Dinosaur DNA from"
+	next "amber revived it."
+	next "Shrieks in flight.@"
 
 MagnemiteDexEntry:
-	db "じしゃく@"
+	db "MAGNET@" ; じしゃく
 	db 3
 	dw 60
-	db   "くうちゅうに　ういたまま　いどうして"
-	next "さゆうの　ユニットから"
-	next "でんじはなどを　ほうしゃする。@"
+	db   "Floats in midair."
+	next "Its 2 side units"
+	next "emit EM waves.@"
 
 CharmanderDexEntry:
-	db "とかげ@"
+	db "LIZARD@" ; とかげ
 	db 6
 	dw 85
-	db   "うまれたときから　しっぽに　ほのおが"
-	next "ともっている。ほのおが　きえたとき"
-	next "その　いのちは　おわって　しまう。@"
+	db   "Born with a flame"
+	next "on its tail. If it"
+	next "goes out, it dies.@"
 
 SquirtleDexEntry:
-	db "かめのこ@"
+	db "TINYTURTLE@" ; かめのこ
 	db 5
 	dw 90
-	db   "ながい　くびを　こうらのなかに"
-	next "ひっこめるとき　いきおいよく"
-	next "みずでっぽうを　はっしゃする。@"
+	db   "As it pulls in its"
+	next "neck, it fires a"
+	next "fierce WATER GUN.@"
 
 CharmeleonDexEntry:
-	db "かえん@"
+	db "FLAME@" ; かえん
 	db 11
 	dw 190
-	db   "シッポを　ふりまわして　あいてを"
-	next "なぎたおし　するどい　ツメで"
-	next "ズタズタに　ひきさいてしまう。@"
+	db   "Its swinging tail"
+	next "fells foes. Sharp"
+	next "claws shred them.@"
 
 WartortleDexEntry:
-	db "かめ@"
+	db "TURTLE@" ; かめ
 	db 10
 	dw 225
-	db   "ペットとして　にんきが　たかい。"
-	next "また　けで　おおわれた　しっぽは"
-	next "ながいきする　シンボルだ。@"
+	db   "A popular pet. Its"
+	next "furry tail is a"
+	next "sign of long life.@"
 
 CharizardDexEntry:
-	db "かえん@"
+	db "FLAME@" ; かえん
 	db 17
 	dw 905
-	db   "ちじょう　１４００メートル　まで"
-	next "ハネを　つかって　とぶことができる。"
-	next "こうねつの　ほのおを　はく。@"
+	db   "Flies up to 1400 m"
+	next "on its wings. It"
+	next "breathes hot fire.@"
 
 OddishDexEntry:
-	db "ざっそう@"
+	db "WEED@" ; ざっそう
 	db 5
 	dw 54
-	db   "べつめい　アルキメンデス。"
-	next "よるに　なると　２ほんの　ねっこで"
-	next "３００メートルも　あるくという。@"
+	db   "Called the walking"
+	next "weed. At night its"
+	next "2 roots walk 300m.@"
 
 GloomDexEntry:
-	db "ざっそう@"
+	db "WEED@" ; ざっそう
 	db 8
 	dw 86
-	db   "めしべが　はなつ　とてつもなく"
-	next "くさい　においは　２キロさきまで"
-	next "とどき　きを　うしなわせる。@"
+	db   "Its pistils' reek"
+	next "carries 2 km and"
+	next "makes you faint.@"
 
 VileplumeDexEntry:
-	db "フラワー@"
+	db "FLOWER@" ; フラワー
 	db 12
 	dw 186
-	db   "せかいいち　おおきい　はなびらから"
-	next "アレルギーを　おこす　かふんを"
-	next "オニの　ように　ばらまく。@"
+	db   "World's largest"
+	next "petals. It spreads"
+	next "allergenic pollen.@"
 
 BellsproutDexEntry:
-	db "フラワー@"
+	db "FLOWER@" ; フラワー
 	db 7
 	dw 40
-	db   "ひとの　かおのような　ツボミから"
-	next "でんせつの　マンドラゴラの　いっしゅ"
-	next "ではないかと　ささやかれている。@"
+	db   "Its face-like bud"
+	next "has people whisper"
+	next "it is a mandrake.@"
 
 WeepinbellDexEntry:
-	db "ハエとり@"
+	db "FLYCATCHER@" ; ハエとり
 	db 10
 	dw 64
-	db   "ハッパの　ぶぶんは　カッターになって"
-	next "あいてを　きりさく。くちからは"
-	next "なんでも　とかす　えきたいを　はく。@"
+	db   "Leaves slice foes."
+	next "It spits a fluid"
+	next "that melts all.@"
 
 VictreebelDexEntry:
-	db "ハエとり@"
+	db "FLYCATCHER@" ; ハエとり
 	db 17
 	dw 155
-	db   "ミツの　ような　かおりで　くちの"
-	next "なかに　さそいこまれたら　さいご。"
-	next "ようかいえきで　とかされてしまう。@"
+	db   "Lures prey with a"
+	next "honey scent, then"
+	next "melts it in acid.@"
 
 MissingNoDexEntry:
 	db "@"

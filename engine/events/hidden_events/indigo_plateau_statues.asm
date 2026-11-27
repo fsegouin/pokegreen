@@ -12,15 +12,13 @@ IndigoPlateauStatues::
 	jp TextScriptEnd
 
 IndigoPlateauStatuesText1:
-	text "ここは　セキエイ　こうげん"
-	prompt
+	text_far _IndigoPlateauStatuesText1
+	text_end
 
 IndigoPlateauStatuesText2:
-	text "#　<TRAINER>の　ちょうてん！"
-	line "#　リーグ　ほんぶ"
-	done
+	text_far _IndigoPlateauStatuesText2
+	text_end
 
 IndigoPlateauStatuesText3:
-	text "#の　さいこう　きかん"
-	line "#　リーグ　ほんぶ"
-	done
+	text_far _IndigoPlateauStatuesText3
+	text_end

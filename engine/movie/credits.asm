@@ -174,7 +174,7 @@ FillFourRowsWithBlack:
 FillMiddleOfScreenWithWhite:
 	hlcoord 0, 4
 	ld bc, SCREEN_WIDTH * 10
-	ld a, '　'
+	ld a, ' '
 	jp FillMemory
 
 CreditsDelay:
@@ -272,9 +272,9 @@ Credits:
 
 TheEndUpperTextString:
 ; "T H E  E N D"
-	db $60, "　", $62, "　", $64, "　　", $64, "　", $66, "　", $68, "@"
+	db $60, " ", $62, " ", $64, "  ", $64, " ", $66, " ", $68, "@"
 TheEndLowerTextString:
-	db $61, "　", $63, "　", $65, "　　", $65, "　", $67, "　", $69, "@"
+	db $61, " ", $63, " ", $65, "  ", $65, " ", $67, " ", $69, "@"
 
 INCLUDE "data/credits/credits_order.asm"
 

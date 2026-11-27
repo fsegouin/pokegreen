@@ -21,10 +21,7 @@ HiddenItems:
 INCLUDE "data/events/hidden_item_coords.asm"
 
 FoundHiddenItemText::
-	text "<PLAYER>は"
-	line "@"
-	text_ram wNameBuffer
-	text "を　みつけた！@"
+	text_far _FoundHiddenItemText
 	text_asm
 	ld a, [wHiddenEventFunctionArgument] ; item ID
 	ld b, a
@@ -49,9 +46,8 @@ FoundHiddenItemText::
 	jp TextScriptEnd
 
 HiddenItemBagFullText::
-	text "しかし　<PLAYER>は"
-	line "どうぐを　もう　もてない！"
-	done
+	text_far _HiddenItemBagFullText
+	text_end
 
 HiddenCoins:
 	ld b, COIN_CASE
@@ -125,24 +121,12 @@ HiddenCoins:
 INCLUDE "data/events/hidden_coins.asm"
 
 FoundHiddenCoinsText::
-	text "<PLAYER>は"
-	line "コインを　@"
-	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text "まい　みつけた！@"
-	sound_get_item_2
+	text_far _FoundHiddenCoinsText
 	text_end
 
 DroppedHiddenCoinsText::
-	text "<PLAYER>は"
-	line "コイン　を@"
-	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text "まい　みつけた！@"
-	sound_get_item_2
-	text_start
-
-	para "しかし　<PLAYER>は"
-	line "なんまいか　おとしてしまった！"
-	done
+	text_far _DroppedHiddenCoinsText
+	text_end
 
 FindHiddenItemOrCoinsIndex:
 	ld a, [wHiddenEventY]

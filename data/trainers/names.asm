@@ -1,50 +1,50 @@
 TrainerNames::
 	list_start TRAINER_NAME_LENGTH - 1
-	li "たんパンこぞう"
-	li "むしとりのしょうねん"
-	li "ミニスカート"
-	li "ふなのり"
-	li "ボーイスカウト"
-	li "ガールスカウト"
-	li "かいじゅうマニア"
-	li "りかけいのおとこ"
-	li "やまおとこ"
-	li "ぼうそうぞく"
-	li "かじばどろぼう"
-	li "でんきやのオヤジ"
-	li "ジプシージャグラー"
-	li "つりびと"
-	li "かいパンやろう"
-	li "スキンヘッズ"
-	li "ギャンブラー"
-	li "おとなのおねえさん"
-	li "サイキッカー"
-	li "でんきグループ"
-	li "ジプシージャグラー"
-	li "もうじゅうつかい"
-	li "とりつかい"
-	li "からておう"
-	li "ライバル１"
-	li "オーキドせんせい"
-	li "シルフのチーフ"
-	li "はぐれけんきゅういん"
-	li "サカキ"
-	li "ロケットだんいん"
-	li "エリートトレーナー"
-	li "エリートトレーナー"
-	li "シバ"
-	li "タケシ"
-	li "カスミ"
-	li "マチス"
-	li "エリカ"
-	li "キョウ"
-	li "カツラ"
-	li "ナツメ"
-	li "ジェントルマン"
-	li "ライバル２"
-	li "ライバル３"
-	li "カンナ"
-	li "きとうし"
-	li "キクコ"
-	li "ワタル"
+	li "YOUNGSTER" ; たんパンこぞう
+	li "BUGCATCHER" ; むしとりのしょうねん
+	li "LASS" ; ミニスカート
+	li "SAILOR" ; ふなのり
+	li "JRTRAINER♂" ; ボーイスカウト
+	li "JRTRAINER♀" ; ガールスカウト
+	li "POKéMANIAC" ; かいじゅうマニア
+	li "SUPER NERD" ; りかけいのおとこ
+	li "HIKER" ; やまおとこ
+	li "BIKER" ; ぼうそうぞく
+	li "BURGLAR" ; かじばどろぼう
+	li "ENGINEER" ; でんきやのオヤジ
+	li "JUGGLER" ; ジプシージャグラー
+	li "FISHERMAN" ; つりびと
+	li "SWIMMER" ; かいパンやろう
+	li "CUE BALL" ; スキンヘッズ
+	li "GAMBLER" ; ギャンブラー
+	li "BEAUTY" ; おとなのおねえさん
+	li "PSYCHIC" ; サイキッカー
+	li "ROCKER" ; でんきグループ
+	li "JUGGLER" ; ジプシージャグラー
+	li "TAMER" ; もうじゅうつかい
+	li "BIRDKEEPER" ; とりつかい
+	li "BLACKBELT" ; からておう
+	li "RIVAL1" ; ライバル１
+	li "PROF.OAK" ; オーキドせんせい
+	li "CHIEF" ; シルフのチーフ
+	li "SCIENTIST" ; はぐれけんきゅういん
+	li "GIOVANNI" ; サカキ
+	li "ROCKET" ; ロケットだんいん
+	li "COOLTRNR♂" ; エリートトレーナー
+	li "COOLTRNR♀" ; エリートトレーナー
+	li "BRUNO" ; シバ
+	li "BROCK" ; タケシ
+	li "MISTY" ; カスミ
+	li "LT.SURGE" ; マチス
+	li "ERIKA" ; エリカ
+	li "KOGA" ; キョウ
+	li "BLAINE" ; カツラ
+	li "SABRINA" ; ナツメ
+	li "GENTLEMAN" ; ジェントルマン
+	li "RIVAL2" ; ライバル２
+	li "RIVAL3" ; ライバル３
+	li "LORELEI" ; カンナ
+	li "CHANNELER" ; きとうし
+	li "AGATHA" ; キクコ
+	li "LANCE" ; ワタル
 	assert_list_length NUM_TRAINERS

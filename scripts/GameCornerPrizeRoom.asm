@@ -11,17 +11,12 @@ GameCornerPrizeRoom_TextPointers:
 	EXPORT TEXT_GAMECORNERPRIZEROOM_PRIZE_VENDOR_1 ; used by engine/events/prize_menu.asm
 
 GameCornerPrizeRoomBaldingGuyText:
-	text "うーん<⋯>！　どうにか　して"
-	line "あの　ポリゴンが　ほしいなあ！"
-
-	para "しかし　スロット　ゲームで"
-	line "かつ　のは　たいへんだ！"
-	done
+	text_far _GameCornerPrizeRoomBaldingGuyText
+	text_end
 
 GameCornerPrizeRoomGamblerText:
-	text "がはは！　もうけた　もうけた<⋯>！"
-	line "まいにち　こんな　だと　いいわい"
-	done
+	text_far _GameCornerPrizeRoomGamblerText
+	text_end
 
 GameCornerPRizeRoomPrizeVendorText:
 	script_prize_vendor

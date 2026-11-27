@@ -94,11 +94,11 @@ PowerPlantZapdosText:
 	jr PowerPlantInitBattleScript
 
 PowerPlantVoltorbBattleText:
-	text "ビリリ！"
-	done
+	text_far _PowerPlantVoltorbBattleText
+	text_end
 
 PowerPlantZapdosBattleText:
-	text "ギヤーオ！@"
+	text_far _PowerPlantZapdosBattleText
 	text_asm
 	ld a, ZAPDOS
 	call PlayCry

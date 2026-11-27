@@ -63,33 +63,25 @@ CinnabarIsland_TextPointers:
 	dw_const CinnabarIslandDoorIsLockedText,   TEXT_CINNABARISLAND_DOOR_IS_LOCKED
 
 CinnabarIslandDoorIsLockedText:
-	text "ドアには"
-	line "カギが　かかって　いた<⋯>！"
-	done
+	text_far _CinnabarIslandDoorIsLockedText
+	text_end
 
 CinnabarIslandGirlText:
-	text "グレン　ジムの　カツラは"
-	line "けんきゅうじょが　できる　まえから"
-	cont "すんでて　へんじん　なんだって"
-	done
+	text_far _CinnabarIslandGirlText
+	text_end
 
 CinnabarIslandGamblerText:
-	text "#　やしきは"
-	line "けんきゅうの　ため　かがくしゃが"
-	cont "たまに　でいり　しとる　ようだ"
-	done
+	text_far _CinnabarIslandGamblerText
+	text_end
 
 CinnabarIslandSignText:
-	text "ここは　グレン　タウン"
-	line "グレンの　あかは　じょうねつの　いろ"
-	done
+	text_far _CinnabarIslandSignText
+	text_end
 
 CinnabarIslandPokemonLabSignText:
-	text "ここは　#　けんきゅうじょ"
-	done
+	text_far _CinnabarIslandPokemonLabSignText
+	text_end
 
 CinnabarIslandGymSignText:
-	text "グレン　じま　#　ジム"
-	line "リーダー　カツラ"
-	cont "ねっけつ　クイズ　おやじ"
-	done
+	text_far _CinnabarIslandGymSignText
+	text_end

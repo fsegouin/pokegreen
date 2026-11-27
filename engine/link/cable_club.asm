@@ -281,13 +281,13 @@ ENDC
 	jr nz, .unpatchEnemyMonsLoop
 IF DEF(_REV0)
 	ld a, [wPlayerName]
-	cp 'Ａ'
+	cp '<BOLD_A>'
 	jr nz, .checkEnemyName
 	ld de, .MyString
 	jr .displayErrorText
 .checkEnemyName
 	ld a, [wLinkEnemyTrainerName]
-	cp 'Ａ'
+	cp '<BOLD_A>'
 	jr nz, .continue
 	ld de, .PartnersString
 .displayErrorText
@@ -334,21 +334,17 @@ ENDC
 
 IF DEF(_REV0)
 .DataCorruptedText
-	text_ram wStringBuffer
-	text "の　データが"
-	line "こわれています！"
-	_cnt "でんげんを　きって"
-	scrl "やりなおしてください。"
-	done
+	text_far _DataCorruptedText
+	text_end
 
 .MyString
-	db "じぶん@"
+	db "Your@"
 .PartnersString
-	db "あいて@"
+	db "Partner's@"
 ENDC
 
 PleaseWaitString:
-	db "つうしんじゅんびちゅう！@"
+	db "PLEASE WAIT!@"
 
 CallCurrentTradeCenterFunction:
 	ld hl, TradeCenterPointerTable
@@ -511,7 +507,7 @@ TradeCenter_SelectMon:
 	ld a, 16
 	ld [wTopMenuItemY], a
 .selectStatsMenuItem
-	ld a, '　'
+	ld a, ' '
 	ldcoord_a 11, 16
 	ld a, PAD_RIGHT | PAD_B | PAD_A
 	ld [wMenuWatchedKeys], a
@@ -528,7 +524,7 @@ TradeCenter_SelectMon:
 	call LoadScreenTilesFromBuffer1
 	jp .playerMonMenu
 .selectTradeMenuItem
-	ld a, '　'
+	ld a, ' '
 	ldcoord_a 1, 16
 	ld a, PAD_LEFT | PAD_B | PAD_A
 	ld [wMenuWatchedKeys], a
@@ -565,7 +561,7 @@ TradeCenter_SelectMon:
 	ld [wTradeCenterPointerTableIndex], a
 	jp CallCurrentTradeCenterFunction
 .statsTrade
-	db "ステイタスをみる　　こうかんにだす@"
+	db "STATS     TRADE@"
 .selectedCancelMenuItem
 	ld a, [wCurrentMenuItem]
 	ld b, a
@@ -576,7 +572,7 @@ TradeCenter_SelectMon:
 	ld l, a
 	ld a, [wMenuCursorLocation + 1]
 	ld h, a
-	ld a, '　'
+	ld a, ' '
 	ld [hl], a
 .cancelMenuItem_Loop
 	ld a, '▶' ; filled arrow cursor
@@ -591,7 +587,7 @@ TradeCenter_SelectMon:
 	bit B_PAD_UP, a
 	jr z, .cancelMenuItem_JoypadLoop
 ; if Up pressed
-	ld a, '　'
+	ld a, ' '
 	ldcoord_a 1, 16
 	ld a, [wPartyCount]
 	dec a
@@ -641,7 +637,7 @@ TradeCenter_DrawCancelBox:
 	jp PlaceString
 
 CancelTextString:
-	db "こうかんちゅうし@"
+	db "CANCEL@"
 
 TradeCenter_PlaceSelectedEnemyMonMenuCursor:
 	ld a, [wSerialSyncAndExchangeNybbleReceiveData]
@@ -905,19 +901,15 @@ TradeCenter_Trade:
 	jp CallCurrentTradeCenterFunction
 
 WillBeTradedText:
-	text_ram wNameOfPlayerMonToBeTraded
-	text "　と　@"
-	text_ram wNameBuffer
-	text "　を"
-	line "こうかんします"
-	done
+	text_far _WillBeTradedText
+	text_end
 
 TradeCompleted:
-	db "こうかんしゅうりょう！@"
+	db "Trade completed!@"
 
 TradeCanceled:
-	db   "ざんねんながら"
-	next "こうかんは　キャンセルされました@"
+	db   "Too bad! The trade"
+	next "was canceled!@"
 
 TradeCenterPointerTable:
 	dw TradeCenter_SelectMon
@@ -983,7 +975,7 @@ CableClub_TextBoxBorder:
 	push hl
 	ld a, $7b ; border left vertical line tile
 	ld [hli], a
-	ld a, '　'
+	ld a, ' '
 	call CableClub_DrawHorizontalLine
 	ld [hl], $77 ; border right vertical line tile
 	pop hl

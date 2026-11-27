@@ -8,22 +8,13 @@ CeladonHotel_TextPointers:
 	dw_const CeladonHotelSuperNerdText, TEXT_CELADONHOTEL_SUPER_NERD
 
 CeladonHotelGrannyText:
-	text "はあ　#<⋯>？"
-	line "ああ<⋯>！　ここは"
-	cont "ひとが　とまる　りょかん　ですじゃ"
-
-	para "あいにく　へや　いっぱい　でな"
-	done
+	text_far _CeladonHotelGrannyText
+	text_end
 
 CeladonHotelBeautyText:
-	text "あたし！　おとうと　と　かれし"
-	line "３にんで　りょこうに　きたの！"
-
-	para "タマムシ　シティって"
-	line "とても　きれいな　まち　なのね"
-	done
+	text_far _CeladonHotelBeautyText
+	text_end
 
 CeladonHotelSuperNerdText:
-	text "なんで<⋯>？　かのじょと"
-	line "ふたり　きりの　りょこうの　はずが！"
-	done
+	text_far _CeladonHotelSuperNerdText
+	text_end

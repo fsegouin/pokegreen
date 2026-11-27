@@ -71,12 +71,9 @@ SafariGameOverText:
 	jp TextScriptEnd
 
 TimesUpText:
-	text "アナウンス『ピンポーン！"
-
-	para "じかんが　きました！"
-	prompt
+	text_far _TimesUpText
+	text_end
 
 GameOverText:
-	text "アナウンス『サファリ　ゲーム"
-	line "おわり　でーす！"
-	done
+	text_far _GameOverText
+	text_end

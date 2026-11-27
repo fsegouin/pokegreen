@@ -8,6 +8,5 @@ UndergroundPathRoute6_TextPointers:
 	dw_const UndergroundPathRoute6GirlText, TEXT_UNDERGROUNDPATHROUTE6_GIRL
 
 UndergroundPathRoute6GirlText:
-	text "ちかつうろは　うすぐらいから"
-	line "おとしもの　おおいんですって"
-	done
+	text_far _UndergroundPathRoute6GirlText
+	text_end

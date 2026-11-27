@@ -100,16 +100,12 @@ SilphCo5FSilphWorkerMText:
 	jp TextScriptEnd
 
 .ThatsYouRightText:
-	text "だれか　ビルに　しのび　こんだと"
-	line "<ROCKET>が　さわいでる"
-	cont "<⋯>　きみの　こと　らしいね"
-	done
+	text_far _SilphCo5FSilphWorkerMThatsYouRightText
+	text_end
 
 .YoureOurHeroText:
-	text "<ROCKET>は　にげたよ！"
-	line "きみが　おっぱらったのかい"
-	cont "<⋯>　ありがとう！"
-	done
+	text_far _SilphCo5FSilphWorkerMYoureOurHeroText
+	text_end
 
 SilphCo5FRocket1Text:
 	text_asm
@@ -118,19 +114,16 @@ SilphCo5FRocket1Text:
 	jp TextScriptEnd
 
 SilphCo5FRocket1BattleText:
-	text "こどもが　うろついてると"
-	line "さっき　れんらくが　あったぜ！"
-	done
+	text_far _SilphCo5FRocket1BattleText
+	text_end
 
 SilphCo5FRocket1EndBattleText:
-	text "ばったり<⋯>"
-	prompt
+	text_far _SilphCo5FRocket1EndBattleText
+	text_end
 
 SilphCo5FRocket1AfterBattleText:
-	text "<ROCKET>に"
-	line "たてつかない　ほうが"
-	cont "みのため　だぜ"
-	done
+	text_far _SilphCo5FRocket1AfterBattleText
+	text_end
 
 SilphCo5FScientistText:
 	text_asm
@@ -139,21 +132,16 @@ SilphCo5FScientistText:
 	jp TextScriptEnd
 
 SilphCo5FScientistBattleText:
-	text "この　フロアは"
-	line "モンスターボールの"
-	cont "けんきゅう　セクションだ！"
-	done
+	text_far _SilphCo5FScientistBattleText
+	text_end
 
 SilphCo5FScientistEndBattleText:
-	text "ちくしょう！"
-	prompt
+	text_far _SilphCo5FScientistEndBattleText
+	text_end
 
 SilphCo5FScientistAfterBattleText:
-	text "ここでは<⋯>"
-	line "でんせつの　#さえ　とれる"
-	cont "きゅうきょくの　モンスターボールを"
-	cont "けんきゅう　してたのだ"
-	done
+	text_far _SilphCo5FScientistAfterBattleText
+	text_end
 
 SilphCo5FRockerText:
 	text_asm
@@ -162,20 +150,16 @@ SilphCo5FRockerText:
 	jp TextScriptEnd
 
 SilphCo5FRockerBattleText:
-	text "おかしいな？"
-	line "こどもが　はいって　これる"
-	cont "わけが　ないんだが"
-	done
+	text_far _SilphCo5FRockerBattleText
+	text_end
 
 SilphCo5FRockerEndBattleText:
-	text "こりゃ　いかん"
-	prompt
+	text_far _SilphCo5FRockerEndBattleText
+	text_end
 
 SilphCo5FRockerAfterBattleText:
-	text "ここは　５かい<⋯>"
-	line "ボスの　いる　ところ　まで"
-	cont "まだまだ　あるぜ！"
-	done
+	text_far _SilphCo5FRockerAfterBattleText
+	text_end
 
 SilphCo5FRocket2Text:
 	text_asm
@@ -184,42 +168,25 @@ SilphCo5FRocket2Text:
 	jp TextScriptEnd
 
 SilphCo5FRocket2BattleText:
-	text "<ROCKET>　あいてに"
-	line "なめた　まねして　くれるぜ"
-	done
+	text_far _SilphCo5FRocket2BattleText
+	text_end
 
 SilphCo5FRocket2EndBattleText:
-	text "ふん　たまたまだ！"
-	prompt
+	text_far _SilphCo5FRocket2EndBattleText
+	text_end
 
 SilphCo5FRocket2AfterBattleText:
-	text "たまたま<⋯>　おもいだした！"
-
-	para "タマタマは"
-	line "ナッシーに　しんか　するぞ"
-	done
+	text_far _SilphCo5FRocket2AfterBattleText
+	text_end
 
 SilphCo5FPokemonReport1Text:
-	text "<⋯>　#　レポートだ！"
-
-	para "#　けんきゅうじょ　では"
-	line "じんこうの　#"
-	cont "ポリゴンを　つくる　ことに"
-	cont "せいこう　した<⋯>　<⋯>"
-	done
+	text_far _SilphCo5FPokemonReport1Text
+	text_end
 
 SilphCo5FPokemonReport2Text:
-	text "<⋯>　#　レポートだ！"
-
-	para "#が　つかう　わざは"
-	line "げんざい　わかって　いるだけで"
-	cont "１６０しゅるい　いじょうある"
-	done
+	text_far _SilphCo5FPokemonReport2Text
+	text_end
 
 SilphCo5FPokemonReport3Text:
-	text "<⋯>　#　レポートだ！"
-
-	para "こうかん　ケーブルを　とおすと"
-	line "しんかする　#が"
-	cont "４しゅるい　かくにん　された"
-	done
+	text_far _SilphCo5FPokemonReport3Text
+	text_end

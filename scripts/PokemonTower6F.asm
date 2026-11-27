@@ -119,18 +119,16 @@ PokemonTower6FChanneler1Text:
 	jp TextScriptEnd
 
 PokemonTower6FChanneler1BattleText:
-	text "<⋯>　チ<⋯>　ニ<⋯>　ウエッ！"
-	line "<⋯>　テ<⋯>　ルッ<⋯>！"
-	done
+	text_far _PokemonTower6FChanneler1BattleText
+	text_end
 
 PokemonTower6FChanneler1EndBattleText:
-	text "<⋯>ううーむ"
-	prompt
+	text_far _PokemonTower6FChanneler1EndBattleText
+	text_end
 
 PokemonTower6FChanneler1AfterBattleText:
-	text "ああ<⋯>！　クラクラ　する！"
-	line "ひんけつ　かも　しれん<⋯>"
-	done
+	text_far _PokemonTower6FChanneler1AfterBattleText
+	text_end
 
 PokemonTower6FChanneler2Text:
 	text_asm
@@ -139,20 +137,16 @@ PokemonTower6FChanneler2Text:
 	jp TextScriptEnd
 
 PokemonTower6FChanneler2BattleText:
-	text "<⋯>　カッ<⋯>　ナ<⋯>　シッ！"
-	line "<⋯>　バ<⋯>　リッ！"
-	done
+	text_far _PokemonTower6FChanneler2BattleText
+	text_end
 
 PokemonTower6FChanneler2EndBattleText:
-	text "<⋯>なにかが"
-	line "わしの　からだから　ぬけてく"
-	prompt
+	text_far _PokemonTower6FChanneler2EndBattleText
+	text_end
 
 PokemonTower6FChanneler2AfterBattleText:
-	text "わしの　からだ　から　ぬけたもの<⋯>"
-	line "それは　かみのけ　では　ない！"
-	cont "あくりょう　じゃ"
-	done
+	text_far _PokemonTower6FChanneler2AfterBattleText
+	text_end
 
 PokemonTower6FChanneler3Text:
 	text_asm
@@ -161,23 +155,20 @@ PokemonTower6FChanneler3Text:
 	jp TextScriptEnd
 
 PokemonTower6FChanneler3BattleText:
-	text "<⋯>ヒヒ<⋯>　ヒ<⋯>　ヒッ！"
-	line "<⋯>　ヒ<⋯>　ヒヒ<⋯>ヒヒッ！"
-	done
+	text_far _PokemonTower6FChanneler3BattleText
+	text_end
 
 PokemonTower6FChanneler3EndBattleText:
-	text "ひいーっ！"
-	prompt
+	text_far _PokemonTower6FChanneler3EndBattleText
+	text_end
 
 PokemonTower6FChanneler3AfterBattleText:
-	text "<⋯>ヒ　ヒヒ　ぃっーくしょん！"
-	line "あれ　わしは　どうしてたんじゃ？"
-	done
+	text_far _PokemonTower6FChanneler3AfterBattleText
+	text_end
 
 PokemonTower6FBeGoneText:
-	text "<⋯>　タチサレ！"
-	line "<⋯>　ココカラ　タチサレ<⋯>"
-	done
+	text_far _PokemonTower6FBeGoneText
+	text_end
 
 PokemonTower6FMarowakDepartedText:
 	text_asm
@@ -193,16 +184,9 @@ PokemonTower6FMarowakDepartedText:
 	jp TextScriptEnd
 
 PokemonTower6FGhostWasCubonesMotherText:
-	text "ゆうれいの　しょうたいは<⋯>"
-
-	para "カラカラの　おかあさんの"
-	line "まよえる　たましい　だった！"
-	done
+	text_far _PokemonTower6FGhostWasCubonesMotherText
+	text_end
 
 PokemonTower6FSoulWasCalmedText:
-	text "やさしい　カラカラの　おかあさんに"
-	line "もどった　たましいは"
-	cont "ぶじ　てんに　のぼって<⋯>"
-
-	para "<⋯>　<⋯>きえて　いきました"
-	done
+	text_far _PokemonTower6FSoulWasCalmedText
+	text_end

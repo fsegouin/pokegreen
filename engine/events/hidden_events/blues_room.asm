@@ -9,6 +9,5 @@ PrintBookcaseText:
 	tx_pre_jump BookcaseText
 
 BookcaseText::
-	text "ほんだなに　ならんでいるのは"
-	line "#の　ほん　ばかりだ"
-	done
+	text_far _BookcaseText
+	text_end

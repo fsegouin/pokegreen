@@ -133,40 +133,17 @@ AgathasRoomAgathaText:
 	jp TextScriptEnd
 
 AgathasRoomAgathaBattleText:
-	text "あたしは　してんのうの　キクコ！"
-
-	para "あんた　オーキドの　ジジイに"
-	line "かわいがられてんだって！"
-
-	para "ジジイ　むかしは　つよくて"
-	line "いい　おとこ　だった！"
-	cont "いまじゃ　みる　かげも　ないがね！"
-
-	para "#　ずかん"
-	line "つくってる　ようじゃ　だめだ！"
-	cont "#は　たたかわせる　ものさ"
-
-	para "<PLAYER><⋯>！　あんたにも"
-	line "ホントの　たたかいって　ものを"
-	cont "おしえて　やる！"
-	done
+	text_far _AgathasRoomAgathaBattleText
+	text_end
 
 AgathasRoomAgathaEndBattleText:
-	text "ほっほう！"
-	line "たいした　もんだよ！"
-	prompt
+	text_far _AgathasRoomAgathaEndBattleText
+	text_end
 
 AgathasRoomAgathaAfterBattleText:
-	text "あんたの　かち　だ！"
-	line "ジジイが　めを　つける　だけの"
-	cont "ことは　ある！"
-
-	para "もう　これ　いじょう"
-	line "あたしが　いう　ことは　ない！"
-	cont "つぎの　へやに　すすみな！"
-	done
+	text_far _AgathasRoomAgathaAfterBattleText
+	text_end
 
 AgathasRoomAgathaDontRunAwayText:
-	text "だれかの　こえが　きこえる<⋯>"
-	line "「にげては　ならん！」"
-	done
+	text_far _AgathasRoomAgathaDontRunAwayText
+	text_end

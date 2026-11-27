@@ -96,38 +96,15 @@ SaffronGateGuardText:
 	jp TextScriptEnd
 
 SaffronGateGuardGeeImThirstyText:
-	text "わたし　まじめな　けいびいん"
-	line "はー<⋯>"
-	cont "のどが　かわいた！"
-	cont "おっと　そっちは"
-	cont "いま　つうこう　きんしだよ"
-	done
+	text_far _SaffronGateGuardGeeImThirstyText
+	text_end
 
 SaffronGateGuardGiveDrinkText:
-	text "あ　それは"
-	cont "おいしそうな　のみもの<⋯>"
-	cont "<⋯>　<⋯>"
-	cont "え？"
-	cont "ぼくに　くれる？"
-	cont "サンキュー！@"
+	text_far _SaffronGateGuardImParchedText
 	sound_get_key_item
-	text_start
-
-	para "<⋯>　<⋯>"
-	cont "ゴクゴク<⋯>"
-	cont "<⋯>"
-	cont "ゴクゴク<⋯>　<⋯>"
-	cont "ヤマブキ　シティに"
-	cont "いく　なら<⋯>"
-	cont "<⋯>"
-	cont "<⋯>　<⋯>"
-	cont "とおって　いいよ"
-	cont "ジュースを"
-	cont "むこうの　ゲートの"
-	cont "けいびいんにも　わけてあげよう<⋯>"
-	done
+	text_far _SaffronGateGuardYouCanGoOnThroughText
+	text_end
 
 SaffronGateGuardThanksForTheDrinkText:
-	text "あ<⋯>"
-	line "この　あいだは　どーも！"
-	done
+	text_far _SaffronGateGuardThanksForTheDrinkText
+	text_end

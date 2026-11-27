@@ -10,17 +10,17 @@ PrintStatusAilment::
 	jr nz, .par
 	and SLP_MASK
 	ret z
-	ld_hli_a_string "ねむり"
+	ld_hli_a_string "SLP"
 	ret
 .psn
-	ld_hli_a_string "<do>く"
+	ld_hli_a_string "PSN"
 	ret
 .brn
-	ld_hli_a_string "やけ<do>"
+	ld_hli_a_string "BRN"
 	ret
 .frz
-	ld_hli_a_string "こおり"
+	ld_hli_a_string "FRZ"
 	ret
 .par
-	ld_hli_a_string "まひ"
+	ld_hli_a_string "PAR"
 	ret

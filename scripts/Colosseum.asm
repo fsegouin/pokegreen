@@ -7,5 +7,5 @@ Colosseum_TextPointers:
 	dw_const ColosseumOpponentText, TEXT_COLOSSEUM_OPPONENT
 
 ColosseumOpponentText:
-	text "！"
+	text "!"
 	done

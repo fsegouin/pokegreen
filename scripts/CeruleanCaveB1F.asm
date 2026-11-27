@@ -30,7 +30,7 @@ CeruleanCaveB1FMewtwoText:
 	jp TextScriptEnd
 
 CeruleanCaveB1FMewtwoBattleText:
-	text "ミュー@"
+	text_far _CeruleanCaveB1FMewtwoBattleText
 	text_asm
 	ld a, MEWTWO
 	call PlayCry

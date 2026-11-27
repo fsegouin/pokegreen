@@ -52,18 +52,19 @@ DisplayDexRating:
 	ret
 
 DexCompletionText:
-	text "<⋯>　<⋯>　#ずかんの"
-	line "げんざいの　かんせいど　は<⋯>"
+	text_far _DexCompletionText
+	text_end
 
-	para "みつけた　#　@"
-	text_decimal hDexRatingNumMonsSeen, 1, 3
-	text "！"
-	line "つかまえた　#　@"
-	text_decimal hDexRatingNumMonsOwned, 1, 3
-	text "！"
-
-	para "オーキドはかせの　ひょうか<⋯>"
-	prompt
+; The Hall of Fame copies a rating text to wDexRatingText up to its first
+; <DONE> byte, so each rating keeps a <DONE> byte after its text_far, and its
+; pointer must not contain one.
+MACRO dex_rating_text
+	text_far \1
+	text_end
+	done
+	ASSERT LOW(\1) != '<DONE>' && HIGH(\1) != '<DONE>' && BANK(\1) != '<DONE>', \
+		"\1 has a <DONE> byte in its far pointer"
+ENDM
 
 DexRatingsTable:
 	dbw 10, DexRatingText_Own0To9
@@ -84,86 +85,49 @@ DexRatingsTable:
 	dbw NUM_POKEMON + 1, DexRatingText_Own150To151
 
 DexRatingText_Own0To9:
-	text "まだまだ<⋯>　これからだ"
-	line "あちこちの　くさむらに　はいって"
-	cont "#を　つかまえるのじゃ！"
-	done
+	dex_rating_text _DexRatingText_Own0To9
 
 DexRatingText_Own10To19:
-	text "どうにか　ちょうしが　でてきたな！"
-	line "じょしゅに　フラッシュを"
-	cont "もたせたぞ！　もらって　くれい！"
-	done
+	dex_rating_text _DexRatingText_Own10To19
 
 DexRatingText_Own20To29:
-	text "#ずかんに　しては　まだ"
-	line "ボリュームが　たりん！　いろいろな"
-	cont "しゅるいの　#を　とるのじゃ！"
-	done
+	dex_rating_text _DexRatingText_Own20To29
 
 DexRatingText_Own30To39:
-	text "ふむ<⋯>　がんばってるな！"
-	line "じょしゅに　ダウジングマシンを"
-	cont "もたせたぞ！　もらって　くれい！"
-	done
+	dex_rating_text _DexRatingText_Own30To39
 
 DexRatingText_Own40To49:
-	text "いい　できばえ　じゃないか！"
-	line "じょしゅに　がくしゅうそうちを"
-	cont "もたせたぞ！　もらって　くれい！"
-	done
+	dex_rating_text _DexRatingText_Own40To49
 
 DexRatingText_Own50To59:
-	text "ついに　５０しゅるいを　こえたか！"
-	line "<⋯>　この　ちょうし　じゃ！"
-	done
+	dex_rating_text _DexRatingText_Own50To59
 
 DexRatingText_Own60To69:
-	text "ほっほう！　<⋯>　こりゃ　いい"
-	line "#ずかんに　なって　きとる！"
-	done
+	dex_rating_text _DexRatingText_Own60To69
 
 DexRatingText_Own70To79:
-	text "ぜっこうちょう！　うみで　#"
-	line "つれば　もっと　あつまり　そうじゃ！"
-	done
+	dex_rating_text _DexRatingText_Own70To79
 
 DexRatingText_Own80To89:
-	text "ワンダフル！　もしかして　きみは"
-	line "ものを　あつめるの　すきなのか<⋯>？"
-	done
+	dex_rating_text _DexRatingText_Own80To89
 
 DexRatingText_Own90To99:
-	text "いやはや<⋯>　こりゃ　すごい！"
-	line "あつめるのは　たいへん　だったろ！"
-	done
+	dex_rating_text _DexRatingText_Own90To99
 
 DexRatingText_Own100To109:
-	text "とうとう　１００しゅるい　こえたか！"
-	line "<⋯>　しんじられない　うでまえじゃ！"
-	done
+	dex_rating_text _DexRatingText_Own100To109
 
 DexRatingText_Own110To119:
-	text "#の　しんか　けいたいも"
-	line "はいって　きとる<⋯>　すばらしい！"
-	done
+	dex_rating_text _DexRatingText_Own110To119
 
 DexRatingText_Own120To129:
-	text "エクセレント！　ともだちと　こうかん"
-	line "すると　もっと　あつまる　かもしれん"
-	done
+	dex_rating_text _DexRatingText_Own120To129
 
 DexRatingText_Own130To139:
-	text "ここまで　ずかんが　できたら"
-	line "もはや　プロフェッショナル　じゃ！"
-	done
+	dex_rating_text _DexRatingText_Own130To139
 
 DexRatingText_Own140To149:
-	text "わしゃ　もう　いうことは　ない！"
-	line "きみが　#はかせ　じゃ！"
-	done
+	dex_rating_text _DexRatingText_Own140To149
 
 DexRatingText_Own150To151:
-	text "ついに　パーフェクトな　ずかんの"
-	line "かんせいじゃ！　<⋯>　おめでとう！"
-	done
+	dex_rating_text _DexRatingText_Own150To151

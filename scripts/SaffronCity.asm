@@ -30,139 +30,94 @@ SaffronCity_TextPointers:
 	dw_const SaffronCitySilphCoLatestProductSignText, TEXT_SAFFRONCITY_SILPH_CO_LATEST_PRODUCT_SIGN
 
 SaffronCityRocket1Text:
-	text "なんだァ！"
-	line "ぼうず！　あっち　いけ！"
-	done
+	text_far _SaffronCityRocket1Text
+	text_end
 
 SaffronCityRocket2Text:
-	text "ボスは　この　まちを"
-	line "<ROCKET>の　ものに　するってよォ"
-	done
+	text_far _SaffronCityRocket2Text
+	text_end
 
 SaffronCityRocket3Text:
-	text "こらァ　おれたちに　さからうと"
-	line "いたい　めに　あうぞ！"
-	done
+	text_far _SaffronCityRocket3Text
+	text_end
 
 SaffronCityRocket4Text:
-	text "ヤマブキ　シティ　ごと"
-	line "<ROCKET>が　のっとったぜ！"
-	done
+	text_far _SaffronCityRocket4Text
+	text_end
 
 SaffronCityRocket5Text:
-	text "わるい　こと　やりまくると"
-	line "スカッと　するぜ！"
-	done
+	text_far _SaffronCityRocket5Text
+	text_end
 
 SaffronCityRocket6Text:
-	text "いてッ！　この　やろ！"
-	line "どこ　みて　あるいてんだよ！"
-	done
+	text_far _SaffronCityRocket6Text
+	text_end
 
 SaffronCityRocket7Text:
-	text "シルフ　カンパニー　のっとったら"
-	line "せかい　じゅうに　#　うって"
-	cont "ガバガバ　おお　もうけ　だぜ！"
-	done
+	text_far _SaffronCityRocket7Text
+	text_end
 
 SaffronCityScientistText:
-	text "<ROCKET>　やっつけたの"
-	line "たった　ひとり　だって<⋯>　すごいな"
-	done
+	text_far _SaffronCityScientistText
+	text_end
 
 SaffronCitySilphWorkerMText:
-	text "ばんざーい！"
-	line "<ROCKET>が　いなくなった！"
-	cont "ビビらないで　そと　あるけるんだ！"
-	done
+	text_far _SaffronCitySilphWorkerMText
+	text_end
 
 SaffronCitySilphWorkerFText:
-	text "ヤマブキ　シティも　いちじは"
-	line "ひとが　にげて　へっちゃった　けど"
-	cont "にぎやかな　まちに　もどるわ！"
-	done
+	text_far _SaffronCitySilphWorkerFText
+	text_end
 
 SaffronCityGentlemanText:
-	text "<ROCKET>が　シルフ　おそって"
-	line "だいじけんって　きいて！"
-	cont "ピジョットで　とんで　きたッス"
-
-	para "かいけつ　した<⋯>？"
-	line "すんません！"
-	cont "ねっからの　ヤジウマ　で！"
-	done
+	text_far _SaffronCityGentlemanText
+	text_end
 
 SaffronCityPidgeotText:
-	text "ピジョット『ビビーッ！@"
+	text_far _SaffronCityPidgeotText
 	sound_cry_pidgeot
 	text_end
 
 SaffronCityRockerText:
-	text "おれ　みたぜ！　シルフの　ビル　から"
-	line "ロケットの　ボスが　にげて　いくの！"
-	done
+	text_far _SaffronCityRockerText
+	text_end
 
 SaffronCityRocket8Text:
-	text "わたしは　けいびいんだが"
-	line "あやしい　こどもは"
-
-	para "とおせんぼ　することに　してるのだ"
-	done
+	text_far _SaffronCityRocket8Text
+	text_end
 
 SaffronCityRocket9Text:
-	text "<⋯>　<⋯>　<⋯>"
-	line "<⋯>こっくり　こっくり"
-
-	para "しめしめ！　いねむり　しているぞ"
-	done
+	text_far _SaffronCityRocket9Text
+	text_end
 
 SaffronCitySignText:
-	text "ここは　ヤマブキ　シティ"
-	line "ヤマブキ　きんいろ　かがやきのいろ"
-	done
+	text_far _SaffronCitySignText
+	text_end
 
 SaffronCityFightingDojoSignText:
-	text "かくとう　どうじょう！"
-	done
+	text_far _SaffronCityFightingDojoSignText
+	text_end
 
 SaffronCityGymSignText:
-	text "ヤマブキ　シティ　#　ジム"
-	line "リーダー　ナツメ"
-	cont "エスパー　しょうじょ！"
-	done
+	text_far _SaffronCityGymSignText
+	text_end
 
 SaffronCityTrainerTips1Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "なんでも　なおしは"
-	line "ねむり　どく　やけど　こおり<⋯>"
-	cont "なんでも　なおします！"
-
-	para "すこし　たかい　けど"
-	line "ねむけざまし　どくけし　などを"
-	cont "バラバラに　かうより　らくちん！"
-	done
+	text_far _SaffronCityTrainerTips1Text
+	text_end
 
 SaffronCityTrainerTips2Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "しんせいひん　スーパーボールは"
-	line "モンスターボール　より　かくじつに"
-	cont "#を　つかまえます！"
-
-	para "なかなか　つかまえ　られない"
-	line "#には　こちらを　ためそう！"
-	done
+	text_far _SaffronCityTrainerTips2Text
+	text_end
 
 SaffronCitySilphCoSignText:
-	text "シルフ　カンパニー　ほんしゃ　ビル"
-	done
+	text_far _SaffronCitySilphCoSignText
+	text_end
 
 SaffronCityMrPsychicsHouseSignText:
-	text "エスパー　おやじの　いえ"
-	done
+	text_far _SaffronCityMrPsychicsHouseSignText
+	text_end
 
 SaffronCitySilphCoLatestProductSignText:
-	text "シルフ　うわさの　しんせいひん！"
-	line "<⋯>　はつばいび　みてい"
-	done
+	text_far _SaffronCitySilphCoLatestProductSignText
+	text_end

@@ -10,32 +10,21 @@ PokemonTower1F_TextPointers:
 	dw_const PokemonTower1FChannelerText,       TEXT_POKEMONTOWER1F_CHANNELER
 
 PokemonTower1FReceptionistText:
-	text "#　タワーは"
-	line "しんだ　#を　なぐさめるため"
-	cont "たてられた　とう　です"
-	done
+	text_far _PokemonTower1FReceptionistText
+	text_end
 
 PokemonTower1FMiddleAgedWomanText:
-	text "あなたも"
-	line "おはか　まいりに　きたの？"
-	cont "#　おもいの　おとこのこ　ね"
-	done
+	text_far _PokemonTower1FMiddleAgedWomanText
+	text_end
 
 PokemonTower1FBaldingGuyText:
-	text "しんだ　ピッピの　コトが"
-	line "わすれられん<⋯>！"
-
-	para "<⋯>イカン！"
-	line "なみだが　でて　きおった<⋯>"
-	done
+	text_far _PokemonTower1FBaldingGuyText
+	text_end
 
 PokemonTower1FGirlText:
-	text "ああ　わたしの　ガーディ<⋯>"
-	line "どうして　しんで　しまったの<⋯>"
-	done
+	text_far _PokemonTower1FGirlText
+	text_end
 
 PokemonTower1FChannelerText:
-	text "わたしは　きとうし！"
-	line "どうも　うえの　かいに"
-	cont "まよえる　たましいを　かんじる"
-	done
+	text_far _PokemonTower1FChannelerText
+	text_end

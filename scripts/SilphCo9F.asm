@@ -157,17 +157,16 @@ SilphCo9FNurseText:
 	jp TextScriptEnd
 
 .YouLookTiredText:
-	text "つかれてる　みたいよ！"
-	line "かみんしつで　やすんで　いったら？"
-	prompt
+	text_far _SilphCo9FNurseYouLookTiredText
+	text_end
 
 .DontGiveUpText:
-	text "がんばって！"
-	done
+	text_far _SilphCo9FNurseDontGiveUpText
+	text_end
 
 .ThankYouText:
-	text "たすかったわ　ありがと"
-	done
+	text_far _SilphCo9FNurseThankYouText
+	text_end
 
 SilphCo9FRocket1Text:
 	text_asm
@@ -176,18 +175,16 @@ SilphCo9FRocket1Text:
 	jp TextScriptEnd
 
 SilphCo9FRocket1BattleText:
-	text "こどもの　くせに　おまえの"
-	line "#　ずいぶん　なついているな"
-	done
+	text_far _SilphCo9FRocket1BattleText
+	text_end
 
 SilphCo9FRocket1EndBattleText:
-	text "ぐうーッ！"
-	prompt
+	text_far _SilphCo9FRocket1EndBattleText
+	text_end
 
 SilphCo9FRocket1AfterBattleText:
-	text "おまえ　くらいの　としから"
-	line "#　やってれば　おれも<⋯>"
-	done
+	text_far _SilphCo9FRocket1AfterBattleText
+	text_end
 
 SilphCo9FScientistText:
 	text_asm
@@ -196,21 +193,16 @@ SilphCo9FScientistText:
 	jp TextScriptEnd
 
 SilphCo9FScientistBattleText:
-	text "きみの　#　には"
-	line "<⋯>　じゃくてんが　ある！"
-	cont "そこを　せめれば　おれ　かてるよ！"
-	done
+	text_far _SilphCo9FScientistBattleText
+	text_end
 
 SilphCo9FScientistEndBattleText:
-	text "じゃくてんを<⋯>"
-	line "つくまえに　やられたあ"
-	prompt
+	text_far _SilphCo9FScientistEndBattleText
+	text_end
 
 SilphCo9FScientistAfterBattleText:
-	text "じゃくてんを"
-	line "せめると　いいのは　じじつだ！"
-	cont "タイプの　あいしょう　とか<⋯>"
-	done
+	text_far _SilphCo9FScientistAfterBattleText
+	text_end
 
 SilphCo9FRocket2Text:
 	text_asm
@@ -219,16 +211,13 @@ SilphCo9FRocket2Text:
 	jp TextScriptEnd
 
 SilphCo9FRocket2BattleText:
-	text "おれこそは"
-	line "ロケット　４きょうだいの　ひとりだ！"
-	done
+	text_far _SilphCo9FRocket2BattleText
+	text_end
 
 SilphCo9FRocket2EndBattleText:
-	text "うー！"
-	line "まけた　おとうとよ！"
-	prompt
+	text_far _SilphCo9FRocket2EndBattleText
+	text_end
 
 SilphCo9FRocket2AfterBattleText:
-	text "まあ　いい"
-	line "おとうとが　かたきを　とってくれる"
-	done
+	text_far _SilphCo9FRocket2AfterBattleText
+	text_end

@@ -8,14 +8,9 @@ SaffronMart_TextPointers:
 	dw_const SaffronMartCooltrainerFText, TEXT_SAFFRONMART_COOLTRAINER_F
 
 SaffronMartSuperNerdText:
-	text "ゴールドスプレーは"
-	line "よわい　#を　よせ　つけない"
-	cont "シルバースプレー　より"
-	cont "ながもち　するって"
-	done
+	text_far _SaffronMartSuperNerdText
+	text_end
 
 SaffronMartCooltrainerFText:
-	text "げんきのかけら　たかい　けど"
-	line "せんとうふのうの　#が"
-	cont "げんきに　なるの　すごいわ！"
-	done
+	text_far _SaffronMartCooltrainerFText
+	text_end

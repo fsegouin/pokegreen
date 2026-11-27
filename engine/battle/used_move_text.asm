@@ -37,12 +37,12 @@ UsedMoveText:
 	ret
 
 UserNoText:
-	text "の　@"
+	text_far _UserNoText
 	text_asm
 	jr UsedMoveText_CheckObedience
 
 UserWaText:
-	text "は　@"
+	text_far _UserWaText
 	text_asm
 	; fall through
 
@@ -56,7 +56,7 @@ UsedMoveText_CheckObedience:
 	ret
 
 .UsedInsteadText:
-	text "めいれいをむしして@"
+	text_far _UsedInsteadText
 	text_asm
 	; fall through
 
@@ -65,9 +65,7 @@ UsedMoveText_CheckObedience:
 	ret
 
 MoveNameText:
-	text_start
-	line "@"
-	text_ram wStringBuffer
+	text_far _MoveNameText
 	text_asm
 	ld hl, .endusedmovetexts
 	ld a, [wMoveGrammar]
@@ -91,24 +89,24 @@ MoveNameText:
 	dw EndUsedMove5Text
 
 EndUsedMove1Text:
-	text "を　つかった！"
-	done
+	text_far _EndUsedMove1Text
+	text_end
 
 EndUsedMove2Text:
-	text "を　した！"
-	done
+	text_far _EndUsedMove2Text
+	text_end
 
 EndUsedMove3Text:
-	text "した！"
-	done
+	text_far _EndUsedMove3Text
+	text_end
 
 EndUsedMove4Text:
-	text "　こうげき！"
-	done
+	text_far _EndUsedMove4Text
+	text_end
 
 EndUsedMove5Text:
-	text "！"
-	done
+	text_far _EndUsedMove5Text
+	text_end
 
 ; Input: [wMoveGrammar] = move ID
 ; Output: [wMoveGrammar] = index 0-4 into .endusedmovetexts

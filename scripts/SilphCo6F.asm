@@ -77,14 +77,12 @@ SilphCo6FSilphWorkerM1Text:
 	jp TextScriptEnd
 
 .TookOverTheBuildingText:
-	text "やつらが　いきなり　やってきて"
-	line "ビルを　のっとったんです"
-	done
+	text_far _SilphCo6FSilphWorkerM1TookOverTheBuildingText
+	text_end
 
 .BackToWorkText:
-	text "<⋯>　さてと！"
-	line "しごと　しなきゃ　しごと！"
-	done
+	text_far _SilphCo6FSilphWorkerM1BackToWorkText
+	text_end
 
 SilphCo6FSilphWorkerM2Text:
 	text_asm
@@ -94,14 +92,12 @@ SilphCo6FSilphWorkerM2Text:
 	jp TextScriptEnd
 
 .HelpMePleaseText:
-	text "ぶるぶる<⋯>"
-	line "かみさま　ほとけさま　たすけて"
-	done
+	text_far _SilphCo6FSilphWorkerMHelpMePleaseText
+	text_end
 
 .WeGotEngagedText:
-	text "ぼくたち　こんやく　したよ"
-	line "<⋯>　てれるなあ"
-	done
+	text_far _SilphCo6FSilphWorkerMWeGotEngagedText
+	text_end
 
 SilphCo6FSilphWorkerF1Text:
 	text_asm
@@ -111,15 +107,12 @@ SilphCo6FSilphWorkerF1Text:
 	jp TextScriptEnd
 
 .SuchACowardText:
-	text "となりの　ひと<⋯>"
-	line "おとこ　なのに　なさけないわ"
-	done
+	text_far _SilphCo6FSilphWorkerF1SuchACowardText
+	text_end
 
 .HaveToMarryHimText:
-	text "このひとは"
-	line "あたしが　ついてなきゃ"
-	cont "だめだって　おもったの"
-	done
+	text_far _SilphCo6FSilphWorkerF1HaveToMarryHimText
+	text_end
 
 SilphCo6FSilphWorkerF2Text:
 	text_asm
@@ -129,15 +122,12 @@ SilphCo6FSilphWorkerF2Text:
 	jp TextScriptEnd
 
 .TeamRocketConquerWorldText:
-	text "<ROCKET>は"
-	line "#　つかって"
-	cont "せかい　せいふく　したいのよ"
-	done
+	text_far _SilphCo6FSilphWorkerF2TeamRocketConquerWorldText
+	text_end
 
 .TeamRocketRanText:
-	text "<ROCKET>が　にげたのは"
-	line "あなたの　おかげね"
-	done
+	text_far _SilphCo6FSilphWorkerF2TeamRocketRanText
+	text_end
 
 SilphCo6FSilphWorkerM3Text:
 	text_asm
@@ -147,15 +137,12 @@ SilphCo6FSilphWorkerM3Text:
 	jp TextScriptEnd
 
 .TargetedSilphText:
-	text "シルフ　カンパニーは　グッズを"
-	line "いっぱい　つくってる　から"
-	cont "ねらわれたんだろうな"
-	done
+	text_far _SilphCo6FSilphWorkerM3TargetedSilphText
+	text_end
 
 .WorkForSilphText:
-	text "おおきく　なったら"
-	line "シルフで　はたらくと　いいよ"
-	done
+	text_far _SilphCo6FSilphWorkerM3WorkForSilphText
+	text_end
 
 SilphCo6FRocket1Text:
 	text_asm
@@ -164,18 +151,16 @@ SilphCo6FRocket1Text:
 	jp TextScriptEnd
 
 SilphCo6FRocket1BattleText:
-	text "おれこそは"
-	line "ロケット　４きょうだいの　ひとり！"
-	done
+	text_far _SilphCo6FRocket1BattleText
+	text_end
 
 SilphCo6FRocket1EndBattleText:
-	text "まけたよ"
-	prompt
+	text_far _SilphCo6FRocket1EndBattleText
+	text_end
 
 SilphCo6FRocket1AfterBattleText:
-	text "まあ　いい"
-	line "おとうとが　かたきを　とって　くれる"
-	done
+	text_far _SilphCo6FRocket1AfterBattleText
+	text_end
 
 SilphCo6FScientistText:
 	text_asm
@@ -184,23 +169,16 @@ SilphCo6FScientistText:
 	jp TextScriptEnd
 
 SilphCo6FScientistBattleText:
-	text "しゃちょうめー！"
-
-	para "おれさまを"
-	line "ポナヤツングスカ　してん"
-	cont "なんかに　とばし　やがるから"
-	cont "<ROCKET>に　ねらわれるのだ！"
-	done
+	text_far _SilphCo6FScientistBattleText
+	text_end
 
 SilphCo6FScientistEndBattleText:
-	text "がっくしよ"
-	prompt
+	text_far _SilphCo6FScientistEndBattleText
+	text_end
 
 SilphCo6FScientistAfterBattleText:
-	text "ポナヤツングスカ　してん？"
-	line "ああ<⋯>"
-	cont "ロシアの　おくの　ほうだよ"
-	done
+	text_far _SilphCo6FScientistAfterBattleText
+	text_end
 
 SilphCo6FRocket2Text:
 	text_asm
@@ -209,16 +187,13 @@ SilphCo6FRocket2Text:
 	jp TextScriptEnd
 
 SilphCo6FRocket2BattleText:
-	text "<ROCKET>を　うらぎって"
-	line "ただで　すむと　おもうな！"
-	done
+	text_far _SilphCo6FRocket2BattleText
+	text_end
 
 SilphCo6FRocket2EndBattleText:
-	text "うらぎりもの　め"
-	prompt
+	text_far _SilphCo6FRocket2EndBattleText
+	text_end
 
 SilphCo6FRocket2AfterBattleText:
-	text "うらぎり　じゃない？"
-	line "せいぎの　みかた　なら"
-	cont "きみは　おれらの　うらぎりものだ"
-	done
+	text_far _SilphCo6FRocket2AfterBattleText
+	text_end

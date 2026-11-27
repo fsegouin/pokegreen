@@ -25,15 +25,12 @@ MrFujisHouseSuperNerdText:
 	jp TextScriptEnd
 
 .MrFujiIsntHereText:
-	text "おっかしいなー！"
-	line "フジ　ろうじんが　いないぞ！"
-	cont "どこに　いったのかな？"
-	done
+	text_far _MrFujisHouseSuperNerdMrFujiIsntHereText
+	text_end
 
 .MrFujiHadBeenPrayingText:
-	text "フジ　ろうじん　カラカラの　れいを"
-	line "なぐさめに　いってたんだね"
-	done
+	text_far _MrFujisHouseSuperNerdMrFujiHadBeenPrayingText
+	text_end
 
 MrFujisHouseLittleGirlText:
 	text_asm
@@ -49,31 +46,22 @@ MrFujisHouseLittleGirlText:
 	jp TextScriptEnd
 
 .ThisIsMrFujisHouseText:
-	text "ここは　もともと"
-	line "フジ　じいちゃんの　おうち　なの"
-
-	para "じいちゃん　やさしいのよ！"
-
-	para "すてられたり　かえなくなった"
-	line "#を　あずかって"
-	cont "せわ　してるの"
-	done
+	text_far _MrFujisHouseLittleGirlThisIsMrFujisHouseText
+	text_end
 
 .PokemonAreNiceToHugText:
-	text "はあ　あったかい<⋯>！"
-	line "#って　だっこ　すると"
-	cont "あったかいんだよねー！"
-	done
+	text_far _MrFujisHouseLittleGirlPokemonAreNiceToHugText
+	text_end
 
 MrFujisHousePsyduckText:
-	text "コダック『ぐわっぱ！@"
+	text_far _MrFujisHousePsyduckText
 	text_asm
 	ld a, PSYDUCK
 	call PlayCry
 	jp TextScriptEnd
 
 MrFujisHouseNidorinoText:
-	text "ニドリーノ『がぉーっ！@"
+	text_far _MrFujisHouseNidorinoText
 	text_asm
 	ld a, NIDORINO
 	call PlayCry
@@ -103,48 +91,21 @@ MrFujisHouseMrFujiText:
 	jp TextScriptEnd
 
 .IThinkThisMayHelpYourQuestText:
-	text "フジ『さて　<PLAYER>くん<⋯>"
-
-	para "#ずかん　づくりは"
-	line "#に　たいして"
-	cont "ふかい　あいじょうが　ないと"
-	cont "かんせいは　たいへん　むずかしい"
-
-	para "その　たすけに　なるか　わからんが"
-	line "これを　あなたに　さしあげよう！"
-	prompt
+	text_far _MrFujisHouseMrFujiIThinkThisMayHelpYourQuestText
+	text_end
 
 .ReceivedPokeFluteText:
-	text "<PLAYER>は　フジ　ろうじんから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_key_item
-	text_start
-
-	para "#のふえを　ふくと"
-	line "グーグー　ねむってる　#でも"
-	cont "げんきが　わいて　とびおきる！"
-
-	para "#が　いねむり　して"
-	line "こまったら　つかって　みなさい"
-	done
+	text_far _MrFujisHouseMrFujiReceivedPokeFluteText
+	text_end
 
 .PokeFluteNoRoomText:
-	text "にもつが　いっぱいだな"
-	done
+	text_far _MrFujisHouseMrFujiPokeFluteNoRoomText
+	text_end
 
 .HasMyFluteHelpedYouText:
-	text "フジ『このあいだ　さしあげた"
-	line "ふえは　やくに　たってるかな？"
-	done
+	text_far _MrFujisHouseMrFujiHasMyFluteHelpedYouText
+	text_end
 
 MrFujisHouseMrFujiPokedexText:
-	text "ごうか　しょうひんが　あたる！"
-	line "げっかん　#の　とも"
-	cont "ビッグ·プレゼント！"
-
-	para "<⋯>おうぼ　ほうほうは"
-
-	para "<⋯>あら　きりとって　ある！"
-	done
+	text_far _MrFujisHouseMrFujiPokedexText
+	text_end

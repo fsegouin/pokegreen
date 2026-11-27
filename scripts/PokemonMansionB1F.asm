@@ -83,18 +83,16 @@ PokemonMansionB1FBurglarText:
 	jp TextScriptEnd
 
 PokemonMansionB1FBurglarBattleText:
-	text "<⋯>　ありゃ　こまった"
-	line "みちに　まよったぞ"
-	done
+	text_far _PokemonMansionB1FBurglarBattleText
+	text_end
 
 PokemonMansionB1FBurglarEndBattleText:
-	text "ひゅー　どろどろ"
-	prompt
+	text_far _PokemonMansionB1FBurglarEndBattleText
+	text_end
 
 PokemonMansionB1FBurglarAfterBattleText:
-	text "まえに　すんでた　ひとの"
-	line "どうぐが　けっこう　おちてるぜ"
-	done
+	text_far _PokemonMansionB1FBurglarAfterBattleText
+	text_end
 
 PokemonMansionB1FScientistText:
 	text_asm
@@ -103,24 +101,17 @@ PokemonMansionB1FScientistText:
 	jp TextScriptEnd
 
 PokemonMansionB1FScientistBattleText:
-	text "ここは　ひろくて"
-	line "けんきゅうするには　いい　ばしょだ"
-	done
+	text_far _PokemonMansionB1FScientistBattleText
+	text_end
 
 PokemonMansionB1FScientistEndBattleText:
-	text "なにを　するのかね"
-	prompt
+	text_far _PokemonMansionB1FScientistEndBattleText
+	text_end
 
 PokemonMansionB1FScientistAfterBattleText:
-	text "きに　いったよ！"
-	line "ここに　すめば"
-	cont "けんきゅうも　はかどるな<⋯>"
-	done
+	text_far _PokemonMansionB1FScientistAfterBattleText
+	text_end
 
 PokemonMansionB1FDiaryText:
-	text "にっき　９がつ１にち"
-	line "#　ミュウツーは　つよすぎる"
-
-	para "ダメだ<⋯>"
-	line "わたしの　てには　おえない！"
-	done
+	text_far _PokemonMansionB1FDiaryText
+	text_end

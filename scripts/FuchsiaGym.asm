@@ -19,10 +19,10 @@ FuchsiaGym_Script:
 	ret
 
 .CityName:
-	db "セキチク@"
+	db "FCHS@" ; セキチク
 
 .LeaderName:
-	db "キョウ@"
+	db "KOGA@" ; キョウ
 
 FuchsiaGymResetScripts:
 	xor a ; SCRIPT_FUCHSIAGYM_DEFAULT
@@ -132,66 +132,28 @@ FuchsiaGymKogaText:
 	jp TextScriptEnd
 
 .BeforeBattleText:
-	text "キョウ『<⋯>　ファ　ファ　ファ！"
-
-	para "こわっぱ　ごときが"
-	line "せっしゃに　たたかいを　いどむとは"
-	cont "かたはら　いたいわ！"
-
-	para "<⋯>　どくを　くらったら　じめつ！"
-	line "ねむって　しまったら　むていこう"
-
-	para "<⋯>　しのびの　わざの　ごくいを"
-	line "うけて　みるが　よい！"
-	done
+	text_far _FuchsiaGymKogaBeforeBattleText
+	text_end
 
 .ReceivedSoulBadgeText:
-	text "ふん<⋯>！"
-	line "おぬし　やりおるな！"
-
-	para "そら！"
-	line "ピンク　バッジを　うけとれ！"
-	prompt
+	text_far _FuchsiaGymKogaReceivedSoulBadgeText
+	text_end
 
 .PostBattleAdviceText:
-	text "どくどくは　どくを　あびたら"
-	line "１ターン　ごとに　どんどん"
-	cont "ダメージが　おおきく　なる！"
-
-	para "これは　あいてに"
-	line "きょうふを　あたえる　わざ　なのだ！"
-	done
+	text_far _FuchsiaGymKogaPostBattleAdviceText
+	text_end
 
 FuchsiaGymKogaSoulBadgeInfoText:
-	text "ピンク　バッジを　もって　おれば"
-	line "おぬしの　#の"
-	cont "ぼうぎょ　りょくを　あげる！"
-
-	para "たたかって　ない　ときでも"
-	line "なみのりの　わざを"
-	cont "つかえる　ように　なる！"
-
-	para "そうだ<⋯>！　これを　おぬしに！"
-	done
+	text_far _FuchsiaGymKogaSoulBadgeInfoText
+	text_end
 
 FuchsiaGymKogaReceivedTM06Text:
-	text "<PLAYER>は　キョウ　から"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_key_item
-	text_start
-
-	para "４００ねん　むかし　より"
-	line "わがやに　つたわる　#　わざ"
-
-	para "<TM>０６には　ごくい！"
-	line "どくどくが　ふういん　してある！"
-	done
+	text_far _FuchsiaGymKogaReceivedTM06Text
+	text_end
 
 FuchsiaGymKogaTM06NoRoomText:
-	text "にもつが　いっぱいだ"
-	done
+	text_far _FuchsiaGymKogaTM06NoRoomText
+	text_end
 
 FuchsiaGymRocker1Text:
 	text_asm
@@ -200,26 +162,16 @@ FuchsiaGymRocker1Text:
 	jp TextScriptEnd
 
 FuchsiaGymRocker1BattleText:
-	text "ただ　つよい　だけでは　だめだ！"
-	line "<⋯>　わかるか？"
-
-	para "#は　テクニックだ！"
-
-	para "この　ジムに　きた　から　には"
-	line "そういう　#の　おく　ふかさ"
-	cont "タップリ　おしえて　やる！"
-	done
+	text_far _FuchsiaGymRocker1BattleText
+	text_end
 
 FuchsiaGymRocker1EndBattleText:
-	text "<⋯>！"
-	line "ただもの　では　ない！"
-	prompt
+	text_far _FuchsiaGymRocker1EndBattleText
+	text_end
 
 FuchsiaGymRocker1AfterBattleText:
-	text "こどもの　<TRAINER>　とはいえ"
-	line "パワー　だけでなく"
-	cont "テクニックも　みがいてるな！"
-	done
+	text_far _FuchsiaGymRocker1AfterBattleText
+	text_end
 
 FuchsiaGymRocker2Text:
 	text_asm
@@ -228,20 +180,16 @@ FuchsiaGymRocker2Text:
 	jp TextScriptEnd
 
 FuchsiaGymRocker2BattleText:
-	text "マジシャン　だった　おれは"
-	line "ニンジャに　あこがれて"
-	cont "この　セキチク　ジムに　はいった！"
-	done
+	text_far _FuchsiaGymRocker2BattleText
+	text_end
 
 FuchsiaGymRocker2EndBattleText:
-	text "<⋯>　やられた！"
-	prompt
+	text_far _FuchsiaGymRocker2EndBattleText
+	text_end
 
 FuchsiaGymRocker2AfterBattleText:
-	text "たとえ　まけても　おれは"
-	line "ニンジャ　マスター"
-	cont "キョウの　おしえに　いきる　つもりだ"
-	done
+	text_far _FuchsiaGymRocker2AfterBattleText
+	text_end
 
 FuchsiaGymRocker3Text:
 	text_asm
@@ -250,20 +198,16 @@ FuchsiaGymRocker3Text:
 	jp TextScriptEnd
 
 FuchsiaGymRocker3BattleText:
-	text "おれの　#　あやしの　わざ"
-	line "たっぷりと　あじわいな！"
-	done
+	text_far _FuchsiaGymRocker3BattleText
+	text_end
 
 FuchsiaGymRocker3EndBattleText:
-	text "<⋯>　そうか！"
-	line "おまえも　わざ　つかいか？"
-	prompt
+	text_far _FuchsiaGymRocker3EndBattleText
+	text_end
 
 FuchsiaGymRocker3AfterBattleText:
-	text "たたかい　おわった　あとでも"
-	line "どく　ねむり　といった　こうかは"
-	cont "のこる　ところが　すき　だぜ！"
-	done
+	text_far _FuchsiaGymRocker3AfterBattleText
+	text_end
 
 FuchsiaGymRocker4Text:
 	text_asm
@@ -272,24 +216,16 @@ FuchsiaGymRocker4Text:
 	jp TextScriptEnd
 
 FuchsiaGymRocker4BattleText:
-	text "おっと！　まちな！"
-
-	para "セキチク　ジムの　めいぶつ"
-	line "みえない　かべ　システムは　どうだ"
-	done
+	text_far _FuchsiaGymRocker4BattleText
+	text_end
 
 FuchsiaGymRocker4EndBattleText:
-	text "<⋯>　ほお！"
-	line "やる　じゃないか！"
-	prompt
+	text_far _FuchsiaGymRocker4EndBattleText
+	text_end
 
 FuchsiaGymRocker4AfterBattleText:
-	text "おまえは　ほねが　ありそう　だ！"
-	line "とくべつに　ヒントを　おしえよう！"
-
-	para "みえない　かべは　よく　みると"
-	line "しきりが　みえて　くる<⋯>！"
-	done
+	text_far _FuchsiaGymRocker4AfterBattleText
+	text_end
 
 FuchsiaGymRocker5Text:
 	text_asm
@@ -298,21 +234,16 @@ FuchsiaGymRocker5Text:
 	jp TextScriptEnd
 
 FuchsiaGymRocker5BattleText:
-	text "この　おれも"
-	line "ニンジャ　キョウの　もんかせい！"
-
-	para "ニンジャは　むかし　から"
-	line "よく　どうぶつを　つかった　という"
-	done
+	text_far _FuchsiaGymRocker5BattleText
+	text_end
 
 FuchsiaGymRocker5EndBattleText:
-	text "がおーん<⋯>！"
-	prompt
+	text_far _FuchsiaGymRocker5EndBattleText
+	text_end
 
 FuchsiaGymRocker5AfterBattleText:
-	text "まだ　まだ！"
-	line "おれには　しゅぎょうが　たりない"
-	done
+	text_far _FuchsiaGymRocker5AfterBattleText
+	text_end
 
 FuchsiaGymRocker6Text:
 	text_asm
@@ -321,24 +252,16 @@ FuchsiaGymRocker6Text:
 	jp TextScriptEnd
 
 FuchsiaGymRocker6BattleText:
-	text "ここの　リーダー　キョウは"
-	line "イガ　ニンジャの　しそんだ！"
-
-	para "おいッ！"
-	line "おまえは　なにの　しそん　なんだ？"
-	done
+	text_far _FuchsiaGymRocker6BattleText
+	text_end
 
 FuchsiaGymRocker6EndBattleText:
-	text "なかなか　できるな！"
-	prompt
+	text_far _FuchsiaGymRocker6EndBattleText
+	text_end
 
 FuchsiaGymRocker6AfterBattleText:
-	text "<⋯>　ひかり　ある　ところに"
-	line "かげが　ある！"
-
-	para "ひかりと　かげ！"
-	line "おまえは　どちらを　えらぶ？"
-	done
+	text_far _FuchsiaGymRocker6AfterBattleText
+	text_end
 
 FuchsiaGymGymGuideText:
 	text_asm
@@ -351,20 +274,9 @@ FuchsiaGymGymGuideText:
 	jp TextScriptEnd
 
 .ChampInMakingText:
-	text "おーす！"
-	line "みらいの　チャンピオン！"
-
-	para "セキチク　ジムは　からくり　やしき"
-	line "みえない　かべで　しきられてる！"
-
-	para "キョウの　やつは　すぐ　そこに"
-	line "いる　ように　みえるが<⋯>"
-
-	para "みえない　かべの　とぎれてる　とこを"
-	line "さがし　ださないと　あえないぜ！"
-	done
+	text_far _FuchsiaGymGymGuideChampInMakingText
+	text_end
 
 .BeatKogaText:
-	text "げんだいに　なお　いき　のこる"
-	line "ニンジャの　こわさを　みたな！"
-	done
+	text_far _FuchsiaGymGymGuideBeatKogaText
+	text_end

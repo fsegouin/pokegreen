@@ -24,10 +24,10 @@ CinnabarGymSetMapAndTiles:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "グレン@"
+	db "CNBR@" ; グレン
 
 .LeaderName:
-	db "カツラ@"
+	db "BLAIN@" ; カツラ
 
 CinnabarGymResetScripts:
 	xor a ; SCRIPT_CINNABARGYM_DEFAULT
@@ -232,72 +232,28 @@ CinnabarGymBlaineText:
 	jp CinnabarGymStartBattleScript
 
 .PreBattleText:
-	text "うおおーす！"
-
-	para "わしは　もえる　おとこ！"
-	line "グレンじま　#ジムの　カツラ"
-
-	para "わしの　#は　すべてを"
-	line "ほのおで　やいて　こがしまくる"
-	cont "つわもの　ばかり　なのだー！"
-
-	para "うおおーす！"
-	line "やけどなおしの　よういは　いいか！"
-	done
+	text_far _CinnabarGymBlainePreBattleText
+	text_end
 
 .ReceivedVolcanoBadgeText:
-	text "わしは　もえつきた！"
-
-	para "おまえに　こそ！"
-	line "クリムゾン　バッジは　ふさわしい！@"
-	sound_get_key_item ; actually plays the second channel of SFX_BALL_POOF due to the wrong music bank being loaded
-	text_waitbutton
+	text_far _CinnabarGymBlaineReceivedVolcanoBadgeText
 	text_end
 
 .PostBattleAdviceText:
-	text "この　わざを　みんなは"
-	line "だいもんじやき　と　よんでるが"
-	cont "そりゃ　まちがいだ！"
-
-	para "ほんば　きょうと　では"
-	line "だいもんじ　とか　おくりび　と"
-	cont "よんで　いるのだ！"
-	done
+	text_far _CinnabarGymBlainePostBattleAdviceText
+	text_end
 
 CinnabarGymBlaineVolcanoBadgeInfoText:
-	text "うおーす！"
-
-	para "この　クリムゾン　バッジは"
-	line "もってる　だけで"
-
-	para "#の　とくしゅ　のうりょくを"
-	line "たかめる　こうかが　ある！"
-
-	para "それから！"
-	line "この　<TM>を　うけとれい！"
-	done
+	text_far _CinnabarGymBlaineVolcanoBadgeInfoText
+	text_end
 
 CinnabarGymBlaineReceivedTM38Text:
-	text "<PLAYER>は　カツラから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_item_1
-	text_start
-
-	para "<TM>３８は"
-	line "もえる　おおわざ！　だいもんじ！"
-
-	para "だいもんじは"
-	line "ほのお　タイプの　#！"
-
-	para "ロコンや　リザードに"
-	line "おぼえさせると　よいぞ！"
-	done
+	text_far _CinnabarGymBlaineReceivedTM38Text
+	text_end
 
 CinnabarGymBlaineTM38NoRoomText:
-	text "にもつが　いっぱいだ"
-	done
+	text_far _CinnabarGymBlaineTM38NoRoomText
+	text_end
 
 CinnabarGymSuperNerd1:
 	text_asm
@@ -316,20 +272,16 @@ CinnabarGymSuperNerd1:
 	jp TextScriptEnd
 
 .BattleText:
-	text "#が　はく　ほのおの　おんど"
-	line "どの　くらいか　しってる？"
-	done
+	text_far _CinnabarGymSuperNerd1BattleText
+	text_end
 
 .EndBattleText:
-	text "<⋯>　あち！　やられた"
-	prompt
+	text_far _CinnabarGymSuperNerd1EndBattleText
+	text_end
 
 .AfterBattleText:
-	text "もえる　っていう　のは"
-	line "くうき　ちゅうの　さんそが<⋯>"
-
-	para "むにゃむにゃ<⋯>　ブツブツ"
-	done
+	text_far _CinnabarGymSuperNerd1AfterBattleText
+	text_end
 
 CinnabarGymSuperNerd2:
 	text_asm
@@ -348,19 +300,16 @@ CinnabarGymSuperNerd2:
 	jp TextScriptEnd
 
 .BattleText:
-	text "どろぼうと　なのって　おりやすが"
-	line "あしを　あらって"
-	cont "#の　しゅぎょう　してまっせ"
-	done
+	text_far _CinnabarGymSuperNerd2BattleText
+	text_end
 
 .EndBattleText:
-	text "まいりやした！"
-	prompt
+	text_far _CinnabarGymSuperNerd2EndBattleText
+	text_end
 
 .AfterBattleText:
-	text "ひとの　#　みると"
-	line "つい　ぬすみたく　なっちゃうんでさ！"
-	done
+	text_far _CinnabarGymSuperNerd2AfterBattleText
+	text_end
 
 CinnabarGymSuperNerd3:
 	text_asm
@@ -379,19 +328,16 @@ CinnabarGymSuperNerd3:
 	jp TextScriptEnd
 
 .BattleText:
-	text "#を　けんきゅう　しつくした"
-	line "ぼくに　かてるかい！"
-	done
+	text_far _CinnabarGymSuperNerd3BattleText
+	text_end
 
 .EndBattleText:
-	text "<⋯>！"
-	line "もっと　けんきゅう　しなきゃ"
-	prompt
+	text_far _CinnabarGymSuperNerd3EndBattleText
+	text_end
 
 .AfterBattleText:
-	text "むずかしい　はなしは"
-	line "きみに　いっても　わからないよ"
-	done
+	text_far _CinnabarGymSuperNerd3AfterBattleText
+	text_end
 
 CinnabarGymSuperNerd4:
 	text_asm
@@ -410,20 +356,16 @@ CinnabarGymSuperNerd4:
 	jp TextScriptEnd
 
 .BattleText:
-	text "ただ　なんとなく　すき　なんで"
-	line "ほのお　#　つかってるぜ！"
-	done
+	text_far _CinnabarGymSuperNerd4BattleText
+	text_end
 
 .EndBattleText:
-	text "<⋯>　もえた！"
-	prompt
+	text_far _CinnabarGymSuperNerd4EndBattleText
+	text_end
 
 .AfterBattleText:
-	text "おいらの　ゆめ<⋯>？"
-
-	para "どろぼう　#が　いりゃ"
-	line "ぜひ　つかって　みたいねー！"
-	done
+	text_far _CinnabarGymSuperNerd4AfterBattleText
+	text_end
 
 CinnabarGymSuperNerd5:
 	text_asm
@@ -442,23 +384,16 @@ CinnabarGymSuperNerd5:
 	jp TextScriptEnd
 
 .BattleText:
-	text "おれは　カツラが　#"
-	line "はじめた　きっかけを　しってるぜ"
-	done
+	text_far _CinnabarGymSuperNerd5BattleText
+	text_end
 
 .EndBattleText:
-	text "ありゃまあ"
-	prompt
+	text_far _CinnabarGymSuperNerd5EndBattleText
+	text_end
 
 .AfterBattleText:
-	text "リーダーの　カツラが"
-	line "やま　のぼりで　そうなん　したとき"
-	cont "くらい　やまみちを　てらして"
-	cont "ひのとり　#が　とんでった！"
-
-	para "その　おかげで　カツラは　ぶじ"
-	line "やまを　おりることが　できたのさ"
-	done
+	text_far _CinnabarGymSuperNerd5AfterBattleText
+	text_end
 
 CinnabarGymSuperNerd6:
 	text_asm
@@ -477,18 +412,16 @@ CinnabarGymSuperNerd6:
 	jp TextScriptEnd
 
 .BattleText:
-	text "いろんな　ジムに　いったけど"
-	line "おいらには　ここが　あってるねえ"
-	done
+	text_far _CinnabarGymSuperNerd6BattleText
+	text_end
 
 .EndBattleText:
-	text "あー　あつかった"
-	prompt
+	text_far _CinnabarGymSuperNerd6EndBattleText
+	text_end
 
 .AfterBattleText:
-	text "ギャロップ　キュウコン　あたりが"
-	line "ほのお　タイプで　にんきが　あるよ"
-	done
+	text_far _CinnabarGymSuperNerd6AfterBattleText
+	text_end
 
 CinnabarGymSuperNerd7:
 	text_asm
@@ -507,19 +440,16 @@ CinnabarGymSuperNerd7:
 	jp TextScriptEnd
 
 .BattleText:
-	text "ほのおの　じゃくてんは"
-	line "エイチ　ツー　オー　と　いわれてる"
-	done
+	text_far _CinnabarGymSuperNerd7BattleText
+	text_end
 
 .EndBattleText:
-	text "へろへろ<⋯>"
-	prompt
+	text_far _CinnabarGymSuperNerd7EndBattleText
+	text_end
 
 .AfterBattleText:
-	text "たしかに　ほのおは　みずに　よわい！"
-	line "でも　とかして　しまうから"
-	cont "こおり　#には　つよいよ"
-	done
+	text_far _CinnabarGymSuperNerd7AfterBattleText
+	text_end
 
 CinnabarGymGymGuideText:
 	text_asm
@@ -534,20 +464,9 @@ CinnabarGymGymGuideText:
 	jp TextScriptEnd
 
 .ChampInMakingText:
-	text "おーす！"
-	line "みらいの　チャンピオン！"
-
-	para "ねっけつ　カツラは"
-	line "ほのおの　プロフェッショナルだ！"
-
-	para "それなら　こっちは"
-	line "クールに　みずで　きめろ！"
-
-	para "あと　やけどなおしを"
-	line "もって　いった　ほうが　いいぜ！"
-	done
+	text_far _CinnabarGymGymGuideChampInMakingText
+	text_end
 
 .BeatBlaineText:
-	text "<PLAYER>！　かったか！"
-	line "あつ　くるしい　おやじ　だったな！"
-	done
+	text_far _CinnabarGymGymGuideBeatBlaineText
+	text_end

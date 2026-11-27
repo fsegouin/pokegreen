@@ -49,19 +49,16 @@ Route13CooltrainerM1Text:
 	jp TextScriptEnd
 
 Route13CooltrainerM1BattleText:
-	text "ぼくの　とりポケが　きみたちと"
-	line "たたかい　たがってる！"
-	done
+	text_far _Route13CooltrainerM1BattleText
+	text_end
 
 Route13CooltrainerM1EndBattleText:
-	text "ポッポと　ピジョン"
-	line "コンビが　まける　なんて"
-	prompt
+	text_far _Route13CooltrainerM1EndBattleText
+	text_end
 
 Route13CooltrainerM1AfterBattleText:
-	text "まけても　ぼくの　とりポケは"
-	line "まんぞく　した　みたい"
-	done
+	text_far _Route13CooltrainerM1AfterBattleText
+	text_end
 
 Route13CooltrainerF1Text:
 	text_asm
@@ -70,19 +67,16 @@ Route13CooltrainerF1Text:
 	jp TextScriptEnd
 
 Route13CooltrainerF1BattleText:
-	text "おんなのこに　しては"
-	line "すじが　いいって　ほめられるの！"
-	done
+	text_far _Route13CooltrainerF1BattleText
+	text_end
 
 Route13CooltrainerF1EndBattleText:
-	text "まけちゃった"
-	prompt
+	text_far _Route13CooltrainerF1EndBattleText
+	text_end
 
 Route13CooltrainerF1AfterBattleText:
-	text "いつかは"
-	line "つよい　<TRAINER>に　なりたい"
-	cont "きょうから　また　とっくんよ！"
-	done
+	text_far _Route13CooltrainerF1AfterBattleText
+	text_end
 
 Route13CooltrainerF2Text:
 	text_asm
@@ -91,19 +85,16 @@ Route13CooltrainerF2Text:
 	jp TextScriptEnd
 
 Route13CooltrainerF2BattleText:
-	text "あら！"
-	line "かっこいい　バッジ　もってるね"
-	done
+	text_far _Route13CooltrainerF2BattleText
+	text_end
 
 Route13CooltrainerF2EndBattleText:
-	text "まだまだ　だわ"
-	prompt
+	text_far _Route13CooltrainerF2EndBattleText
+	text_end
 
 Route13CooltrainerF2AfterBattleText:
-	text "そのバッジ<⋯>"
-	line "リーダー　から　もらったんでしょ"
-	cont "<⋯>　しってるわよ"
-	done
+	text_far _Route13CooltrainerF2AfterBattleText
+	text_end
 
 Route13CooltrainerF3Text:
 	text_asm
@@ -112,20 +103,16 @@ Route13CooltrainerF3Text:
 	jp TextScriptEnd
 
 Route13CooltrainerF3BattleText:
-	text "かわいい　#　たちに"
-	line "ごあいさつを　させるわ！"
-	done
+	text_far _Route13CooltrainerF3BattleText
+	text_end
 
 Route13CooltrainerF3EndBattleText:
-	text "おみごと！"
-	line "わたしの　かんぱいね"
-	prompt
+	text_far _Route13CooltrainerF3EndBattleText
+	text_end
 
 Route13CooltrainerF3AfterBattleText:
-	text "#は　こうやって"
-	line "どんどん　たたかわせて"
-	cont "つよく　してかないと！"
-	done
+	text_far _Route13CooltrainerF3AfterBattleText
+	text_end
 
 Route13CooltrainerF4Text:
 	text_asm
@@ -134,19 +121,16 @@ Route13CooltrainerF4Text:
 	jp TextScriptEnd
 
 Route13CooltrainerF4BattleText:
-	text "どうくつ　たんけんに　いって"
-	line "インドメタシンを　ひろったのよ"
-	done
+	text_far _Route13CooltrainerF4BattleText
+	text_end
 
 Route13CooltrainerF4EndBattleText:
-	text "<⋯>　ざんねん！"
-	line "ちょうしが　でなかったわ"
-	prompt
+	text_far _Route13CooltrainerF4EndBattleText
+	text_end
 
 Route13CooltrainerF4AfterBattleText:
-	text "そう　インドメタシン　あたえたら"
-	line "#の　すばやさが　あがったの"
-	done
+	text_far _Route13CooltrainerF4AfterBattleText
+	text_end
 
 Route13CooltrainerM2Text:
 	text_asm
@@ -155,19 +139,16 @@ Route13CooltrainerM2Text:
 	jp TextScriptEnd
 
 Route13CooltrainerM2BattleText:
-	text "まけないよ！　かぜは"
-	line "ぼくの　ほうに　ふいて　いる！"
-	done
+	text_far _Route13CooltrainerM2BattleText
+	text_end
 
 Route13CooltrainerM2EndBattleText:
-	text "<⋯>　かざむきが"
-	line "かわった　みたい　だな"
-	prompt
+	text_far _Route13CooltrainerM2EndBattleText
+	text_end
 
 Route13CooltrainerM2AfterBattleText:
-	text "たたかう　げんきも　ないや"
-	line "とりに　のって　うちに　かえろう"
-	done
+	text_far _Route13CooltrainerM2AfterBattleText
+	text_end
 
 Route13Beauty1Text:
 	text_asm
@@ -176,20 +157,16 @@ Route13Beauty1Text:
 	jp TextScriptEnd
 
 Route13Beauty1BattleText:
-	text "あら<⋯>　ぼうや"
-	line "あいて　して　あげても　いいわよ"
-	done
+	text_far _Route13Beauty1BattleText
+	text_end
 
 Route13Beauty1EndBattleText:
-	text "つよい！"
-	line "おとこ　らしいわね！"
-	prompt
+	text_far _Route13Beauty1EndBattleText
+	text_end
 
 Route13Beauty1AfterBattleText:
-	text "#の　せかい　では"
-	line "オス　と　メス"
-	cont "どちらが　つよいの　かしら"
-	done
+	text_far _Route13Beauty1AfterBattleText
+	text_end
 
 Route13Beauty2Text:
 	text_asm
@@ -198,20 +175,16 @@ Route13Beauty2Text:
 	jp TextScriptEnd
 
 Route13Beauty2BattleText:
-	text "わたしと　#　したいの？"
-	done
+	text_far _Route13Beauty2BattleText
+	text_end
 
 Route13Beauty2EndBattleText:
-	text "<⋯>　もう"
-	line "おわっちゃったのね"
-	prompt
+	text_far _Route13Beauty2EndBattleText
+	text_end
 
 Route13Beauty2AfterBattleText:
-	text "わたし　ほんとは　#"
-	line "よく　わからないの"
-	cont "つかう　#も"
-	cont "かっこう　だけで　きめちゃうのよ"
-	done
+	text_far _Route13Beauty2AfterBattleText
+	text_end
 
 Route13BikerText:
 	text_asm
@@ -220,18 +193,16 @@ Route13BikerText:
 	jp TextScriptEnd
 
 Route13BikerBattleText:
-	text "っだよ！　っせーな！"
-	done
+	text_far _Route13BikerBattleText
+	text_end
 
 Route13BikerEndBattleText:
-	text "ったくよ！"
-	line "っざけんなよ！"
-	prompt
+	text_far _Route13BikerEndBattleText
+	text_end
 
 Route13BikerAfterBattleText:
-	text "っせーな！"
-	line "あっち　いけよ！"
-	done
+	text_far _Route13BikerAfterBattleText
+	text_end
 
 Route13CooltrainerM3Text:
 	text_asm
@@ -240,37 +211,25 @@ Route13CooltrainerM3Text:
 	jp TextScriptEnd
 
 Route13CooltrainerM3BattleText:
-	text "ずーッと　とり　#に"
-	line "こだわって　きた　ぼくです！"
-	done
+	text_far _Route13CooltrainerM3BattleText
+	text_end
 
 Route13CooltrainerM3EndBattleText:
-	text "ちから　つきた<⋯>"
-	prompt
+	text_far _Route13CooltrainerM3EndBattleText
+	text_end
 
 Route13CooltrainerM3AfterBattleText:
-	text "あーあ<⋯>　ぼくも"
-	line "ポッポや　ビジョンの　ように"
-	cont "そらを　とんで　いきたい"
-	done
+	text_far _Route13CooltrainerM3AfterBattleText
+	text_end
 
 Route13TrainerTips1Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "そこ　そこ！"
-	line "くいを　はさんで　ひだり　がわ"
-	done
+	text_far _Route13TrainerTips1Text
+	text_end
 
 Route13TrainerTips2Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "どうぐ　ウィンドウで"
-	line "セレクト　ボタンを　おすと"
-	cont "どうぐの　ばしょを"
-	cont "いれかえる　ことが　できる！"
-	done
+	text_far _Route13TrainerTips2Text
+	text_end
 
 Route13SignText:
-	text "ここは　１３ばん　どうろ"
-	line "きた　<⋯>　サイレンズ　ブリッジ"
-	done
+	text_far _Route13SignText
+	text_end

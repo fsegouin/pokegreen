@@ -45,15 +45,15 @@ PrintType:
 	push hl
 	jr PrintType_
 
-; erase "タイプ２／" if the mon only has 1 type
+; erase the 5-tile "TYP2/" label if the mon only has 1 type
 EraseType2Text:
-	ld a, '　'
+	ld a, ' '
 	ld bc, SCREEN_WIDTH - 3
 	add hl, bc
 	ld [hl], a ; erase the Handakuten in  タイプ
 	inc bc ; SCREEN_WIDTH - 2
 	add hl, bc
-	ld bc, CHARLEN("タイプ２／")
+	ld bc, CHARLEN("TYP2/")
 	jp FillMemory
 
 PrintMoveType:

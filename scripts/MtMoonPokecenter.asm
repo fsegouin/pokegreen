@@ -15,20 +15,12 @@ MtMoonPokecenterNurseText:
 	script_pokecenter_nurse
 
 MtMoonPokecenterYoungsterText:
-	text "ボールを　ベルトに　セット"
-	line "１　２　３　４　５　６<⋯>　と！"
-
-	para "うん<⋯>　つれて　いける"
-	line "#は　６ひき　までだ"
-	done
+	text_far _MtMoonPokecenterYoungsterText
+	text_end
 
 MtMoonPokecenterGentlemanText:
-	text "ハナダ　シティの　みんか"
-	line "おそわれる<⋯>　か！"
-
-	para "しんぶんに　<ROCKET>の"
-	line "じけんが　のらない　ひは　ないな"
-	done
+	text_far _MtMoonPokecenterGentlemanText
+	text_end
 
 MtMoonPokecenterMagikarpSalesmanText:
 	text_asm
@@ -80,27 +72,20 @@ MtMoonPokecenterMagikarpSalesmanText:
 	jp TextScriptEnd
 
 .IGotADealText
-	text "おじさん『ぼっちゃん"
-	line "あ·な·た·だけに<⋯>！"
-	cont "いい　おはなしが　ありまして"
-
-	para "ひみつの　#　コイキングが"
-	line "なんと　たったの　５００円！"
-	cont "どうだい　かうかね？"
-	done
+	text_far _MtMoonPokecenterMagikarpSalesmanIGotADealText
+	text_end
 
 .NoText
-	text "そお？　ざんねんだねえ<⋯>"
-	done
+	text_far _MtMoonPokecenterMagikarpSalesmanNoText
+	text_end
 
 .NoMoneyText
-	text "おかね　たりない　みたいだねえ"
-	done
+	text_far _MtMoonPokecenterMagikarpSalesmanNoMoneyText
+	text_end
 
 .NoRefundsText
-	text "おじさん『そうそう　#の"
-	line "へんぴんは　おことわり　だからな"
-	done
+	text_far _MtMoonPokecenterMagikarpSalesmanNoRefundsText
+	text_end
 
 MtMoonPokecenterClipboardText:
 	text_start

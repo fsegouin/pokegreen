@@ -61,19 +61,16 @@ SilphCo10FRocketText:
 	jp TextScriptEnd
 
 SilphCo10FRocketBattleText:
-	text "１０かいに　ようこそ！"
-	line "よく　ここまで　たどり　ついたな！"
-	done
+	text_far _SilphCo10FRocketBattleText
+	text_end
 
 SilphCo10FRocketEndBattleText:
-	text "なんてこった"
-	prompt
+	text_far _SilphCo10FRocketEndBattleText
+	text_end
 
 SilphCo10FRocketAfterBattleText:
-	text "ここまで　きたのは　ほめるが"
-	line "しゃちょう　しつは"
-	cont "さらに　うえの　かい　だぜ"
-	done
+	text_far _SilphCo10FRocketAfterBattleText
+	text_end
 
 SilphCo10FScientistText:
 	text_asm
@@ -82,18 +79,16 @@ SilphCo10FScientistText:
 	jp TextScriptEnd
 
 SilphCo10FScientistBattleText:
-	text "もう<⋯>"
-	line "あそびは　おわりに　しよう！"
-	done
+	text_far _SilphCo10FScientistBattleText
+	text_end
 
 SilphCo10FScientistEndBattleText:
-	text "あうーん"
-	prompt
+	text_far _SilphCo10FScientistEndBattleText
+	text_end
 
 SilphCo10FScientistAfterBattleText:
-	text "おれに　かって　まんぞくか"
-	line "じゃ　おうちに　かえんな"
-	done
+	text_far _SilphCo10FScientistAfterBattleText
+	text_end
 
 SilphCo10FSilphWorkerFText:
 	text_asm
@@ -106,11 +101,9 @@ SilphCo10FSilphWorkerFText:
 	jp TextScriptEnd
 
 .ImScaredText:
-	text "うえーん！"
-	cont "こわいよー！"
-	done
+	text_far _SilphCo10FSilphWorkerFImScaredText
+	text_end
 
 .QuietAboutMyCryingText:
-	text "あたしが　ないてた　こと<⋯>"
-	cont "ないしょに　してね"
-	done
+	text_far _SilphCo10FSilphWorkerFQuietAboutMyCryingText
+	text_end

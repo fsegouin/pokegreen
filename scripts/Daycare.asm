@@ -211,91 +211,59 @@ DaycareGentlemanText:
 	jp TextScriptEnd
 
 .IntroText:
-	text "わたしは　そだてやさん"
-	line "なにか　そだてて　みるかね？"
-	done
+	text_far _DaycareGentlemanIntroText
+	text_end
 
 .WhichMonText:
-	text "それでは"
-	line "なにを　そだてて　みるかね？"
-	prompt
+	text_far _DaycareGentlemanWhichMonText
+	text_end
 
 .WillLookAfterMonText:
-	text "わかった"
-	line "しばらく@"
-	text_ram wNameBuffer
-	text "を　あずかろう"
-	prompt
+	text_far _DaycareGentlemanWillLookAfterMonText
+	text_end
 
 .ComeSeeMeInAWhileText:
-	text "てきとうに　じかんが　たったら"
-	line "また　きなさい"
-	done
+	text_far _DaycareGentlemanComeSeeMeInAWhileText
+	text_end
 
 .MonHasGrownText:
-	text "おまえの　@"
-	text_ram wNameBuffer
-	text_start
-	line "ずいぶんと　せいちょうしたぞ"
-
-	para "そうだな　レベルで　いうと"
-	line "@"
-	text_decimal wDayCareNumLevelsGrown, 1, 3
-	text "くらい　そだってるな"
-
-	para "やっぱり　わたしは　てんさいだ！"
-	prompt
+	text_far _DaycareGentlemanMonHasGrownText
+	text_end
 
 .OweMoneyText:
-	text "<⋯>で　#を　ひきとるなら"
-	line "りょうきんは　@"
-	text_bcd wDayCareTotalCost, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text "円　だよ"
-	done
+	text_far _DaycareGentlemanOweMoneyText
+	text_end
 
 .GotMonBackText:
-	text "<PLAYER>は　そだてやさんから"
-	line "@"
-	text_ram wDayCareMonName
-	text "を　ひきとった！"
-	done
+	text_far _DaycareGentlemanGotMonBackText
+	text_end
 
 .MonNeedsMoreTimeText:
-	text "なんだ　もう　きたのか"
-	line "おまえの　@"
-	text_ram wNameBuffer
-	text "は<⋯>"
-
-	para "まだ　じかんが　かかるぞ"
-	prompt
+	text_far _DaycareGentlemanMonNeedsMoreTimeText
+	text_end
 
 .AllRightThenText:
-	text "そうか　それじゃ"
-	line "@"
+	text_far _DaycareGentlemanAllRightThenText
 .ComeAgainText:
-	text "また　きなさいよ"
-	done
+	text_far _DaycareGentlemanComeAgainText
+	text_end
 
 .NoRoomForMonText:
-	text "だけど　つれていくには"
-	line "#が　いっぱいのようだな"
-	done
+	text_far _DaycareGentlemanNoRoomForMonText
+	text_end
 
 .OnlyHaveOneMonText:
-	text "おや？　#が"
-	line "１ぴきしか　いないようだな"
-	done
+	text_far _DaycareGentlemanOnlyHaveOneMonText
+	text_end
 
 .CantAcceptMonWithHMText:
-	text "わるいけど　ひでんのわざを　もった"
-	line "#は　あずかれないなぁ"
-	done
+	text_far _DaycareGentlemanCantAcceptMonWithHMText
+	text_end
 
 .HeresYourMonText:
-	text "ほい　たしかに！"
-	line "じゃ　#　つれて　いきなよ"
-	prompt
+	text_far _DaycareGentlemanHeresYourMonText
+	text_end
 
 .NotEnoughMoneyText:
-	text "かねが　たらんな"
-	done
+	text_far _DaycareGentlemanNotEnoughMoneyText
+	text_end

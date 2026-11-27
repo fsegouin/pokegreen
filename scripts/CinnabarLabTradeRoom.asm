@@ -8,12 +8,8 @@ CinnabarLabTradeRoom_TextPointers:
 	dw_const CinnabarLabTradeRoomBeautyText,    TEXT_CINNABARLABTRADEROOM_BEAUTY
 
 CinnabarLabTradeRoomSuperNerdText:
-	text "ぼく　おつきみやまで"
-	line "カセキを　みつけましてねー！"
-
-	para "どうやら　めずらしい"
-	line "#の　カセキ　らしいんですよ"
-	done
+	text_far _CinnabarLabTradeRoomSuperNerdText
+	text_end
 
 CinnabarLabTradeRoomGrampsText:
 	text_asm

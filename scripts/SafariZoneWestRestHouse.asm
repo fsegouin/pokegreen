@@ -9,19 +9,13 @@ SafariZoneWestRestHouse_TextPointers:
 	dw_const SafariZoneWestRestHouseSilphWorkerFText, TEXT_SAFARIZONEWESTRESTHOUSE_SILPH_WORKER_F
 
 SafariZoneWestRestHouseScientistText:
-	text "いしころ　あてると"
-	line "にげる　かも　しれないが"
-	cont "つかまえ　やすくは　なるよ！"
-	done
+	text_far _SafariZoneWestRestHouseScientistText
+	text_end
 
 SafariZoneWestRestHouseCooltrainerMText:
-	text "エサだまを　なげると"
-	line "エサに　むちゅうで　いる　あいだ"
-	cont "ポケモンは　あまり　にげない！"
-	done
+	text_far _SafariZoneWestRestHouseCooltrainerMText
+	text_end
 
 SafariZoneWestRestHouseSilphWorkerFText:
-	text "たくさん　あるいた　けど"
-	line "とりたい　ポケモンが"
-	cont "なかなか　とびだして　こないの"
-	done
+	text_far _SafariZoneWestRestHouseSilphWorkerFText
+	text_end

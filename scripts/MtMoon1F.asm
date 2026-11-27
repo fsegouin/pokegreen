@@ -47,20 +47,16 @@ MtMoon1FHikerText:
 	jp TextScriptEnd
 
 MtMoon1FHikerBattleText:
-	text "うわーッ！"
-	line "びっくり　した！"
-	cont "<⋯>　なんだ　こどもか"
-	done
+	text_far _MtMoon1FHikerBattleText
+	text_end
 
 MtMoon1FHikerEndBattleText:
-	text "おどろいた！"
-	prompt
+	text_far _MtMoon1FHikerEndBattleText
+	text_end
 
 MtMoon1FHikerAfterBattleText:
-	text "こどもが"
-	line "こんな　くらい　ところを"
-	cont "ウロウロ　しちゃ　いかん　なあ"
-	done
+	text_far _MtMoon1FHikerAfterBattleText
+	text_end
 
 MtMoon1FYoungster1Text:
 	text_asm
@@ -69,20 +65,16 @@ MtMoon1FYoungster1Text:
 	jp TextScriptEnd
 
 MtMoon1FYoungster1BattleText:
-	text "きみも"
-	line "どうくつ　たんけんに　きたのかい"
-	done
+	text_far _MtMoon1FYoungster1BattleText
+	text_end
 
 MtMoon1FYoungster1EndBattleText:
-	text "<⋯>　まける　なんて"
-	line "カッコ　わるい"
-	prompt
+	text_far _MtMoon1FYoungster1EndBattleText
+	text_end
 
 MtMoon1FYoungster1AfterBattleText:
-	text "おんなのこに"
-	line "イイ　とこ　みせようと"
-	cont "こんな　とこ　まで　きちゃった"
-	done
+	text_far _MtMoon1FYoungster1AfterBattleText
+	text_end
 
 MtMoon1FCooltrainerF1Text:
 	text_asm
@@ -91,19 +83,16 @@ MtMoon1FCooltrainerF1Text:
 	jp TextScriptEnd
 
 MtMoon1FCooltrainerF1BattleText:
-	text "わあーッ！"
-	line "どうくつの　なかって"
-	cont "いがいと　ひろいのねー！"
-	done
+	text_far _MtMoon1FCooltrainerF1BattleText
+	text_end
 
 MtMoon1FCooltrainerF1EndBattleText:
-	text "あ<⋯>　まけてる！"
-	prompt
+	text_far _MtMoon1FCooltrainerF1EndBattleText
+	text_end
 
 MtMoon1FCooltrainerF1AfterBattleText:
-	text "こんなに　ひろいと"
-	line "どっちが　でぐちか　まよっちゃう"
-	done
+	text_far _MtMoon1FCooltrainerF1AfterBattleText
+	text_end
 
 MtMoon1FSuperNerdText:
 	text_asm
@@ -112,19 +101,16 @@ MtMoon1FSuperNerdText:
 	jp TextScriptEnd
 
 MtMoon1FSuperNerdBattleText:
-	text "うわッ！　なんだ？"
-	line "きゅうに　こえを　かけるな！"
-	done
+	text_far _MtMoon1FSuperNerdBattleText
+	text_end
 
 MtMoon1FSuperNerdEndBattleText:
-	text "<⋯>"
-	line "こんな　#　では　ダメか"
-	prompt
+	text_far _MtMoon1FSuperNerdEndBattleText
+	text_end
 
 MtMoon1FSuperNerdAfterBattleText:
-	text "えーと<⋯>！　どこかに"
-	line "つよい　#　いないか<⋯>　な"
-	done
+	text_far _MtMoon1FSuperNerdAfterBattleText
+	text_end
 
 MtMoon1FCooltrainerF2Text:
 	text_asm
@@ -133,20 +119,16 @@ MtMoon1FCooltrainerF2Text:
 	jp TextScriptEnd
 
 MtMoon1FCooltrainerF2BattleText:
-	text "なによー！"
-	line "どうくつで　はぐれた　ともだちを"
-	cont "ここで　まってるのよ"
-	done
+	text_far _MtMoon1FCooltrainerF2BattleText
+	text_end
 
 MtMoon1FCooltrainerF2EndBattleText:
-	text "わたし　まけたの？"
-	prompt
+	text_far _MtMoon1FCooltrainerF2EndBattleText
+	text_end
 
 MtMoon1FCooltrainerF2AfterBattleText:
-	text "この　どうくつに"
-	line "すごい　カセキが"
-	cont "あるって　きいて　きたの"
-	done
+	text_far _MtMoon1FCooltrainerF2AfterBattleText
+	text_end
 
 MtMoon1FYoungster2Text:
 	text_asm
@@ -155,20 +137,16 @@ MtMoon1FYoungster2Text:
 	jp TextScriptEnd
 
 MtMoon1FYoungster2BattleText:
-	text "あやしい　おとこが"
-	line "どうくつを　うろついてるんだ"
-	cont "きみは<⋯>？"
-	done
+	text_far _MtMoon1FYoungster2BattleText
+	text_end
 
 MtMoon1FYoungster2EndBattleText:
-	text "やられた！"
-	prompt
+	text_far _MtMoon1FYoungster2EndBattleText
+	text_end
 
 MtMoon1FYoungster2AfterBattleText:
-	text "ぼくが　みた　やつ！"
-	line "まちがい　ない！"
-	cont "あいつ　<ROCKET>　だぜ！"
-	done
+	text_far _MtMoon1FYoungster2AfterBattleText
+	text_end
 
 MtMoon1FYoungster3Text:
 	text_asm
@@ -177,22 +155,17 @@ MtMoon1FYoungster3Text:
 	jp TextScriptEnd
 
 MtMoon1FYoungster3BattleText:
-	text "ハナダ　シティに　いくには"
-	line "どうくつを"
-	cont "ぬけないと　だめだよ！"
-	done
+	text_far _MtMoon1FYoungster3BattleText
+	text_end
 
 MtMoon1FYoungster3EndBattleText:
-	text "ぼくの　まけだ"
-	prompt
+	text_far _MtMoon1FYoungster3EndBattleText
+	text_end
 
 MtMoon1FYoungster3AfterBattleText:
-	text "ズバットは　てごわい！"
-	line "でも　つかまえられれば"
-	cont "たよりに　なる　#だよ"
-	done
+	text_far _MtMoon1FYoungster3AfterBattleText
+	text_end
 
 MtMoon1FBewareZubatSign:
-	text "ズバットの"
-	line "きゅうけつ　こうげきに　ちゅうい！"
-	done
+	text_far _MtMoon1FBewareZubatSign
+	text_end

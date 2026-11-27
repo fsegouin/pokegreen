@@ -31,19 +31,9 @@ GymStatues:
 INCLUDE "data/maps/badge_maps.asm"
 
 GymStatueText1::
-	text_ram wGymCityName
-	text "　#　ジム"
-	line "@"
-	text_ram wGymLeaderName
-	text "　にんてい　<TRAINER>！"
-	cont "<RIVAL>"
-	done
+	text_far _GymStatueText1
+	text_end
 
 GymStatueText2::
-	text_ram wGymCityName
-	text "　#　ジム"
-	line "@"
-	text_ram wGymLeaderName
-	text "　にんてい　<TRAINER>！"
-	cont "<RIVAL>　<PLAYER>"
-	done
+	text_far _GymStatueText2
+	text_end

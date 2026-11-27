@@ -13,19 +13,12 @@ VermilionPokecenterNurseText:
 	script_pokecenter_nurse
 
 VermilionPokecenterFishingGuruText:
-	text "おなじ　レベルの　#でも"
-	line "つよさは　まちまち　らしい"
-
-	para "それに　ひとが　そだてた"
-	line "#の　ほうが"
-	cont "やせい　より　つよい　らしい"
-	done
+	text_far _VermilionPokecenterFishingGuruText
+	text_end
 
 VermilionPokecenterSailorText:
-	text "おれの　#"
-	line "どく　くらったまま　あるいてたら"
-	cont "ちから　つき　おったで！"
-	done
+	text_far _VermilionPokecenterSailorText
+	text_end
 
 VermilionPokecenterLinkReceptionistText:
 	script_cable_club_receptionist

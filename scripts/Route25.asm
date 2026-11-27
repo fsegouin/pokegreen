@@ -74,20 +74,16 @@ Route25Youngster1Text:
 	jp TextScriptEnd
 
 Route25Youngster1BattleText:
-	text "この　はやしは　きんじょの"
-	line "<TRAINER>が"
-	cont "れんしゅうに　くる　ばしょさ！"
-	done
+	text_far _Route25Youngster1BattleText
+	text_end
 
 Route25Youngster1EndBattleText:
-	text "なかなか　できるね"
-	prompt
+	text_far _Route25Youngster1EndBattleText
+	text_end
 
 Route25Youngster1AfterBattleText:
-	text "#は　１ぴきだけ　つよくても"
-	line "にがてな　タイプには　かてない"
-	cont "たくさん　そだてる　ほうが　いいよ"
-	done
+	text_far _Route25Youngster1AfterBattleText
+	text_end
 
 Route25Youngster2Text:
 	text_asm
@@ -96,20 +92,16 @@ Route25Youngster2Text:
 	jp TextScriptEnd
 
 Route25Youngster2BattleText:
-	text "クチバ　みなとの"
-	line "サントアンヌ　ごうの　パーティ"
-	cont "パパと　いったぜ　いいだろー！"
-	done
+	text_far _Route25Youngster2BattleText
+	text_end
 
 Route25Youngster2EndBattleText:
-	text "くやしく　ないもん"
-	prompt
+	text_far _Route25Youngster2EndBattleText
+	text_end
 
 Route25Youngster2AfterBattleText:
-	text "サントアンヌ　ごう　は"
-	line "せかいの　<TRAINER>が"
-	cont "いっぱい　いたよ"
-	done
+	text_far _Route25Youngster2AfterBattleText
+	text_end
 
 Route25CooltrainerMText:
 	text_asm
@@ -118,18 +110,16 @@ Route25CooltrainerMText:
 	jp TextScriptEnd
 
 Route25CooltrainerMBattleText:
-	text "ぼくは　ボーイスカウト"
-	line "かのじょは　ミニスカート！"
-	done
+	text_far _Route25CooltrainerMBattleText
+	text_end
 
 Route25CooltrainerMEndBattleText:
-	text "トホホ<⋯>"
-	prompt
+	text_far _Route25CooltrainerMEndBattleText
+	text_end
 
 Route25CooltrainerMAfterBattleText:
-	text "ま<⋯>　いっか"
-	line "かのじょに　なぐさめて　もらおう"
-	done
+	text_far _Route25CooltrainerMAfterBattleText
+	text_end
 
 Route25CooltrainerF1Text:
 	text_asm
@@ -138,18 +128,16 @@ Route25CooltrainerF1Text:
 	jp TextScriptEnd
 
 Route25CooltrainerF1BattleText:
-	text "わたしは　ミニスカート"
-	line "かれは　ボーイスカウト！"
-	done
+	text_far _Route25CooltrainerF1BattleText
+	text_end
 
 Route25CooltrainerF1EndBattleText:
-	text "ちょうし　わるーい"
-	prompt
+	text_far _Route25CooltrainerF1EndBattleText
+	text_end
 
 Route25CooltrainerF1AfterBattleText:
-	text "わたしの　かれも"
-	line "きみ　くらい　つよいと　いいのに"
-	done
+	text_far _Route25CooltrainerF1AfterBattleText
+	text_end
 
 Route25Youngster3Text:
 	text_asm
@@ -158,20 +146,16 @@ Route25Youngster3Text:
 	jp TextScriptEnd
 
 Route25Youngster3BattleText:
-	text "む<⋯>！"
-	line "きみと　ぼくは　たたかう　よかん"
-	done
+	text_far _Route25Youngster3BattleText
+	text_end
 
 Route25Youngster3EndBattleText:
-	text "まけそうな"
-	line "よかんが　したよ"
-	prompt
+	text_far _Route25Youngster3EndBattleText
+	text_end
 
 Route25Youngster3AfterBattleText:
-	text "まきつきや　こんらんを　うけたら"
-	line "さっさと　#を　とりかえる"
-	cont "さくせんも　いいね"
-	done
+	text_far _Route25Youngster3AfterBattleText
+	text_end
 
 Route25CooltrainerF2Text:
 	text_asm
@@ -180,20 +164,16 @@ Route25CooltrainerF2Text:
 	jp TextScriptEnd
 
 Route25CooltrainerF2BattleText:
-	text "ともだちが　かわいい　#"
-	line "いっぱい　もってるの"
-	cont "<⋯>　くやしいわ！"
-	done
+	text_far _Route25CooltrainerF2BattleText
+	text_end
 
 Route25CooltrainerF2EndBattleText:
-	text "くやしく　ないもん"
-	prompt
+	text_far _Route25CooltrainerF2EndBattleText
+	text_end
 
 Route25CooltrainerF2AfterBattleText:
-	text "オツキミやま　から　きたの？"
-	line "じゃ　あたし　ピッピ　ほしーい！"
-	cont "ねえ　ちょうだい"
-	done
+	text_far _Route25CooltrainerF2AfterBattleText
+	text_end
 
 Route25Hiker1Text:
 	text_asm
@@ -202,20 +182,16 @@ Route25Hiker1Text:
 	jp TextScriptEnd
 
 Route25Hiker1BattleText:
-	text "オツキミ　やま　から"
-	line "おりてきた　ばかりだが"
-	cont "まだまだ　げんき！"
-	done
+	text_far _Route25Hiker1BattleText
+	text_end
 
 Route25Hiker1EndBattleText:
-	text "がんばるなあ"
-	prompt
+	text_far _Route25Hiker1EndBattleText
+	text_end
 
 Route25Hiker1AfterBattleText:
-	text "くそッ"
-	line "どうくつの　なかで"
-	cont "ズバットに　かまれちまった"
-	done
+	text_far _Route25Hiker1AfterBattleText
+	text_end
 
 Route25Hiker2Text:
 	text_asm
@@ -224,20 +200,16 @@ Route25Hiker2Text:
 	jp TextScriptEnd
 
 Route25Hiker2BattleText:
-	text "みさきに　すんでる"
-	line "#　マニアの　コレクション"
-	cont "みに　いこうと　おもってな！"
-	done
+	text_far _Route25Hiker2BattleText
+	text_end
 
 Route25Hiker2EndBattleText:
-	text "やられたなあ"
-	prompt
+	text_far _Route25Hiker2EndBattleText
+	text_end
 
 Route25Hiker2AfterBattleText:
-	text "マニアという　だけに"
-	line "いろいろ　めずらしい　#を"
-	cont "もってる　らしい"
-	done
+	text_far _Route25Hiker2AfterBattleText
+	text_end
 
 Route25Hiker3Text:
 	text_asm
@@ -246,20 +218,17 @@ Route25Hiker3Text:
 	jp TextScriptEnd
 
 Route25Hiker3BattleText:
-	text "マサキの　いえに　いくのか？"
-	line "そのまえに　しょうぶ　しよう！"
-	done
+	text_far _Route25Hiker3BattleText
+	text_end
 
 Route25Hiker3EndBattleText:
-	text "やるなあ"
-	prompt
+	text_far _Route25Hiker3EndBattleText
+	text_end
 
 Route25Hiker3AfterBattleText:
-	text "ハナダ　シティに　かえる　ときは"
-	line "したの　ほどうを　あるくと　はやい"
-	done
+	text_far _Route25Hiker3AfterBattleText
+	text_end
 
 Route25BillSignText:
-	text "ここは　みさきの　こや"
-	line "<⋯>　マサキの　いえ"
-	done
+	text_far _Route25BillSignText
+	text_end

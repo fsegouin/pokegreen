@@ -58,16 +58,12 @@ PrintCardKeyText:
 INCLUDE "data/events/card_key_maps.asm"
 
 CardKeySuccessText::
-	text "<⋯>ピンポーン！@"
-	sound_get_item_1
-	text_start
-	line "カードキーで　ロック　をはずした！"
-	done
+	text_far _CardKeySuccessText
+	text_end
 
 CardKeyFailText::
-	text "<⋯>だめだ！"
-	line "カードキーが　ないと　あかない！"
-	done
+	text_far _CardKeyFailText
+	text_end
 
 ; d = Y
 ; e = X

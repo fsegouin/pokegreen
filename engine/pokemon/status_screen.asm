@@ -45,7 +45,7 @@ DrawHP_:
 	ld de, wLoadedMonHP
 	lb bc, 2, 3
 	call PrintNumber
-	ld a, '／'
+	ld a, '/'
 	ld [hli], a
 	ld de, wLoadedMonMaxHP
 	lb bc, 2, 3
@@ -101,7 +101,7 @@ StatusScreen:
 	call DrawLineBox ; Draws the box around name, HP and status
 	ld de, -6
 	add hl, de
-	ld [hl], '．'
+	ld [hl], '<DOT>'
 	dec hl
 	ld [hl], '№'
 	hlcoord 19, 9
@@ -196,17 +196,17 @@ NamePointers2:
 	dw wDayCareMonName
 
 TypesIDNoOTText:
-	db   "タイプ１／"
-	next "タイプ２／"
-	next "<ID>№／"
-	next "おや／"
+	db   "TYP1/" ; タイプ１／
+	next "TYP2/" ; タイプ２／
+	next "<ID>№/"
+	next "OT/" ; おや／
 	next "@"
 
 StatusText:
-	db "じょうたい／@"
+	db "STAT/@" ; じょうたい／
 
 OKText:
-	db "ふつう@"
+	db "OK@" ; ふつう
 
 ; Draws a line starting from hl high b and wide c
 DrawLineBox:
@@ -274,10 +274,10 @@ PrintStatsBox:
 	ret
 
 .StatsText:
-	db   "こうげき"
-	next "ぼうぎょ"
-	next "すばやさ"
-	next "とくしゅ@"
+	db   "ATK" ; こうげき
+	next "DEF" ; ぼうぎょ
+	next "SPD" ; すばやさ
+	next "SPCL@" ; とくしゅ
 
 StatusScreen2:
 	ldh a, [hTileAnimations]
@@ -313,13 +313,13 @@ StatusScreen2:
 	ld b, a ; number of blank moves
 	hlcoord 11, 10
 	ld de, SCREEN_WIDTH * 2
-	ld a, 'Ｐ'
+	ld a, '<BOLD_P>'
 	call StatusScreen_PrintPP ; Print "PP"
 	ld a, b
 	and a
 	jr z, .InitPP
 	ld c, a
-	ld a, 'ー'
+	ld a, '-'
 	call StatusScreen_PrintPP ; Fill the rest with ーー
 .InitPP
 	ld hl, wLoadedMonMoves
@@ -356,7 +356,7 @@ StatusScreen2:
 	ld de, wStatusScreenCurrentPP
 	lb bc, 1, 2
 	call PrintNumber
-	ld a, '／'
+	ld a, '/'
 	ld [hli], a
 	ld de, wMaxPP
 	lb bc, 1, 2
@@ -384,9 +384,9 @@ StatusScreen2:
 	ld [wLoadedMonLevel], a ; Increase temporarily if not 100
 .Level100
 	hlcoord 14, 5
-	ld [hl], '゛'
+	ld [hl], ' ' ; dakuten of "で" in Japanese, the space in "LEVEL UP" here
 	hlcoord 14, 6
-	ld [hl], 'て'
+	ld [hl], '<to>' ; "で" in Japanese
 	inc hl
 	inc hl
 	call PrintLevel
@@ -450,12 +450,12 @@ CalcExpToLevelUp:
 	ret
 
 StatusScreenExpText:
-	db   "けいけんち／"
-	next "あと@"
+	db   "EXP POINTS" ; けいけんち／
+	next "LEVEL UP@" ; あと
 
 StatusScreen_ClearName:
 	ld bc, NAME_LENGTH - 1
-	ld a, '　'
+	ld a, ' '
 	jp FillMemory
 
 StatusScreen_PrintPP:

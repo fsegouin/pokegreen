@@ -13,17 +13,12 @@ SaffronPokecenterNurseText:
 	script_pokecenter_nurse
 
 SaffronPokecenterBeautyText:
-	text "#は　しゅるいに　よって"
-	line "せいちょうする　テンポが"
-	cont "ちがう　らしいわ"
-	done
+	text_far _SaffronPokecenterBeautyText
+	text_end
 
 SaffronPokecenterGentlemanText:
-	text "だれもが　みんな　しってる"
-	line "シルフ　カンパニー　だが"
-	cont "ゆうめい　だと　それだけ"
-	cont "ねらわれる　きけんも　あるのだ"
-	done
+	text_far _SaffronPokecenterGentlemanText
+	text_end
 
 SaffronPokecenterLinkReceptionistText:
 	script_cable_club_receptionist

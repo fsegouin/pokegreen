@@ -33,95 +33,56 @@ PrintBenchGuyText:
 INCLUDE "data/events/bench_guys.asm"
 
 ViridianCityPokecenterBenchGuyText::
-	text "#センターに　あずけると"
-	line "つかれて　うごけない"
-	cont "#も　げんきに　なるよ！"
-	done
+	text_far _ViridianCityPokecenterBenchGuyText
+	text_end
 
 PewterCityPokecenterBenchGuyText::
-	text "ほぁーひゃ<⋯>！"
-
-	para "プリンの　うたごえを　きくと<⋯>"
-	line "たいていの　#は　ねむくなる"
-
-	para "<⋯>そして"
-	line "ぼくも<⋯>ぐー<⋯>"
-	done
+	text_far _PewterCityPokecenterBenchGuyText
+	text_end
 
 CeruleanCityPokecenterBenchGuyText::
-	text "マサキ　にいちゃん"
-	line "#　いっぱい　もってるよ！"
-
-	para "めずらしい　#も"
-	line "あつめてるって"
-	done
+	text_far _CeruleanCityPokecenterBenchGuyText
+	text_end
 
 LavenderCityPokecenterBenchGuyText::
-	text "カラカラの　しゅぞくは"
-	line "ほねを　かぶってる　だろ？"
-
-	para "あれが　たかく　うれるんだって"
-	done
+	text_far _LavenderCityPokecenterBenchGuyText
+	text_end
 
 MtMoonPokecenterBenchGuyText::
-	text "#を　たくさん　つかまえて"
-	line "もちきれない　ときは"
-
-	para "<PC>　つうしんで"
-	line "あずけると　いいよ"
-	done
+	text_far _MtMoonPokecenterBenchGuyText
+	text_end
 
 RockTunnelPokecenterBenchGuyText::
-	text "シオン　タウンで"
-	line "ゆうれい　#が　でるって"
-	cont "みんな　さわいでるよ"
-	done
+	text_far _RockTunnelPokecenterBenchGuyText
+	text_end
 
 SafariZoneWestRestHouseStoolText::
-	text "ぼくも　#とり　したいなー"
-	done
+	text_far _SafariZoneWestRestHouseStoolText
+	text_end
 
 SafariZoneEastRestHouseStoolText::
-	text "はしゃぎすぎて　つかれちゃった<⋯>"
-	done
+	text_far _SafariZoneEastRestHouseStoolText
+	text_end
 
 SafariZoneNorthRestHouseStoolText::
-	text "シルフのチーフが　サファリゾーンの"
-	line "どこかに　かくれてるんだって！"
-	done
+	text_far _SafariZoneNorthRestHouseStoolText
+	text_end
 
 VermilionCityPokecenterBenchGuyText::
-	text "たしかに　レベルの　たかい"
-	line "#は　つよい　けど<⋯>"
-
-	para "#の　タイプに　よって"
-	line "にがてな　あいてが　ある　みたい"
-
-	para "ぜったいに　つよい　#は"
-	line "なかなか　いない　みたいだ"
-	done
+	text_far _VermilionCityPokecenterBenchGuyText
+	text_end
 
 CeladonCityPokecenterBenchGuyText::
-	text "ぼくも　じてんしゃ　もってたら"
-	line "サイクリング　ロード　いきたーい！"
-	done
+	text_far _CeladonCityPokecenterBenchGuyText
+	text_end
 
 FuchsiaCityPokecenterBenchGuyText::
-	text "にいちゃん"
-	line "#　ずかん　つくってる　なら"
-	cont "サファリ　ゾーン　いくと　いいよ"
-
-	para "めずらしい　#が"
-	line "たくさん　はんしょく　してるって"
-	done
+	text_far _FuchsiaCityPokecenterBenchGuyText
+	text_end
 
 CinnabarIslandPokecenterBenchGuyText::
-	text "しんかキャンセル　した　あとも"
-	line "#は　わざを　おぼえるよ"
-
-	para "わざを　おぼえさせて　いってから"
-	line "しんか　させるのも　コツさ"
-	done
+	text_far _CinnabarIslandPokecenterBenchGuyText
+	text_end
 
 SaffronCityPokecenterBenchGuyText::
 	text_asm
@@ -134,20 +95,13 @@ SaffronCityPokecenterBenchGuyText::
 	jp TextScriptEnd
 
 SaffronCityPokecenterBenchGuyText1:
-	text "あーあ<⋯>"
-	line "#　してんのうが　きて"
-	cont "<ROCKET>を　やっつけて"
-	cont "くれると　いいな"
-	done
+	text_far _SaffronCityPokecenterBenchGuyText1
+	text_end
 
 SaffronCityPokecenterBenchGuyText2:
-	text "<ROCKET>　にげてったね！"
-	line "これからは　そと　あるいても"
-	cont "ちっとも　こわくない！"
-	cont "よかったね！"
-	done
+	text_far _SaffronCityPokecenterBenchGuyText2
+	text_end
 
 CeladonCityHotelText::
-	text "わーい！　りょこう　だぞー！"
-	line "おねえちゃん　だいすき！"
-	done
+	text_far _CeladonCityHotelText
+	text_end

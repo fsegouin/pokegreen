@@ -8,18 +8,8 @@ LavenderMart_TextPointers:
 	dw_const LavenderMartCooltrainerMText, TEXT_LAVENDERMART_COOLTRAINER_M
 
 LavenderMartBaldingGuyText:
-	text "おじさんが　さがしてる　のは<⋯>"
-
-	para "#が　たたかってる　とき"
-	line "のうりょくを　いちじ　てきに"
-	cont "あげる　どうぐ　なんだが<⋯>"
-
-	para "プラスパワー　ディフェンダー"
-	line "スピーダー　スペシャルアップ<⋯>"
-
-	para "<⋯>という"
-	line "なまえ　なんだが　しらんかな？"
-	done
+	text_far _LavenderMartBaldingGuyText
+	text_end
 
 LavenderMartCooltrainerMText:
 	text_asm
@@ -35,15 +25,9 @@ LavenderMartCooltrainerMText:
 	jp TextScriptEnd
 
 .ReviveText
-	text "げんきのかけらは　かった？"
-	line "ひんしじょうたいの　#を"
-	cont "げんきに　する　べんりな　どうぐさ"
-	done
+	text_far _LavenderMartCooltrainerMReviveText
+	text_end
 
 .NuggetText
-	text "この　あいだ　やまおくで"
-	line "きんのたまを　ひろい　ましてね！"
-
-	para "つかえない　しなもの　ですが"
-	line "うったら　なんと　５０００円でした"
-	done
+	text_far _LavenderMartCooltrainerMNuggetText
+	text_end

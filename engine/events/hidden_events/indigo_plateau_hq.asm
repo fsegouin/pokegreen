@@ -6,6 +6,5 @@ PrintIndigoPlateauHQText:
 	tx_pre_jump IndigoPlateauHQText
 
 IndigoPlateauHQText::
-	text "セキエイこうげん"
-	line "#リーグ　ほんぶ"
-	done
+	text_far _IndigoPlateauHQText
+	text_end

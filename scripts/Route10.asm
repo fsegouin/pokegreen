@@ -42,20 +42,16 @@ Route10SuperNerd1Text:
 	jp TextScriptEnd
 
 Route10SuperNerd1BattleText:
-	text "こんな　とこ　まで　くる　とは"
-	line "きみも　マニア？　<⋯>　じゃ"
-	cont "ぼくの　コレクション　みる？"
-	done
+	text_far _Route10SuperNerd1BattleText
+	text_end
 
 Route10SuperNerd1EndBattleText:
-	text "へーん<⋯>！"
-	line "くやしく　ないよ！"
-	prompt
+	text_far _Route10SuperNerd1EndBattleText
+	text_end
 
 Route10SuperNerd1AfterBattleText:
-	text "うちに　かえれば　もっと"
-	line "めずらしい　#　あるもん"
-	done
+	text_far _Route10SuperNerd1AfterBattleText
+	text_end
 
 Route10Hiker1Text:
 	text_asm
@@ -64,20 +60,16 @@ Route10Hiker1Text:
 	jp TextScriptEnd
 
 Route10Hiker1BattleText:
-	text "はーッ　はっはッ！"
-	done
+	text_far _Route10Hiker1BattleText
+	text_end
 
 Route10Hiker1EndBattleText:
-	text "はッ！"
-	line "はーッ　ははッ<⋯>！　じつは<⋯>"
-	cont "わらい　キノコ　たべて　しまってな"
-	prompt
+	text_far _Route10Hiker1EndBattleText
+	text_end
 
 Route10Hiker1AfterBattleText:
-	text "はっはッ！"
-	line "はーッ　はっ　はッ！"
-	cont "<⋯>　はァ　はァ<⋯>"
-	done
+	text_far _Route10Hiker1AfterBattleText
+	text_end
 
 Route10SuperNerd2Text:
 	text_asm
@@ -86,19 +78,16 @@ Route10SuperNerd2Text:
 	jp TextScriptEnd
 
 Route10SuperNerd2BattleText:
-	text "ねー　ねー！"
-	line "おたく　ぼくの　#　みる？"
-	done
+	text_far _Route10SuperNerd2BattleText
+	text_end
 
 Route10SuperNerd2EndBattleText:
-	text "ああー！"
-	line "だいじな　#　ちゃんが！"
-	prompt
+	text_far _Route10SuperNerd2EndBattleText
+	text_end
 
 Route10SuperNerd2AfterBattleText:
-	text "<⋯>　ぼく　より"
-	line "つよい　ヤツは　キライ　だもん"
-	done
+	text_far _Route10SuperNerd2AfterBattleText
+	text_end
 
 Route10CooltrainerF1Text:
 	text_asm
@@ -107,21 +96,16 @@ Route10CooltrainerF1Text:
 	jp TextScriptEnd
 
 Route10CooltrainerF1BattleText:
-	text "わたしも　たまに"
-	line "#　ジムに　いくの！"
-	cont "<⋯>　<⋯>　まけちゃう　けどね"
-	done
+	text_far _Route10CooltrainerF1BattleText
+	text_end
 
 Route10CooltrainerF1EndBattleText:
-	text "もお<⋯>！"
-	line "とっくん　したのに"
-	prompt
+	text_far _Route10CooltrainerF1EndBattleText
+	text_end
 
 Route10CooltrainerF1AfterBattleText:
-	text "ねえ<⋯>！"
-	line "こんな　やま　みちに"
-	cont "マニアが　いる　のよ<⋯>　みた？"
-	done
+	text_far _Route10CooltrainerF1AfterBattleText
+	text_end
 
 Route10Hiker2Text:
 	text_asm
@@ -130,19 +114,16 @@ Route10Hiker2Text:
 	jp TextScriptEnd
 
 Route10Hiker2BattleText:
-	text "すーはー　すーはー！"
-	line "やまの　くうきは　うまいッ！"
-	done
+	text_far _Route10Hiker2BattleText
+	text_end
 
 Route10Hiker2EndBattleText:
-	text "すーはーッ！"
-	line "あー　まけたわい！"
-	prompt
+	text_far _Route10Hiker2EndBattleText
+	text_end
 
 Route10Hiker2AfterBattleText:
-	text "やまの　くうき"
-	line "すい　すぎて　はらが　ふくれた！"
-	done
+	text_far _Route10Hiker2AfterBattleText
+	text_end
 
 Route10CooltrainerF2Text:
 	text_asm
@@ -151,27 +132,21 @@ Route10CooltrainerF2Text:
 	jp TextScriptEnd
 
 Route10CooltrainerF2BattleText:
-	text "はァ<⋯>！"
-	line "やまみち　ひさしぶりに　あるいて"
-	cont "ひんけつ　ぎみ　なの"
-	done
+	text_far _Route10CooltrainerF2BattleText
+	text_end
 
 Route10CooltrainerF2EndBattleText:
-	text "<⋯>　<⋯>　たいちょうが"
-	line "わるいから　しかた　ないわ"
-	prompt
+	text_far _Route10CooltrainerF2EndBattleText
+	text_end
 
 Route10CooltrainerF2AfterBattleText:
-	text "やまの　#って"
-	line "ごついの　ばっかり<⋯>"
-	cont "ピンクの　はながらの"
-	cont "#が　いれば　いいのに"
-	done
+	text_far _Route10CooltrainerF2AfterBattleText
+	text_end
 
 Route10RockTunnelSignText:
-	text "ここは　イワヤマ　トンネル"
-	done
+	text_far _Route10RockTunnelSignText
+	text_end
 
 Route10PowerPlantSignText:
-	text "ここは　むじん　はつでんしょ"
-	done
+	text_far _Route10PowerPlantSignText
+	text_end

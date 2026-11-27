@@ -47,18 +47,16 @@ Route19CooltrainerM1Text:
 	jp TextScriptEnd
 
 Route19CooltrainerM1BattleText:
-	text "みずに　はいる　まえに"
-	line "じゅんび　たいそう　しなきゃ！"
-	done
+	text_far _Route19CooltrainerM1BattleText
+	text_end
 
 Route19CooltrainerM1EndBattleText:
-	text "たいそう　おわり！"
-	prompt
+	text_far _Route19CooltrainerM1EndBattleText
+	text_end
 
 Route19CooltrainerM1AfterBattleText:
-	text "よしッ！　おかげで"
-	line "いい　うんどうに　なった！"
-	done
+	text_far _Route19CooltrainerM1AfterBattleText
+	text_end
 
 Route19CooltrainerM2Text:
 	text_asm
@@ -67,18 +65,16 @@ Route19CooltrainerM2Text:
 	jp TextScriptEnd
 
 Route19CooltrainerM2BattleText:
-	text "まて　あわてるな！"
-	line "しんぞう　マヒに　なったら　どうする"
-	done
+	text_far _Route19CooltrainerM2BattleText
+	text_end
 
 Route19CooltrainerM2EndBattleText:
-	text "うー　さむい"
-	prompt
+	text_far _Route19CooltrainerM2EndBattleText
+	text_end
 
 Route19CooltrainerM2AfterBattleText:
-	text "メノクラゲに　さされないよう"
-	line "きを　つけて　およげよ！"
-	done
+	text_far _Route19CooltrainerM2AfterBattleText
+	text_end
 
 Route19Swimmer1Text:
 	text_asm
@@ -87,18 +83,16 @@ Route19Swimmer1Text:
 	jp TextScriptEnd
 
 Route19Swimmer1BattleText:
-	text "およぐの　だいすき！"
-	line "<⋯>　きみは　どうなの？"
-	done
+	text_far _Route19Swimmer1BattleText
+	text_end
 
 Route19Swimmer1EndBattleText:
-	text "ドッポーン！"
-	prompt
+	text_far _Route19Swimmer1EndBattleText
+	text_end
 
 Route19Swimmer1AfterBattleText:
-	text "およぎ　なら"
-	line "うみの　#にも　まけない！"
-	done
+	text_far _Route19Swimmer1AfterBattleText
+	text_end
 
 Route19Swimmer2Text:
 	text_asm
@@ -107,18 +101,16 @@ Route19Swimmer2Text:
 	jp TextScriptEnd
 
 Route19Swimmer2BattleText:
-	text "すいへいせんの　むこう"
-	line "<⋯>　なにが　あるんだろ？"
-	done
+	text_far _Route19Swimmer2BattleText
+	text_end
 
 Route19Swimmer2EndBattleText:
-	text "ありゃりゃ<⋯>"
-	prompt
+	text_far _Route19Swimmer2EndBattleText
+	text_end
 
 Route19Swimmer2AfterBattleText:
-	text "<⋯>　むこうに"
-	line "いくつか　しまが　みえるぞ！"
-	done
+	text_far _Route19Swimmer2AfterBattleText
+	text_end
 
 Route19Swimmer3Text:
 	text_asm
@@ -127,18 +119,16 @@ Route19Swimmer3Text:
 	jp TextScriptEnd
 
 Route19Swimmer3BattleText:
-	text "もぐって<⋯>　うみ　#"
-	line "とろうとしたけど　だめ　みたいだ！"
-	done
+	text_far _Route19Swimmer3BattleText
+	text_end
 
 Route19Swimmer3EndBattleText:
-	text "ごぼ　ごぼッ"
-	prompt
+	text_far _Route19Swimmer3EndBattleText
+	text_end
 
 Route19Swimmer3AfterBattleText:
-	text "うみの　#は　やっぱり"
-	line "つりで　とる　しか　ないや"
-	done
+	text_far _Route19Swimmer3AfterBattleText
+	text_end
 
 Route19Swimmer4Text:
 	text_asm
@@ -147,18 +137,16 @@ Route19Swimmer4Text:
 	jp TextScriptEnd
 
 Route19Swimmer4BattleText:
-	text "あおい　うみを　みてれば"
-	line "いやな　ことも　わすれるぞ！"
-	done
+	text_far _Route19Swimmer4BattleText
+	text_end
 
 Route19Swimmer4EndBattleText:
-	text "いやな　まけかただ"
-	prompt
+	text_far _Route19Swimmer4EndBattleText
+	text_end
 
 Route19Swimmer4AfterBattleText:
-	text "あおい　うみを　みて<⋯>"
-	line "いやな　ことを　わすれよう"
-	done
+	text_far _Route19Swimmer4AfterBattleText
+	text_end
 
 Route19Swimmer5Text:
 	text_asm
@@ -167,19 +155,16 @@ Route19Swimmer5Text:
 	jp TextScriptEnd
 
 Route19Swimmer5BattleText:
-	text "ま！　いい　ものに　のってるわね"
-	line "かったら　わたしに　ちょうだい！"
-	done
+	text_far _Route19Swimmer5BattleText
+	text_end
 
 Route19Swimmer5EndBattleText:
-	text "わたしの　まけか"
-	prompt
+	text_far _Route19Swimmer5EndBattleText
+	text_end
 
 Route19Swimmer5AfterBattleText:
-	text "ふたごじま　まで"
-	line "まだ　ありそうだし<⋯>"
-	cont "セキチクに　かえりたいわ"
-	done
+	text_far _Route19Swimmer5AfterBattleText
+	text_end
 
 Route19Swimmer6Text:
 	text_asm
@@ -188,18 +173,16 @@ Route19Swimmer6Text:
 	jp TextScriptEnd
 
 Route19Swimmer6BattleText:
-	text "およぐの　すき　だけど"
-	line "ひやけ　するのは　いやだわ！"
-	done
+	text_far _Route19Swimmer6BattleText
+	text_end
 
 Route19Swimmer6EndBattleText:
-	text "くらくら<⋯>"
-	prompt
+	text_far _Route19Swimmer6EndBattleText
+	text_end
 
 Route19Swimmer6AfterBattleText:
-	text "かれが　ふたごじま　まで"
-	line "およごうって　いったのよ"
-	done
+	text_far _Route19Swimmer6AfterBattleText
+	text_end
 
 Route19Swimmer7Text:
 	text_asm
@@ -208,18 +191,16 @@ Route19Swimmer7Text:
 	jp TextScriptEnd
 
 Route19Swimmer7BattleText:
-	text "そこの　しょうねん！"
-	line "この　うみは　きけんだ！"
-	done
+	text_far _Route19Swimmer7BattleText
+	text_end
 
 Route19Swimmer7EndBattleText:
-	text "あぶない　めに　あった"
-	prompt
+	text_far _Route19Swimmer7EndBattleText
+	text_end
 
 Route19Swimmer7AfterBattleText:
-	text "あ　あしが　つった！"
-	line "ぶく<⋯>　ぶくぶく<⋯>"
-	done
+	text_far _Route19Swimmer7AfterBattleText
+	text_end
 
 Route19Swimmer8Text:
 	text_asm
@@ -228,21 +209,17 @@ Route19Swimmer8Text:
 	jp TextScriptEnd
 
 Route19Swimmer8BattleText:
-	text "みんなで　ここまで　およいで"
-	line "きたけど<⋯>　くたびれたわ"
-	done
+	text_far _Route19Swimmer8BattleText
+	text_end
 
 Route19Swimmer8EndBattleText:
-	text "つかれた<⋯>"
-	prompt
+	text_far _Route19Swimmer8EndBattleText
+	text_end
 
 Route19Swimmer8AfterBattleText:
-	text "うみで　#に　のるなら"
-	line "ラプラスが　いいわ"
-	cont "おおきいから　ぬれない　もの"
-	done
+	text_far _Route19Swimmer8AfterBattleText
+	text_end
 
 Route19SignText:
-	text "ここは　１９ばん　すいどう"
-	line "セキチク　<⋯>　ふたごじま"
-	done
+	text_far _Route19SignText
+	text_end

@@ -44,5 +44,5 @@ DisplayElevatorFloorMenu:
 	ret
 
 WhichFloorText:
-	text "なんかいへ　いきますか？"
-	done
+	text_far _WhichFloorText
+	text_end

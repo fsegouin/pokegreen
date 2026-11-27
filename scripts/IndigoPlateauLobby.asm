@@ -27,25 +27,12 @@ IndigoPlateauLobbyNurseText:
 	script_pokecenter_nurse
 
 IndigoPlateauLobbyGymGuideText:
-	text "おーす！"
-	line "みらいの　チャンピオン！"
-
-	para "#　リーグ　してんのうは"
-	line "４にん　つづけて"
-	cont "しょうぶ　する　ルールだ！"
-
-	para "まけたら　ひとりめ　から"
-	line "やりなおしに　なるぞ！"
-	cont "これが　さいごだ！　がんばれよ！"
-	done
+	text_far _IndigoPlateauLobbyGymGuideText
+	text_end
 
 IndigoPlateauLobbyCooltrainerFText:
-	text "このさきは　してんのうと"
-	line "ひとりずつ　たたかうの！"
-	cont "もし　かてたら　ドアが　ひらいて"
-	cont "おくの　へやに　すすめるわ！"
-	cont "がんばって！"
-	done
+	text_far _IndigoPlateauLobbyCooltrainerFText
+	text_end
 
 IndigoPlateauLobbyLinkReceptionistText:
 	script_cable_club_receptionist

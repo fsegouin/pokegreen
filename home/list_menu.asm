@@ -212,7 +212,7 @@ DisplayChooseQuantityMenu::
 	ld a, [wListMenuID]
 	cp PRICEDITEMLISTMENU
 	jr nz, .printInitialQuantity
-	ld a, '円'
+	ld a, '¥'
 	ldcoord_a 18, 10
 	hlcoord 8, 10
 .printInitialQuantity
@@ -313,10 +313,10 @@ DisplayChooseQuantityMenu::
 	ret
 
 InitialQuantityText::
-	db "×０１@"
+	db "×01@"
 
 SpacesBetweenQuantityAndPriceText::
-	db "　　　　　　@"
+	db "      @"
 
 ExitListMenu::
 	ld a, [wCurrentMenuItem]
@@ -419,7 +419,7 @@ PrintListMenuEntries::
 	add hl, bc
 	ld c, 3 | LEADING_ZEROES
 	call PrintBCDNumber
-	ld [hl], '円'
+	ld [hl], '¥'
 .skipPrintingItemPrice
 	ld a, [wListMenuID]
 	and a ; PCPOKEMONLISTMENU?
@@ -523,4 +523,4 @@ PrintListMenuEntries::
 	jp PlaceString
 
 ListMenuCancelText::
-	db "やめる@"
+	db "CANCEL@"

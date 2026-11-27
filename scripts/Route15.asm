@@ -94,166 +94,125 @@ Route15TalkToTrainer:
 	jp TextScriptEnd
 
 Route15CooltrainerF1BattleText:
-	text "ともだちと　こうかん　した"
-	line "おきにいりで　しょうぶ　するわ！"
-	done
+	text_far _Route15CooltrainerF1BattleText
+	text_end
 
 Route15CooltrainerF1EndBattleText:
-	text "だめだわ！"
-	prompt
+	text_far _Route15CooltrainerF1EndBattleText
+	text_end
 
 Route15CooltrainerF1AfterBattleText:
-	text "ともだちと　こうかん　した"
-	line "#の　ニックネーム"
-	cont "たとえ　きに　いらなくても<⋯>"
-	cont "とった　ひとで　ないと"
-	cont "つけ　なおせない　のよね！"
-	done
+	text_far _Route15CooltrainerF1AfterBattleText
+	text_end
 
 Route15CooltrainerF2BattleText:
-	text "きみ　やさしそう　だから"
-	line "まける　きが　しない！"
-	cont "しょうぶ　してみるわ！"
-	done
+	text_far _Route15CooltrainerF2BattleText
+	text_end
 
 Route15CooltrainerF2EndBattleText:
-	text "あれ？　まけたの？"
-	prompt
+	text_far _Route15CooltrainerF2EndBattleText
+	text_end
 
 Route15CooltrainerF2AfterBattleText:
-	text "ぼうそうぞく<⋯>"
-	line "よく　みかける　けど"
-	cont "こわそうで　いやだわ"
-	done
+	text_far _Route15CooltrainerF2AfterBattleText
+	text_end
 
 Route15CooltrainerM1BattleText:
-	text "ぼくが　くちぶえ　ふいたり　すると"
-	line "とり　#が"
-	cont "とんで　きたり　するんだぜ！"
-	done
+	text_far _Route15CooltrainerM1BattleText
+	text_end
 
 Route15CooltrainerM1EndBattleText:
-	text "ふッ　かなしいね！"
-	prompt
+	text_far _Route15CooltrainerM1EndBattleText
+	text_end
 
 Route15CooltrainerM1AfterBattleText:
-	text "ぼくの　ような　タイプは"
-	line "しょうぶ　ごと　には"
-	cont "むいて　ないのかなあ<⋯>"
-	done
+	text_far _Route15CooltrainerM1AfterBattleText
+	text_end
 
 Route15CooltrainerM2BattleText:
-	text "おや<⋯>？"
-	line "とりが　ふるえてる！"
-	cont "おまえ　もしかして<⋯>　つよいな？"
-	done
+	text_far _Route15CooltrainerM2BattleText
+	text_end
 
 Route15CooltrainerM2EndBattleText:
-	text "おもった　とおりだ"
-	prompt
+	text_far _Route15CooltrainerM2EndBattleText
+	text_end
 
 Route15CooltrainerM2AfterBattleText:
-	text "あったり　まえ　だけどさ<⋯>"
-	line "とり　#は"
-	cont "じしん　や　じわれ　には　つよいよ"
-	done
+	text_far _Route15CooltrainerM2AfterBattleText
+	text_end
 
 Route15Beauty1BattleText:
-	text "あらーん！"
-	line "#　みたいに"
-	cont "かわいい　おとこのこ　ね！"
-	done
+	text_far _Route15Beauty1BattleText
+	text_end
 
 Route15Beauty1EndBattleText:
-	text "ゆだん　しちゃった"
-	prompt
+	text_far _Route15Beauty1EndBattleText
+	text_end
 
 Route15Beauty1AfterBattleText:
-	text "くやしい　けど"
-	line "おねえさんは　おとな　だから"
-	cont "ゆるして　あげるわね"
-	done
+	text_far _Route15Beauty1AfterBattleText
+	text_end
 
 Route15Beauty2BattleText:
-	text "あのね<⋯>！"
-	line "わたしは　ひとり　ぐらし　だから"
-	cont "#　かってる　わけ！"
-	done
+	text_far _Route15Beauty2BattleText
+	text_end
 
 Route15Beauty2EndBattleText:
-	text "<⋯>　#は"
-	line "かち　まけ　じゃ　ないわ"
-	prompt
+	text_far _Route15Beauty2EndBattleText
+	text_end
 
 Route15Beauty2AfterBattleText:
-	text "そう<⋯>！"
-	line "うちに　かえった　とき"
-	cont "#が　いると　ほっと　するの"
-	done
+	text_far _Route15Beauty2AfterBattleText
+	text_end
 
 Route15Biker1BattleText:
-	text "こら　ぼうず！　しょうぶだ！"
-	line "その　へんの　やつ　から"
-	cont "むりやり　とって　きたぜ！"
-	done
+	text_far _Route15Biker1BattleText
+	text_end
 
 Route15Biker1EndBattleText:
-	text "なっとく　いかねえ"
-	prompt
+	text_far _Route15Biker1EndBattleText
+	text_end
 
 Route15Biker1AfterBattleText:
-	text "みじかい　じんせい<⋯>！"
-	line "ワルの　ほうが　かっこいいぜ！"
-	cont "<ROCKET>　みたいに　な！"
-	done
+	text_far _Route15Biker1AfterBattleText
+	text_end
 
 Route15Biker2BattleText:
-	text "おうッ！"
-	line "まけたら　ありがね　ぜんぶ！"
-	cont "おいて　いって　もらおうか！"
-	done
+	text_far _Route15Biker2BattleText
+	text_end
 
 Route15Biker2EndBattleText:
-	text "そりゃ　ねえだろ"
-	prompt
+	text_far _Route15Biker2EndBattleText
+	text_end
 
 Route15Biker2AfterBattleText:
-	text "ありがね　おいてく　なんて"
-	line "じょうだんに　きまってる　だろ！"
-	cont "かるい　じょうだんだ！"
-	done
+	text_far _Route15Biker2AfterBattleText
+	text_end
 
 Route15CooltrainerF3BattleText:
-	text "さいきん　はやってる　こと<⋯>？"
-	line "そうねえ<⋯>！"
-	cont "#の　こうかん　かな！"
-	done
+	text_far _Route15CooltrainerF3BattleText
+	text_end
 
 Route15CooltrainerF3EndBattleText:
-	text "もうッ<⋯>！"
-	line "しょうぶ　じゃ　なくて　こうかんよ"
-	prompt
+	text_far _Route15CooltrainerF3EndBattleText
+	text_end
 
 Route15CooltrainerF3AfterBattleText:
-	text "よく　わたしも　おともだちと"
-	line "#　こうかん　するわ！"
-	done
+	text_far _Route15CooltrainerF3AfterBattleText
+	text_end
 
 Route15CooltrainerF4BattleText:
-	text "しようよ　しようよ"
-	line "#　しようよーッ！"
-	done
+	text_far _Route15CooltrainerF4BattleText
+	text_end
 
 Route15CooltrainerF4EndBattleText:
-	text "しょうぶ　あせり　すぎたわ"
-	prompt
+	text_far _Route15CooltrainerF4EndBattleText
+	text_end
 
 Route15CooltrainerF4AfterBattleText:
-	text "もう　すこし　よわい　ひとと"
-	line "れんしゅう　して　くるよ@"
+	text_far _Route15CooltrainerF4AfterBattleText
 	text_end
 
 Route15SignText:
-	text "ここは　１５ばん　どうろ"
-	line "にし　<⋯>　セキチク　シティ"
-	done
+	text_far _Route15SignText
+	text_end

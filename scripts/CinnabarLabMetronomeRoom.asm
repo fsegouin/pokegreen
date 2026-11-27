@@ -33,61 +33,29 @@ CinnabarLabMetronomeRoomScientist1Text:
 	jp TextScriptEnd
 
 .Text:
-	text "ちッちッ　ちッ！"
-	line "いい　<TM>を　つくったぜ！"
-
-	para "#に　こいつを　おしえりゃ"
-	line "たのしく　なるぜ！"
-	prompt
+	text_far _CinnabarLabMetronomeRoomScientist1Text
+	text_end
 
 .ReceivedTM35Text:
-	text "<PLAYER>は　けんきゅうしゃから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_item_1
+	text_far _CinnabarLabMetronomeRoomScientist1ReceivedTM35Text
 	text_end
 
 .TM35ExplanationText:
-	text "ちッ　ちッちッ！"
-	line "これは　ゆびをふる　おと　だぜ！"
-
-	para "ゆびをふると　#は"
-	line "のうみそが　しげき　されて"
-	cont "ふだん　やらないような　わざを"
-	cont "いろいろ　くりだすぜ！"
-	done
+	text_far _CinnabarLabMetronomeRoomScientist1TM35ExplanationText
+	text_end
 
 .TM35NoRoomText:
-	text "にもつが　おおくて　もてないぞ"
-	done
+	text_far _CinnabarLabMetronomeRoomScientist1TM35NoRoomText
+	text_end
 
 CinnabarLabMetronomeRoomScientist2Text:
-	text "そう！　イーブイは"
-	line "３しゅるいの　#に"
-	cont "しんか　する　かのうせいが　ある！"
-	done
+	text_far _CinnabarLabMetronomeRoomScientist2Text
+	text_end
 
 CinnabarLabMetronomeRoomPCText:
-	text "<PC>に"
-	line "でんしメールが　とどいてる！"
-
-	para "<⋯>　<⋯>　<⋯>"
-
-	para "でんせつの　とり#は"
-	line "３しゅるい<⋯>　ファイヤー"
-	cont "サンダー　フリーザー<⋯>"
-	cont "しかし　どこに　いるのか"
-	cont "まだ　わかって　ません"
-
-	para "こんど　ハナダ　どうくつに"
-	line "ちょうさに　いきます"
-	cont "<⋯>　まずは　ほうこく　まで"
-	cont "#　ちょうさ　たい"
-
-	para "<⋯>　<⋯>　<⋯>"
-	done
+	text_far _CinnabarLabMetronomeRoomPCText
+	text_end
 
 CinnabarLabMetronomeRoomAmberPipeText:
-	text "コハクの　パイプが　ある！"
-	done
+	text_far _CinnabarLabMetronomeRoomAmberPipeText
+	text_end

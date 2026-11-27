@@ -10,27 +10,13 @@ CeladonMart5F_TextPointers:
 	dw_const CeladonMart5FCurrentFloorSignText, TEXT_CELADONMART5F_CURRENT_FLOOR_SIGN
 
 CeladonMart5FGentlemanText:
-	text "#の　のうりょくを　あげる"
-	line "アイテムは　ここでしか　かえない"
-
-	para "リゾチウムは"
-	line "とくしゅ　のうりょくを　アップ"
-
-	para "インドメタシンは"
-	line "すばやさを　アップ　させるのだ"
-	done
+	text_far _CeladonMart5FGentlemanText
+	text_end
 
 CeladonMart5FSailorText:
-	text "#の　のうりょくを　あげる"
-	line "アイテムを　かいに　きたんだ！"
-
-	para "タウリンは"
-	line "こうげき　りょく　アップ！"
-
-	para "ブロムヘキシンは"
-	line "ぼうぎょ　りょく　アップ　だぜ！"
-	done
+	text_far _CeladonMart5FSailorText
+	text_end
 
 CeladonMart5FCurrentFloorSignText:
-	text "５かい<⋯>ドラッグ　ストア"
-	done
+	text_far _CeladonMart5FCurrentFloorSignText
+	text_end

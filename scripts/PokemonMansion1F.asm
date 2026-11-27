@@ -79,20 +79,16 @@ PokemonMansion1FScientistText:
 	jp TextScriptEnd
 
 PokemonMansion1FScientistBattleText:
-	text "だれも　いない　はずの"
-	line "いえを　あるき　まわる"
-	cont "きみは　だれだね？"
-	done
+	text_far _PokemonMansion1FScientistBattleText
+	text_end
 
 PokemonMansion1FScientistEndBattleText:
-	text "まいったな"
-	prompt
+	text_far _PokemonMansion1FScientistEndBattleText
+	text_end
 
 PokemonMansion1FScientistAfterBattleText:
-	text "<⋯>　なに？"
-	line "カギを　さがして　いるのか"
-	cont "さあ　しらないねえ<⋯>"
-	done
+	text_far _PokemonMansion1FScientistAfterBattleText
+	text_end
 
 PokemonMansion1FSwitchText:
 	text_asm
@@ -121,15 +117,13 @@ PokemonMansion1FSwitchText:
 	jp TextScriptEnd
 
 .Text:
-	text "ひみつの　スイッチが　ある！"
-
-	para "おして　みますか？"
-	done
+	text_far _PokemonMansion1FSwitchText
+	text_end
 
 .PressedText:
-	text "おしてみよう！　<⋯>ポチッとな"
-	prompt
+	text_far _PokemonMansion1FSwitchPressedText
+	text_end
 
 .NotPressedText:
-	text "おすのは　あきらめた"
-	done
+	text_far _PokemonMansion1FSwitchNotPressedText
+	text_end

@@ -72,111 +72,89 @@ RockTunnel1FTalkToTrainer:
 	jp TextScriptEnd
 
 RockTunnel1FHiker1BattleText:
-	text "この　ながーい"
-	line "トンネルを　ぬける　つもりか！"
-	done
+	text_far _RockTunnel1FHiker1BattleText
+	text_end
 
 RockTunnel1FHiker1EndBattleText:
-	text "おいらの　まけだ"
-	prompt
+	text_far _RockTunnel1FHiker1EndBattleText
+	text_end
 
 RockTunnel1FHiker1AfterBattleText:
-	text "たまに　でる　イワークは"
-	line "レベルが　たかいと　しめつけてくる"
-	cont "きを　つけなよ"
-	done
+	text_far _RockTunnel1FHiker1AfterBattleText
+	text_end
 
 RockTunnel1FHiker2BattleText:
-	text "えーと"
-	line "みちに　まよったかな？"
-	done
+	text_far _RockTunnel1FHiker2BattleText
+	text_end
 
 RockTunnel1FHiker2EndBattleText:
-	text "たたかってる"
-	line "ばあいじゃ　なかった"
-	cont "でぐちは　どっち　だっけ？"
-	prompt
+	text_far _RockTunnel1FHiker2EndBattleText
+	text_end
 
 RockTunnel1FHiker2AfterBattleText:
-	text "１２ばん　どうろに"
-	line "#が　ねてたろ？"
-	cont "おれも　こまって　まわりみちだ"
-	done
+	text_far _RockTunnel1FHiker2AfterBattleText
+	text_end
 
 RockTunnel1FHiker3BattleText:
-	text "おれは"
-	line "やまに　すんで　ながい"
-	cont "よそものに　でかい　つらは　させん"
-	done
+	text_far _RockTunnel1FHiker3BattleText
+	text_end
 
 RockTunnel1FHiker3EndBattleText:
-	text "やるなあ"
-	prompt
+	text_far _RockTunnel1FHiker3EndBattleText
+	text_end
 
 RockTunnel1FHiker3AfterBattleText:
-	text "おまえ　みこみが　ある"
-	line "やまおとこに　ならんか？"
-	done
+	text_far _RockTunnel1FHiker3AfterBattleText
+	text_end
 
 RockTunnel1FSuperNerdBattleText:
-	text "#　ファイトー！"
-	line "レディー　ゴー！"
-	done
+	text_far _RockTunnel1FSuperNerdBattleText
+	text_end
 
 RockTunnel1FSuperNerdEndBattleText:
-	text "やぶれたのか"
-	prompt
+	text_far _RockTunnel1FSuperNerdEndBattleText
+	text_end
 
 RockTunnel1FSuperNerdAfterBattleText:
-	text "ズバットでも"
-	line "とって　かえろうかな<⋯>"
-	done
+	text_far _RockTunnel1FSuperNerdAfterBattleText
+	text_end
 
 RockTunnel1FCooltrainerF1BattleText:
-	text "きゃ　びっくり！"
-	line "うすぐらい　からって"
-	cont "へんな　こと　しないで！"
-	done
+	text_far _RockTunnel1FCooltrainerF1BattleText
+	text_end
 
 RockTunnel1FCooltrainerF1EndBattleText:
-	text "<⋯>　くらくて"
-	line "よく　みえないんだもん"
-	prompt
+	text_far _RockTunnel1FCooltrainerF1EndBattleText
+	text_end
 
 RockTunnel1FCooltrainerF1AfterBattleText:
-	text "トンネルにも　#　いるのね"
-	line "さっき　ワンリキーが　いたわ"
-	done
+	text_far _RockTunnel1FCooltrainerF1AfterBattleText
+	text_end
 
 RockTunnel1FCooltrainerF2BattleText:
-	text "#　さがしに　きて"
-	line "こんな　とこまで　きちゃった！"
-	done
+	text_far _RockTunnel1FCooltrainerF2BattleText
+	text_end
 
 RockTunnel1FCooltrainerF2EndBattleText:
-	text "もう　#　ないわ"
-	prompt
+	text_far _RockTunnel1FCooltrainerF2EndBattleText
+	text_end
 
 RockTunnel1FCooltrainerF2AfterBattleText:
-	text "かわいい　かお　して"
-	line "けっこう　つよい　じゃない"
-	done
+	text_far _RockTunnel1FCooltrainerF2AfterBattleText
+	text_end
 
 RockTunnel1FCooltrainerF3BattleText:
-	text "あ　それは　#！"
-	line "さっそく　はじめましょ！"
-	done
+	text_far _RockTunnel1FCooltrainerF3BattleText
+	text_end
 
 RockTunnel1FCooltrainerF3EndBattleText:
-	text "でなおして　くるわ"
-	prompt
+	text_far _RockTunnel1FCooltrainerF3EndBattleText
+	text_end
 
 RockTunnel1FCooltrainerF3AfterBattleText:
-	text "エキサイト　して"
-	line "あせ　かいちゃったわ"
-	done
+	text_far _RockTunnel1FCooltrainerF3AfterBattleText
+	text_end
 
 RockTunnel1FSignText:
-	text "ここは　イワヤマ　トンネル"
-	line "ハナダ　シティ　<⋯>　シオン　タウン"
-	done
+	text_far _RockTunnel1FSignText
+	text_end

@@ -7,11 +7,9 @@ SafariZoneCenterRestHouse_TextPointers:
 	dw_const SafariZoneCenterRestHouseScientistText, TEXT_SAFARIZONECENTERRESTHOUSE_SCIENTIST
 
 SafariZoneCenterRestHouseGirlText:
-	text "アツコ『#とりに　いこうって"
-	line "いった　のに<⋯>コージ　どこなのよ！"
-	done
+	text_far _SafariZoneCenterRestHouseGirlText
+	text_end
 
 SafariZoneCenterRestHouseScientistText:
-	text "よーし！　#　とり　まくって"
-	line "おみやげに　しようっと！"
-	done
+	text_far _SafariZoneCenterRestHouseScientistText
+	text_end

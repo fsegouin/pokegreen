@@ -22,9 +22,8 @@ UsedCut:
 	jp PrintText
 
 .NothingToCutText
-	text "いあいぎりで"
-	line "きれそうな　ものが　ありません！"
-	prompt
+	text_far _NothingToCutText
+	text_end
 
 .canCut
 	ld [wCutTile], a
@@ -69,10 +68,8 @@ UsedCut:
 	jp RedrawMapView
 
 UsedCutText:
-	text_ram wNameBuffer
-	text "は"
-	line "いあいぎりで　きりまくった！"
-	prompt
+	text_far _UsedCutText
+	text_end
 
 InitCutAnimOAM:
 	xor a

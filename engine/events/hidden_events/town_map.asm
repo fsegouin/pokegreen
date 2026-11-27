@@ -1,6 +1,5 @@
 TownMapText::
-	text "タウンマップだ！@"
-	text_promptbutton
+	text_far _TownMapText
 	text_asm
 	ld a, $1
 	ld [wDoNotWaitForButtonPressAfterDisplayingText], a

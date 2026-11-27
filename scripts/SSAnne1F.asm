@@ -8,20 +8,9 @@ SSAnne1F_TextPointers:
 	dw_const SSAnne1FSailorText, TEXT_SSANNE1F_SAILOR
 
 SSAnne1FWaiterText:
-	text "ボン　ジュール！"
-	line "わたしは　このふねの　ボーイです"
-
-	para "ごようを　なんなりと"
-	line "おもうしつけ　ください！"
-
-	para "<⋯>　<⋯>　<⋯>"
-	line "<⋯>　むくちな　かた　ですね"
-	done
+	text_far _SSAnne1FWaiterText
+	text_end
 
 SSAnne1FSailorText:
-	text "この　ふねの　おきゃくは"
-	line "ながたびに　たいくつ　してる！"
-
-	para "ひま　つぶしに　たたかいを"
-	line "いどんで　くる　ひとも　いるかも"
-	done
+	text_far _SSAnne1FSailorText
+	text_end

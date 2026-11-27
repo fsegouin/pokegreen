@@ -8,7 +8,5 @@ UndergroundPathRoute8_TextPointers:
 	dw_const UndergroundPathRoute8GirlText, TEXT_UNDERGROUNDPATHROUTE8_GIRL
 
 UndergroundPathRoute8GirlText:
-	text "あなたは　よく　いくの？"
-	line "タマムシ　シティの　デパート"
-	cont "いろいろ　うってて　べんりよね"
-	done
+	text_far _UndergroundPathRoute8GirlText
+	text_end

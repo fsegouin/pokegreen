@@ -45,18 +45,16 @@ Route8SuperNerd1Text:
 	jp TextScriptEnd
 
 Route8SuperNerd1BattleText:
-	text "きみ　#　つよそう　だけど"
-	line "りかは　とくい　なのかい？"
-	done
+	text_far _Route8SuperNerd1BattleText
+	text_end
 
 Route8SuperNerd1EndBattleText:
-	text "がーん！　ばったり"
-	prompt
+	text_far _Route8SuperNerd1EndBattleText
+	text_end
 
 Route8SuperNerd1AfterBattleText:
-	text "ぼくは　やっぱり"
-	line "べんきょうの　ほうが　あってる"
-	done
+	text_far _Route8SuperNerd1AfterBattleText
+	text_end
 
 Route8Gambler1Text:
 	text_asm
@@ -65,19 +63,16 @@ Route8Gambler1Text:
 	jp TextScriptEnd
 
 Route8Gambler1BattleText:
-	text "よっしゃ！"
-	line "たたかって　うんだめし　するか"
-	done
+	text_far _Route8Gambler1BattleText
+	text_end
 
 Route8Gambler1EndBattleText:
-	text "<⋯>　きょうは"
-	line "しょうぶ　うん　わるし！"
-	prompt
+	text_far _Route8Gambler1EndBattleText
+	text_end
 
 Route8Gambler1AfterBattleText:
-	text "どうも　きょうは　ついてねえ"
-	line "じっと　してよう"
-	done
+	text_far _Route8Gambler1AfterBattleText
+	text_end
 
 Route8SuperNerd2Text:
 	text_asm
@@ -86,20 +81,16 @@ Route8SuperNerd2Text:
 	jp TextScriptEnd
 
 Route8SuperNerd2BattleText:
-	text "あのね"
-	line "たたかい　には　せんりゃくが"
-	cont "ひつよう　なんだ"
-	done
+	text_far _Route8SuperNerd2BattleText
+	text_end
 
 Route8SuperNerd2EndBattleText:
-	text "りかい　できない！"
-	prompt
+	text_far _Route8SuperNerd2EndBattleText
+	text_end
 
 Route8SuperNerd2AfterBattleText:
-	text "はじめに　ベトベター　だして<⋯>"
-	line "いいや　ほかので　いっきに<⋯>"
-	cont "<⋯>　うーん　ブツ　ブツ<⋯>"
-	done
+	text_far _Route8SuperNerd2AfterBattleText
+	text_end
 
 Route8CooltrainerF1Text:
 	text_asm
@@ -108,19 +99,16 @@ Route8CooltrainerF1Text:
 	jp TextScriptEnd
 
 Route8CooltrainerF1BattleText:
-	text "あたし　ニドラン　すき　だから"
-	line "たくさん　あつめてるの"
-	done
+	text_far _Route8CooltrainerF1BattleText
+	text_end
 
 Route8CooltrainerF1EndBattleText:
-	text "なんで　なんでー"
-	prompt
+	text_far _Route8CooltrainerF1EndBattleText
+	text_end
 
 Route8CooltrainerF1AfterBattleText:
-	text "#って　そだって　くると"
-	line "かわいく　なくなって　きちゃう"
-	cont "しんか　しないほうが　かわいいわ！"
-	done
+	text_far _Route8CooltrainerF1AfterBattleText
+	text_end
 
 Route8SuperNerd3Text:
 	text_asm
@@ -129,21 +117,16 @@ Route8SuperNerd3Text:
 	jp TextScriptEnd
 
 Route8SuperNerd3BattleText:
-	text "べんきょうも　いいけど<⋯>"
-	line "#も　いいね"
-	done
+	text_far _Route8SuperNerd3BattleText
+	text_end
 
 Route8SuperNerd3EndBattleText:
-	text "<⋯>　わかった"
-	line "ぼくには　べんきょう　しか　ない"
-	prompt
+	text_far _Route8SuperNerd3EndBattleText
+	text_end
 
 Route8SuperNerd3AfterBattleText:
-	text "たまには　そとの　くうき　すいに"
-	line "いこうと　おもったのに"
-	cont "ヤマブキの　ゲートの　せいで"
-	cont "みんな　ここで　あしどめだ"
-	done
+	text_far _Route8SuperNerd3AfterBattleText
+	text_end
 
 Route8CooltrainerF2Text:
 	text_asm
@@ -152,20 +135,16 @@ Route8CooltrainerF2Text:
 	jp TextScriptEnd
 
 Route8CooltrainerF2BattleText:
-	text "ニャース　って"
-	line "ちょー　かわいーの！"
-	cont "にゃー　にゃー　にゃー！"
-	done
+	text_far _Route8CooltrainerF2BattleText
+	text_end
 
 Route8CooltrainerF2EndBattleText:
-	text "そんにゃー！"
-	prompt
+	text_far _Route8CooltrainerF2EndBattleText
+	text_end
 
 Route8CooltrainerF2AfterBattleText:
-	text "やーん！"
-	line "ポッポも　コラッタも　かわいー"
-	cont "あたし　まよっちゃう！"
-	done
+	text_far _Route8CooltrainerF2AfterBattleText
+	text_end
 
 Route8CooltrainerF3Text:
 	text_asm
@@ -174,20 +153,16 @@ Route8CooltrainerF3Text:
 	jp TextScriptEnd
 
 Route8CooltrainerF3BattleText:
-	text "こうして　ならんでると"
-	line "はないち　もんめ　してる　みたい"
-	done
+	text_far _Route8CooltrainerF3BattleText
+	text_end
 
 Route8CooltrainerF3EndBattleText:
-	text "ひどーい！"
-	line "みんな　かわいい　#　なのに"
-	prompt
+	text_far _Route8CooltrainerF3EndBattleText
+	text_end
 
 Route8CooltrainerF3AfterBattleText:
-	text "ヤマブキ　シティの　けいびいん"
-	line "ゲート　とおらせて　くれないの"
-	cont "まじめ　だけど<⋯>　いじわるね"
-	done
+	text_far _Route8CooltrainerF3AfterBattleText
+	text_end
 
 Route8Gambler2Text:
 	text_asm
@@ -196,20 +171,16 @@ Route8Gambler2Text:
 	jp TextScriptEnd
 
 Route8Gambler2BattleText:
-	text "おれは　いまどき"
-	line "さすらいの　ギャンブラー！"
-	done
+	text_far _Route8Gambler2BattleText
+	text_end
 
 Route8Gambler2EndBattleText:
-	text "<⋯>！"
-	line "ここ　いちばんを　のがす　とは！"
-	prompt
+	text_far _Route8Gambler2EndBattleText
+	text_end
 
 Route8Gambler2AfterBattleText:
-	text "ギャンブルも　#も"
-	line "しょうぶには　かわりない！"
-	cont "はじめたら　やめられ　ないのさ"
-	done
+	text_far _Route8Gambler2AfterBattleText
+	text_end
 
 Route8CooltrainerF4Text:
 	text_asm
@@ -218,26 +189,17 @@ Route8CooltrainerF4Text:
 	jp TextScriptEnd
 
 Route8CooltrainerF4BattleText:
-	text "まるくって　ふわふわで"
-	line "ぬいぐるみ　みたいな　#！"
-	cont "<⋯>　なーんだ？"
-	done
+	text_far _Route8CooltrainerF4BattleText
+	text_end
 
 Route8CooltrainerF4EndBattleText:
-	text "やめてー！"
-
-	para "わたしの　ピッピに"
-	line "らんぼう　しないでよう！"
-	prompt
+	text_far _Route8CooltrainerF4EndBattleText
+	text_end
 
 Route8CooltrainerF4AfterBattleText:
-	text "つきのいしで　ピッピが　なんかに"
-	line "しんか　するって"
-	cont "#　ジャーナルで　よんだの"
-	cont "<⋯>　ほんと　かしら？"
-	done
+	text_far _Route8CooltrainerF4AfterBattleText
+	text_end
 
 Route8UndergroundSignText:
-	text "ここから　ちかつうろ"
-	line "タマムシ　<⋯>　シオン"
-	done
+	text_far _Route8UndergroundSignText
+	text_end

@@ -14,32 +14,27 @@ CeladonMansion1_PlayCryScript:
 	jp TextScriptEnd
 
 CeladonMansion1FMeowthText:
-	text "ニャース『にゃーご！@"
+	text_far _CeladonMansion1FMeowthText
 	text_asm
 	ld a, MEOWTH
 	jp CeladonMansion1_PlayCryScript
 
 CeladonMansion1FGrannyText:
-	text "#に　かこまれてると"
-	line "ひとり　ぐらしも　さびしく　ないわ"
-
-	para "うちの　ニャース　なんか"
-	line "たまに　おかね　ひろって　くるの"
-	done
+	text_far _CeladonMansion1FGrannyText
+	text_end
 
 CeladonMansion1FClefairyText:
-	text "ピッピ『ぴ　ぴっぴ！@"
+	text_far _CeladonMansion1FClefairyText
 	text_asm
 	ld a, CLEFAIRY
 	jp CeladonMansion1_PlayCryScript
 
 CeladonMansion1FNidoranFText:
-	text "ニドラン『きゃ　きゃう！@"
+	text_far _CeladonMansion1FNidoranFText
 	text_asm
 	ld a, NIDORAN_F
 	jp CeladonMansion1_PlayCryScript
 
 CeladonMansion1FManagersSuiteSignText:
-	text "タマムシ　マンション"
-	line "<⋯>　かんりにん　しつ"
-	done
+	text_far _CeladonMansion1FManagersSuiteSignText
+	text_end

@@ -13,28 +13,17 @@ SafariZoneWest_TextPointers:
 	dw_const SafariZoneWestSignText,                 TEXT_SAFARIZONEWEST_SIGN
 
 SafariZoneWestRestHouseSignText:
-	text "きゅうけい　ハウス　<⋯>　いこい"
-	done
+	text_far _SafariZoneWestRestHouseSignText
+	text_end
 
 SafariZoneWestFindWardensTeethSignText:
-	text "<⋯>　おねがいの　けいじばん！"
-
-	para "サファリ　ゾーンの　えんちょうが"
-	line "この　あたりで"
-	cont "いればを　なくし　ました！"
-
-	para "みつけた　かたに　おれい　します"
-	line "<⋯>　サファリ　ゾーン　じむ　きょく"
-	done
+	text_far _SafariZoneWestFindWardensTeethSignText
+	text_end
 
 SafariZoneWestTrainerTipsText:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "ゾーン　たんけん　キャンペーン！"
-	line "トレジャー　ハウスを　さがそう！"
-	done
+	text_far _SafariZoneWestTrainerTipsText
+	text_end
 
 SafariZoneWestSignText:
-	text "ここは　だい３　エリア"
-	line "ひがし　<⋯>　ちゅうおう　ひろば"
-	done
+	text_far _SafariZoneWestSignText
+	text_end

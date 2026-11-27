@@ -45,13 +45,9 @@ PickUpItem:
 	ret
 
 FoundItemText:
-	text "<PLAYER>は"
-	line "@"
-	text_ram wStringBuffer
-	text "を　みつけた！@"
-	sound_get_item_1
+	text_far _FoundItemText
 	text_end
 
 NoMoreRoomForItemText:
-	text "もちものが　いっぱい！"
-	done
+	text_far _NoMoreRoomForItemText
+	text_end

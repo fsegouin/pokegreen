@@ -22,10 +22,10 @@ VermilionGym_Script:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "クチバ@"
+	db "VRMN@" ; クチバ
 
 .LeaderName:
-	db "マチス@"
+	db "SURGE@" ; マチス
 
 VermilionGymSetDoorTile:
 	CheckEvent EVENT_2ND_LOCK_OPENED
@@ -144,76 +144,30 @@ VermilionGymLTSurgeText:
 	jp TextScriptEnd
 
 .PreBattleText:
-	text "ヘーイ！"
-	line "プア　リトル　ボーイ！"
-
-	para "ユーの　ハンパな　パワーでは"
-	line "せんじょうじゃ　いき　のこれないネ"
-
-	para "ミーは　せんそうで"
-	line "エレクトリック　#　つかって"
-	cont "いき　のびたネ！"
-
-	para "みんな　ビリビリ　シビレて"
-	line "うごけナーイ！"
-
-	para "ユーも　おなじ　みち　たどる"
-	line "ちがい　ナーイ！"
-	done
+	text_far _VermilionGymLTSurgePreBattleText
+	text_end
 
 .PostBattleAdviceText:
-	text "ヘイ！"
-	line "それから　ユーに　アドバイス！"
-
-	para "エレクトリック　パワー"
-	line "ビリビリ　つよいネー！"
-
-	para "でも　じめん　タイプには"
-	line "パワー　すいとられて　しまって"
-	cont "ぜんぜん　きかないヨー！"
-	done
+	text_far _VermilionGymLTSurgePostBattleAdviceText
+	text_end
 
 VermilionGymLTSurgeThunderBadgeInfoText:
-	text "オレンジ　バッジ　もってる　だけで"
-	line "ユーの　#　スピード　アップ"
-
-	para "アーンド！　そらをとぶ　わざは"
-	line "ファイト　ない　ときも"
-	cont "つかえる　ように　なるヨ！"
-
-	para "ユーは　スペシャル！"
-	line "これは　ミーの　きもちネ！"
-	done
+	text_far _VermilionGymLTSurgeThunderBadgeInfoText
+	text_end
 
 VermilionGymLTSurgeReceivedTM24Text:
-	text "<PLAYER>は　マチスから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text_far _VermilionGymLTSurgeReceivedTM24Text
 	sound_get_key_item
-	text_start
-
-	para "<TM>２４は"
-	line "でんき　ビリビリ　１０まんボルト"
-
-	para "エレクトリック　#に"
-	line "おしえて　くだサーイ！"
-	done
+	text_far _TM24ExplanationText
+	text_end
 
 VermilionGymLTSurgeTM24NoRoomText:
-	text "フル　オブ　ユア　リュック！"
-	line "あなた　もてませーん！"
-	done
+	text_far _VermilionGymLTSurgeTM24NoRoomText
+	text_end
 
 VermilionGymLTSurgeReceivedThunderBadgeText:
-	text "オー　ノー！"
-
-	para "ユーの　つよさ　トゥルース！"
-	line "つまり　ほんもの　ネー！"
-
-	para "オッケー！"
-	line "オレンジ　バッジ　やるヨ！"
-	prompt
+	text_far _VermilionGymLTSurgeReceivedThunderBadgeText
+	text_end
 
 VermilionGymGentlemanText:
 	text_asm
@@ -222,22 +176,16 @@ VermilionGymGentlemanText:
 	jp TextScriptEnd
 
 VermilionGymGentlemanBattleText:
-	text "ぐんたいに　いた　ころは"
-	line "マチス　しょうさに"
-	cont "ビシ！ビシ！　きたえられたぜ！"
-	done
+	text_far _VermilionGymGentlemanBattleText
+	text_end
 
 VermilionGymGentlemanEndBattleText:
-	text "うむ！"
-	line "なかなかの　うでまえだ"
-	prompt
+	text_far _VermilionGymGentlemanEndBattleText
+	text_end
 
 VermilionGymGentlemanAfterBattleText:
-	text "へやが　あかないのか？"
-
-	para "マチス　の　ようじん　ぶかさは"
-	line "ぐんたいでも　ゆうめい　だったぜ！"
-	done
+	text_far _VermilionGymGentlemanAfterBattleText
+	text_end
 
 VermilionGymSuperNerdText:
 	text_asm
@@ -246,22 +194,16 @@ VermilionGymSuperNerdText:
 	jp TextScriptEnd
 
 VermilionGymSuperNerdBattleText:
-	text "おれは　たいりょく　ないけど"
-	line "でんきの　あつかいを　かわれて"
-	cont "ここに　きたのだ！"
-	done
+	text_far _VermilionGymSuperNerdBattleText
+	text_end
 
 VermilionGymSuperNerdEndBattleText:
-	text "ひゅー！　しびれた！"
-	prompt
+	text_far _VermilionGymSuperNerdEndBattleText
+	text_end
 
 VermilionGymSuperNerdAfterBattleText:
-	text "わかった　いうよー！"
-
-	para "マチスは　へやの　スイッチを"
-	line "なにかの<⋯>"
-	cont "そこに　かくしたと　いってたな"
-	done
+	text_far _VermilionGymSuperNerdAfterBattleText
+	text_end
 
 VermilionGymSailorText:
 	text_asm
@@ -270,25 +212,16 @@ VermilionGymSailorText:
 	jp TextScriptEnd
 
 VermilionGymSailorBattleText:
-	text "いくら　#　うまい　からって"
-	line "ここは　こどもが"
-	cont "くる　ところ　じゃないぜ！"
-	done
+	text_far _VermilionGymSailorBattleText
+	text_end
 
 VermilionGymSailorEndBattleText:
-	text "ほー　おどろきだ！"
-	prompt
+	text_far _VermilionGymSailorEndBattleText
+	text_end
 
 VermilionGymSailorAfterBattleText:
-	text "マチス　しょうさは"
-	line "へやを　２じゅう　ロック　してるぜ"
-	cont "<⋯>　ヒントを　あげよう！"
-
-	para "だい１　ロックを　はずしたら"
-	line "だい２　ロックは　すぐ　そばだ"
-	cont "ふたつの　ロックは"
-	cont "となりあわせに　あるぜ"
-	done
+	text_far _VermilionGymSailorAfterBattleText
+	text_end
 
 VermilionGymGymGuideText:
 	text_asm
@@ -305,27 +238,9 @@ VermilionGymGymGuideText:
 	jp TextScriptEnd
 
 .ChampInMakingText:
-	text "おーす！"
-	line "みらいの　チャンピオン！"
-
-	para "マチス　しょうさの　あだなは"
-	line "イナズマ　アメリカン！"
-
-	para "でんき　#　つかわせたら"
-	line "アメリカ　ナンバー１　らしいぜ！"
-
-	para "ひこう　タイプ　みず　タイプは"
-	line "あいしょうが　わるいぜ！"
-
-	para "マヒ　させられないよう"
-	line "きを　つけな！"
-
-	para "それと　マチスは　ようじん　ぶかい！"
-	line "かれの　へやは　ロック　されて"
-	cont "かんたんには　はいれないぜ！"
-	done
+	text_far _VermilionGymGymGuideChampInMakingText
+	text_end
 
 .BeatLTSurgeText:
-	text "ふー　こくさい　じあいに"
-	line "きんちょー　したぜ"
-	done
+	text_far _VermilionGymGymGuideBeatLTSurgeText
+	text_end

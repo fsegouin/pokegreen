@@ -78,7 +78,7 @@ GetMachineName::
 ; now get the machine number and convert it to text
 	ld a, [wNamedObjectIndex]
 	sub TM01 - 1
-	ld b, '０'
+	ld b, '0'
 .FirstDigit
 	sub 10
 	jr c, .SecondDigit
@@ -91,7 +91,7 @@ GetMachineName::
 	ld [de], a
 	inc de
 	pop af
-	ld b, '０'
+	ld b, '0'
 	add b
 	ld [de], a
 	inc de
@@ -105,9 +105,9 @@ GetMachineName::
 	ret
 
 TechnicalPrefix::
-	db "わざマシン"
+	db "TM   " ; わざマシン
 HiddenPrefix::
-	db "ひでんマシン"
+	db "HM    " ; ひでんマシン
 
 ; sets carry if item is HM, clears carry if item is not HM
 ; Input: a = item ID

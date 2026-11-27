@@ -107,22 +107,17 @@ Route16Gate1FGuardText:
 	jp TextScriptEnd
 
 .NoPedestriansAllowedText:
-	text "サイクリング　ロードは"
-	line "あるいて　すすむと　キケンです！"
-	cont "じてんしゃに　のって　きてね"
-	done
+	text_far _Route16Gate1FGuardNoPedestriansAllowedText
+	text_end
 
 .CyclingRoadExplanationText:
-	text "サイクリング　ロードは"
-	line "うみを　いく　さかみち！"
-	cont "かけおりると　きもち　いいよ！"
-	done
+	text_far _Route16Gate1FGuardCyclingRoadExplanationText
+	text_end
 
 Route16Gate1FGuardWaitUpText:
-	text "ちょっと　きみ　きみ！"
-	done
+	text_far _Route16Gate1FGuardWaitUpText
+	text_end
 
 Route16Gate1FGamblerText:
-	text "こんな　とこ　よく　きた！"
-	line "ごくろうな　こっちゃ！"
-	done
+	text_far _Route16Gate1FGamblerText
+	text_end

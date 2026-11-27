@@ -36,21 +36,8 @@ CinnabarGymQuiz::
 	jp TextScriptEnd
 
 CinnabarGymQuizIntroText:
-	text "#　クイズ！"
-
-	para "せいかい　すると　ドアが　あいて"
-	line "つぎへ　すすめます！"
-
-	para "まちがえたら　でしの　<TRAINER>と"
-	line "たたかって　いただきます！"
-
-	para "ここの　リーダーに　あう　まで"
-	line "#の　たいりょくを"
-	cont "とって　おきたいなら！"
-
-	para "がんばって　こたえて　ください！"
-	line "では　おこたえ　ください！"
-	prompt
+	text_far _CinnabarGymQuizIntroText
+	text_end
 
 CinnabarQuizQuestions:
 	dw CinnabarQuizQuestionsText1
@@ -61,38 +48,28 @@ CinnabarQuizQuestions:
 	dw CinnabarQuizQuestionsText6
 
 CinnabarQuizQuestionsText1:
-	text "#　キャタピーが　しんかすると"
-	line "バタフリーに　なる？"
-	done
+	text_far _CinnabarQuizQuestionsText1
+	text_end
 
 CinnabarQuizQuestionsText2:
-	text "#　リーグ　にんてい"
-	line "バッジは　ぜんぶで　９しゅるい？"
-	done
+	text_far _CinnabarQuizQuestionsText2
+	text_end
 
 CinnabarQuizQuestionsText3:
-	text "ニョロモは　３かい　しんかする"
-	line "#　である？"
-	done
+	text_far _CinnabarQuizQuestionsText3
+	text_end
 
 CinnabarQuizQuestionsText4:
-	text "かみなり　タイプの　わざを"
-	line "くりだした　とき"
-
-	para "じめん　タイプの　#には"
-	line "よく　きく？"
-	done
+	text_far _CinnabarQuizQuestionsText4
+	text_end
 
 CinnabarQuizQuestionsText5:
-	text "おなじ　レベルの　おなじ　#"
-	line "でも　つかまえる　たびに"
-	cont "つよさは　ちがう？"
-	done
+	text_far _CinnabarQuizQuestionsText5
+	text_end
 
 CinnabarQuizQuestionsText6:
-	text "「<TM>２８」とは"
-	line "「しねしねこうせん」である？"
-	done
+	text_far _CinnabarQuizQuestionsText6
+	text_end
 
 CinnabarGymGateFlagAction:
 	EventFlagAddress hl, EVENT_CINNABAR_GYM_GATE0_UNLOCKED
@@ -141,10 +118,7 @@ CinnabarGymQuiz_AskQuestion:
 
 CinnabarGymQuizCorrectText:
 	sound_get_item_1
-	text "あたり　です！"
-
-	para "さきへ　すすんで　いいです@"
-	text_promptbutton
+	text_far _CinnabarGymQuizCorrectText
 	text_asm
 	ldh a, [hBackupGymGateIndex]
 	AdjustEventBit EVENT_CINNABAR_GYM_GATE0_UNLOCKED, 0
@@ -161,8 +135,8 @@ CinnabarGymQuizCorrectText:
 	jp TextScriptEnd
 
 CinnabarGymQuizIncorrectText:
-	text "ばか　はずれです<⋯>"
-	prompt
+	text_far _CinnabarGymQuizIncorrectText
+	text_end
 
 UpdateCinnabarGymGateTileBlocks_::
 ; Update the overworld map with open floor blocks or locked gate blocks

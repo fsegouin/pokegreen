@@ -151,9 +151,8 @@ DisplayPokemartDialogue::
 	jp AfterDisplayingTextID
 
 PokemartGreetingText::
-	text "ようこそ！"
-	next "おさがしものですか？"
-	done
+	text_far _PokemartGreetingText
+	text_end
 
 LoadItemList::
 	ld a, 1
@@ -192,9 +191,8 @@ DisplayPokemonFaintedText::
 	jp AfterDisplayingTextID
 
 PokemonFaintedText::
-	text_ram wNameBuffer
-	text "は　ちからつきた"
-	done
+	text_far _PokemonFaintedText
+	text_end
 
 DisplayPlayerBlackedOutText::
 	ld hl, PlayerBlackedOutText
@@ -202,12 +200,8 @@ DisplayPlayerBlackedOutText::
 	jp HoldTextDisplayOpen
 
 PlayerBlackedOutText::
-	text "<PLAYER>の　てもとには"
-	line "たたかえる#が　もういない！"
-
-	para "<PLAYER>は"
-	line "めのまえが　まっくらに　なった！"
-	prompt
+	text_far _PlayerBlackedOutText
+	text_end
 
 DisplayRepelWoreOffText::
 	ld hl, RepelWoreOffText
@@ -215,5 +209,5 @@ DisplayRepelWoreOffText::
 	jp AfterDisplayingTextID
 
 RepelWoreOffText::
-	text "スプレーの　こうかがきれた"
-	done
+	text_far _RepelWoreOffText
+	text_end

@@ -3,9 +3,8 @@ DisplayOakLabLeftPoster:
 	tx_pre_jump PushStartText
 
 PushStartText::
-	text "スタート　ボタンを　プシュ！"
-	line "おすと　メニューが　ひらくなり"
-	done
+	text_far _PushStartText
+	text_end
 
 DisplayOakLabRightPoster:
 	call EnableAutoTextBoxDrawing
@@ -22,12 +21,9 @@ DisplayOakLabRightPoster:
 	jp PrintPredefTextID
 
 SaveOptionText::
-	text "セーブするには　#　レポート"
-	line "こまめに　かくと　いいなり"
-	done
+	text_far _SaveOptionText
+	text_end
 
 StrengthsAndWeaknessesText::
-	text "#は　タイプに　よって"
-	line "とくいな　タイプ"
-	cont "にがてな　タイプが　いるなり"
-	done
+	text_far _StrengthsAndWeaknessesText
+	text_end

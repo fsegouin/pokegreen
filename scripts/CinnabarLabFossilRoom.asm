@@ -83,38 +83,20 @@ CinnabarLabFossilRoomScientist1Text:
 	jr .done
 
 .Text:
-	text "はいー！"
-
-	para "わたしは　エラーイ　はかせ"
-
-	para "いつも　めずらしい　カセキ"
-	line "けんきゅう　してる　アルよ！"
-
-	para "あなた！"
-	line "いい　カセキ　もってるか？"
-	prompt
+	text_far _CinnabarLabFossilRoomScientist1Text
+	text_end
 
 .NoFossilsText:
-	text "もってない　アルね<⋯>"
-	done
+	text_far _CinnabarLabFossilRoomScientist1NoFossilsText
+	text_end
 
 .GoForAWalkText:
-	text "ちょっと　じかん　かかるよ！"
-
-	para "そこらへんを　すこし　"
-	line "ブラブラ　してくると　よろしー！"
-	done
+	text_far _CinnabarLabFossilRoomScientist1GoForAWalkText
+	text_end
 
 .FossilIsBackToLifeText:
-	text "おそいねー！"
-
-	para "もう　カセキ　いきかえったよー！"
-
-	para "やっぱり　カセキは"
-	line "@"
-	text_ram wStringBuffer
-	text "　だった　アルね！"
-	prompt
+	text_far _CinnabarLabFossilRoomScientist1FossilIsBackToLifeText
+	text_end
 
 CinnabarLabFossilRoomScientist2Text:
 	text_asm

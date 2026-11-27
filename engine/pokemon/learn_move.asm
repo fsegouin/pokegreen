@@ -174,55 +174,29 @@ TryingToLearn:
 	ret
 
 LearnedMove1Text:
-	text_ram wLearnMoveMonName
-	text "は　あたらしく"
-	line "@"
-	text_ram wStringBuffer
-	text "を　おぼえた！@"
+	text_far _LearnedMove1Text
 	sound_get_item_1 ; plays SFX_GET_ITEM_1 in the party menu (rare candy) and plays SFX_LEVEL_UP in battle
 	text_promptbutton
 	text_end
 
 WhichMoveToForgetText:
-	text "どの　わざを"
-	next "わすれさせたい？"
-	done
+	text_far _WhichMoveToForgetText
+	text_end
 
 AbandonLearningText:
-	text "それでは<⋯>　@"
-	text_ram wStringBuffer
-	text "を"
-	line "おぼえるのを　あきらめますか？"
-	done
+	text_far _AbandonLearningText
+	text_end
 
 DidNotLearnText:
-	text_ram wLearnMoveMonName
-	text "は　@"
-	text_ram wStringBuffer
-	text "を"
-	line "おぼえずに　おわった！"
-	prompt
+	text_far _DidNotLearnText
+	text_end
 
 TryingToLearnText:
-	text_ram wLearnMoveMonName
-	text "は　あたらしく"
-	line "@"
-	text_ram wStringBuffer
-	text "を　おぼえたい<⋯>！"
-
-	para "しかし　@"
-	text_ram wLearnMoveMonName
-	text "は　わざを　４つ"
-	line "おぼえるので　せいいっぱいだ！"
-
-	para "@"
-	text_ram wStringBuffer
-	text "の　かわりに"
-	line "ほかの　わざを　わすれさせますか？"
-	done
+	text_far _TryingToLearnText
+	text_end
 
 OneTwoAndText:
-	text "１　２の　<⋯>@"
+	text_far _OneTwoAndText
 	text_pause
 	text_asm
 	ld a, SFX_SWAP
@@ -231,21 +205,11 @@ OneTwoAndText:
 	ret
 
 PoofForgotAndText:
-	text "　ポカン！@"
+	text_far _PoofText
 	text_pause
-	text_start
-
-	para "@"
-	text_ram wLearnMoveMonName
-	text "は　@"
-	text_ram wNameBuffer
-	text "の"
-	line "つかいかたを　きれいに　わすれた！"
-
-	para "そして<⋯>！"
-	prompt
+	text_far _ForgotAndText
+	text_end
 
 HMCantDeleteText:
-	text "それは　たいせつなわざです"
-	line "わすれさせることは　できません！"
-	prompt
+	text_far _HMCantDeleteText
+	text_end

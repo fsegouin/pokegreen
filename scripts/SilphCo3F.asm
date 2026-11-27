@@ -79,15 +79,12 @@ SilphCo3FSilphWorkerMText:
 	jp TextScriptEnd
 
 .WhatShouldIDoText:
-	text "ぼく　シルフ　カンパニーの"
-	line "しゃいんです<⋯>　おろおろ"
-	done
+	text_far _SilphCo3FSilphWorkerMWhatShouldIDoText
+	text_end
 
 .YouSavedUsText:
-	text "<PLAYER>くんと"
-	line "#の　おかげで"
-	cont "ほんと　たすかったよ"
-	done
+	text_far _SilphCo3FSilphWorkerMYouSavedUsText
+	text_end
 
 SilphCo3FRocketText:
 	text_asm
@@ -96,19 +93,16 @@ SilphCo3FRocketText:
 	jp TextScriptEnd
 
 SilphCo3FRocketBattleText:
-	text "おれたちの　じゃまを　する"
-	line "やつは　じゃま　なのだ！"
-	done
+	text_far _SilphCo3FRocketBattleText
+	text_end
 
 SilphCo3FRocketEndBattleText:
-	text "まいった！"
-	prompt
+	text_far _SilphCo3FRocketEndBattleText
+	text_end
 
 SilphCo3FRocketAfterBattleText:
-	text "<⋯>　では　ヒントだ！"
-	line "しまってる　ドアの　カギは"
-	cont "カード　キーで　あけられる"
-	done
+	text_far _SilphCo3FRocketAfterBattleText
+	text_end
 
 SilphCo3FScientistText:
 	text_asm
@@ -117,20 +111,13 @@ SilphCo3FScientistText:
 	jp TextScriptEnd
 
 SilphCo3FScientistBattleText:
-	text "わたしは"
-	line "シルフ　カンパニーより"
-	cont "<ROCKET>に　みかた　する！"
-	done
+	text_far _SilphCo3FScientistBattleText
+	text_end
 
 SilphCo3FScientistEndBattleText:
-	text "やるねえ！"
-	prompt
+	text_far _SilphCo3FScientistEndBattleText
+	text_end
 
 SilphCo3FScientistAfterBattleText:
-	text "<⋯>　なに"
-
-	para "<ROCKET>の　れんちゅうが"
-	line "おもう　ぞんぶん"
-	cont "#の　けんきゅうを"
-	cont "させて　くれるって　いったんでね"
-	done
+	text_far _SilphCo3FScientistAfterBattleText
+	text_end

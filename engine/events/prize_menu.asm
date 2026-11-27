@@ -43,18 +43,16 @@ CeladonPrizeMenu::
 	ret
 
 RequireCoinCaseText:
-	text "コインケースを　もっていない！@"
-	text_waitbutton
+	text_far _RequireCoinCaseText
 	text_end
 
 ExchangeCoinsForPrizesText:
-	text "コインを"
-	line "けいひんと　こうかんするよ"
-	prompt
+	text_far _ExchangeCoinsForPrizesText
+	text_end
 
 WhichPrizeText:
-	text "なにと　こうかんする？"
-	done
+	text_far _WhichPrizeText
+	text_end
 
 GetPrizeMenuId:
 ; determine which one among the three prize texts has been selected using the text ID (stored in [hTextID])
@@ -159,10 +157,10 @@ PrintPrizePrice:
 	ret
 
 .CoinString:
-	db "コイン@"
+	db "COIN@"
 
 .CoinCounterString:
-	db "　　　　まい@"
+	db "      @"
 
 LoadCoinsToSubtract:
 	ld a, [wWhichPrize]
@@ -258,29 +256,23 @@ UnknownPrizeData:
 	db $00,$01,$00,$01,$00,$01,$00,$00,$01
 
 HereYouGoText: ; unreferenced
-	text "はい　どうぞ@"
-	text_waitbutton
+	text_far _HereYouGoText
 	text_end
 
 SoYouWantPrizeText:
-	text_ram wNameBuffer
-	text "で"
-	line "いいんだね？"
-	done
+	text_far _SoYouWantPrizeText
+	text_end
 
 SorryNeedMoreCoinsText:
-	text "おきゃくさん　コイン　たりないよ@"
-	text_waitbutton
+	text_far _SorryNeedMoreCoinsText
 	text_end
 
 PrizeRoomBagIsFullText:
-	text "おきゃくさん　もう　もてないよ@"
-	text_waitbutton
+	text_far _PrizeRoomBagIsFullText
 	text_end
 
 OhFineThenText:
-	text "あっ　そう@"
-	text_waitbutton
+	text_far _OhFineThenText
 	text_end
 
 GetPrizeMonLevel:

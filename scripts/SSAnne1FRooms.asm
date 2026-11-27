@@ -41,20 +41,16 @@ SSAnne1FRoomsGentleman1Text:
 	jp TextScriptEnd
 
 SSAnne1FRoomsGentleman1BattleText:
-	text "わたしは　たびびと<⋯>！"
-
-	para "たびさきで　とった　#　だけが"
-	line "わたしの　ともだち"
-	done
+	text_far _SSAnne1FRoomsGentleman1BattleText
+	text_end
 
 SSAnne1FRoomsGentleman1EndBattleText:
-	text "と<⋯>ともだちが<⋯>"
-	prompt
+	text_far _SSAnne1FRoomsGentleman1EndBattleText
+	text_end
 
 SSAnne1FRoomsGentleman1AfterBattleText:
-	text "あのね！"
-	line "ともだちは　だいじに　しなさい！"
-	done
+	text_far _SSAnne1FRoomsGentleman1AfterBattleText
+	text_end
 
 SSAnne1FRoomsGentleman2Text:
 	text_asm
@@ -63,19 +59,16 @@ SSAnne1FRoomsGentleman2Text:
 	jp TextScriptEnd
 
 SSAnne1FRoomsGentleman2BattleText:
-	text "む　きみは？　だまって　はいって"
-	line "しつれいな　こどもだ！"
-	done
+	text_far _SSAnne1FRoomsGentleman2BattleText
+	text_end
 
 SSAnne1FRoomsGentleman2EndBattleText:
-	text "ふん！"
-	line "れいぎを　しらんよ　きみは"
-	prompt
+	text_far _SSAnne1FRoomsGentleman2EndBattleText
+	text_end
 
 SSAnne1FRoomsGentleman2AfterBattleText:
-	text "わたしは　ひとりで　いたいんだ"
-	line "でて　いって　くれ！"
-	done
+	text_far _SSAnne1FRoomsGentleman2AfterBattleText
+	text_end
 
 SSAnne1FRoomsYoungsterText:
 	text_asm
@@ -84,22 +77,16 @@ SSAnne1FRoomsYoungsterText:
 	jp TextScriptEnd
 
 SSAnne1FRoomsYoungsterBattleText:
-	text "ぼくは　#　だいすきだ！"
-	line "きみも　#　やるの！"
-	done
+	text_far _SSAnne1FRoomsYoungsterBattleText
+	text_end
 
 SSAnne1FRoomsYoungsterEndBattleText:
-	text "うわあ！"
-	line "つよいんだ　きみって"
-	prompt
+	text_far _SSAnne1FRoomsYoungsterEndBattleText
+	text_end
 
 SSAnne1FRoomsYoungsterAfterBattleText:
-	text "ね　ね！"
-	line "ぼくと　ともだちに　なってよ！"
-
-	para "それでね！"
-	line "#　こうかんとか　しようよ"
-	done
+	text_far _SSAnne1FRoomsYoungsterAfterBattleText
+	text_end
 
 SSAnne1FRoomsCooltrainerFText:
 	text_asm
@@ -108,55 +95,40 @@ SSAnne1FRoomsCooltrainerFText:
 	jp TextScriptEnd
 
 SSAnne1FRoomsCooltrainerFBattleText:
-	text "あたしが　せかい　じゅうから"
-	line "あつめた　#　みてー！"
-	done
+	text_far _SSAnne1FRoomsCooltrainerFBattleText
+	text_end
 
 SSAnne1FRoomsCooltrainerFEndBattleText:
-	text "いやーん！"
-	line "せかいの　#　なのに<⋯>"
-	prompt
+	text_far _SSAnne1FRoomsCooltrainerFEndBattleText
+	text_end
 
 SSAnne1FRoomsCooltrainerFAfterBattleText:
-	text "もう<⋯>！　わたしの"
-	line "#　こんなに　しちゃって！"
-
-	para "#　センターで"
-	line "げんきに　してきて　ほしいわ！"
-	done
+	text_far _SSAnne1FRoomsCooltrainerFAfterBattleText
+	text_end
 
 SSAnne1FRoomsGirl1Text:
-	text "ねぇ　ボーイさん！"
-	line "わたし　ケーキが　たべたいの"
-	cont "ミルフィーユを　おねがい！"
-	done
+	text_far _SSAnne1FRoomsGirl1Text
+	text_end
 
 SSAnne1FRoomsMiddleAgedManText:
-	text "ふねで　かいがい　りょこう　なんて"
-	line "ゆうがで　いいよー！"
-	done
+	text_far _SSAnne1FRoomsMiddleAgedManText
+	text_end
 
 SSAnne1FRoomsLittleGirlText:
-	text "あたしと　プクリンは"
-	line "ずーっと　いっしょ　なの！"
-	done
+	text_far _SSAnne1FRoomsLittleGirlText
+	text_end
 
 SSAnne1FRoomsWigglytuffText:
-	text "プクリン『ぷう　ぷぷうー@"
+	text_far _SSAnne1FRoomsWigglytuffText
 	text_asm
 	ld a, WIGGLYTUFF
 	call PlayCry
 	jp TextScriptEnd
 
 SSAnne1FRoomsGirl2Text:
-	text "わたくし　こども　たちと"
-	line "せかいを　まわって　ますの　おほほ"
-	done
+	text_far _SSAnne1FRoomsGirl2Text
+	text_end
 
 SSAnne1FRoomsGentleman3Text:
-	text "しー<⋯>！"
-	line "わたしは　こくさい　けいさつ！"
-
-	para "<ROCKET>の　わるだくみを"
-	line "おって　いる　ところだ！"
-	done
+	text_far _SSAnne1FRoomsGentleman3Text
+	text_end

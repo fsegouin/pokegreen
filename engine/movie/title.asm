@@ -296,7 +296,7 @@ DrawPlayerCharacter:
 ClearBothBGMaps:
 	ld hl, vBGMap0
 	ld bc, 2 * TILEMAP_AREA
-	ld a, '　'
+	ld a, ' '
 	jp FillMemory
 
 LoadTitleMonSprite:
@@ -354,7 +354,7 @@ IF DEF(_GREEN)
 ENDC
 
 DebugNewGamePlayerName:
-	db "やまぐち@"
+	db "YAMA@" ; やまぐち
 
 DebugNewGameRivalName:
-	db "いしはら@"
+	db "ISHI@" ; いしはら

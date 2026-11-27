@@ -80,6 +80,5 @@ RocketHideoutElevatorText:
 	jp TextScriptEnd
 
 .AppearsToNeedKeyText:
-	text "カギが　ひつよう　みたいだな@"
-	text_waitbutton
+	text_far _RocketHideoutElevatorAppearsToNeedKeyText
 	text_end

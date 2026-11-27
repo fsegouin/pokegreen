@@ -47,135 +47,135 @@ CreditsTextPointers:
 	assert_table_length NUM_CRED_STRINGS
 
 .CredStaff:
-	db "スタッフ@"
+	db "STAFF@"
 .CredTajiri:
-	db "たじり　さとし@"
+	db "SATOSHI TAJIRI@"
 .CredOota:
-	db "おおた　たけのり@"
+	db "TAKENORI OOTA@"
 .CredMorimoto:
-	db "もりもと　しげき@"
+	db "SHIGEKI MORIMOTO@"
 .CredWatanabe:
-	db "わたなべ　てつや@"
+	db "TETSUYA WATANABE@"
 .CredMasuda:
-	db "ますだ　じゅんいち@"
+	db "JUNICHI MASUDA@"
 .CredNisino:
-	db "にしの　こうじ@"
+	db "KOHJI NISINO@"
 .CredSugimori:
-	db "すぎもり　けん@"
+	db "KEN SUGIMORI@"
 .CredNishida:
-	db "にしだ　あつこ@"
+	db "ATSUKO NISHIDA@"
 .CredMiyamoto:
-	db "みやもと　しげる@"
+	db "SHIGERU MIYAMOTO@"
 .CredKawaguchi:
-	db "かわぐち　たかし@"
+	db "TAKASHI KAWAGUCHI@"
 .CredIshihara:
-	db "いしはら　つねかず@"
+	db "TSUNEKAZU ISHIHARA@"
 .CredYamauchi:
-	db "やまうち　ひろし@"
+	db "HIROSHI YAMAUCHI@"
 .CredZinnai:
-	db "じんない　ひろゆき@"
+	db "HIROYUKI ZINNAI@"
 .CredHishida:
-	db "ひしだ　たつや@"
+	db "TATSUYA HISHIDA@"
 .CredSakai:
-	db "さかい　やすひろ@"
+	db "YASUHIRO SAKAI@"
 .CredYamaguchi:
-	db "やまぐち　わたる@"
+	db "WATARU YAMAGUCHI@"
 .CredYamamoto:
-	db "やまもと　かずゆき@"
+	db "KAZUYUKI YAMAMOTO@"
 .CredTaniguchi:
-	db "たにぐち　りょうすけ@"
+	db "RYOHSUKE TANIGUCHI@"
 .CredNonomura:
-	db "ののむら　ふみひろ@"
+	db "FUMIHIRO NONOMURA@"
 .CredFuziwara:
-	db "ふじわら　もとふみ@"
+	db "MOTOFUMI FUZIWARA@"
 .CredMatsusima:
-	db "まつしま　けんじ@"
+	db "KENJI MATSUSIMA@"
 .CredTomisawa:
-	db "とみさわ　あきひと@"
+	db "AKIHITO TOMISAWA@"
 .CredKawamoto:
-	db "かわもと　ひろし@"
+	db "HIROSHI KAWAMOTO@"
 .CredKakei:
-	db "かけい　あきよし@"
+	db "AKIYOSHI KAKEI@"
 .CredTsuchiya:
-	db "つちや　かづき@"
+	db "KAZUKI TSUCHIYA@"
 .CredNakamura:
-	db "なかむら　たけお@"
+	db "TAKEO NAKAMURA@"
 .CredYuda:
-	db "ゆだ　まさみつ@"
+	db "MASAMITSU YUDA@"
 .CredMon:
-	db "ポケットモンスター@"
+	db "POCKET MONSTERS@"
 .CredDirector:
-	db "ディレクター@"
+	db "DIRECTOR@"
 .CredProgrammers:
-	db "プログラム@"
+	db "PROGRAMMERS@"
 .CredCharDesign:
-	db "キャラクターデザイン@"
+	db "CHARACTER DESIGN@"
 .CredMusic:
-	db "おんがく@"
+	db "MUSIC@"
 .CredSoundEffects:
-	db "サウンド　エフェクト@"
+	db "SOUND EFFECTS@"
 .CredGameDesign:
-	db "ゲームデザイン@"
+	db "GAME DESIGN@"
 .CredMonsterDesign:
-	db "モンスター　デザイン@"
+	db "MONSTER DESIGN@"
 .CredGameScene:
-	db "シナリオ@"
+	db "GAME SCENARIO@"
 .CredParam:
-	db "パラメータ　せってい@"
+	db "PARAMETRIC DESIGN@"
 .CredMap:
-	db "マップ　デザイン@"
+	db "MAP DESIGN@"
 .CredTest:
-	db "デバッグ　プレイ@"
+	db "PRODUCT TESTING@"
 .CredSpecial:
-	db "スペシャル·サンクス@"
+	db "SPECIAL THANKS@"
 .CredProducers:
-	db "プロデューサー@"
+	db "PRODUCERS@"
 .CredExecutive:
-	db "エグゼクティブ　プロデューサー@"
+	db "EXECUTIVE PRODUCER@"
 
 CreditsTextOffsets:
 	table_width 1
-	db -1
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -4
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
-	db -3
 	db -2
-	db -4
-	db -1
-	db -4
-	db -3
-	db -4
-	db -2
-	db -4
-	db -3
-	db -3
-	db -4
-	db -3
 	db -6
+	db -6
+	db -7
+	db -7
+	db -6
+	db -5
+	db -5
+	db -6
+	db -7
+	db -8
+	db -8
+	db -7
+	db -7
+	db -7
+	db -6
+	db -7
+	db -8
+	db -8
+	db -8
+	db -7
+	db -7
+	db -7
+	db -7
+	db -6
+	db -7
+	db -6
+	db -6
+	db -7
+	db -3
+	db -5
+	db -7
+	db -2
+	db -6
+	db -5
+	db -6
+	db -6
+	db -8
+	db -4
+	db -7
+	db -6
+	db -4
+	db -8
 	assert_table_length NUM_CRED_STRINGS

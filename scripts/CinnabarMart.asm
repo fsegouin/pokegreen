@@ -8,12 +8,9 @@ CinnabarMart_TextPointers:
 	dw_const CinnabarMartScientistText,    TEXT_CINNABARMART_SCIENTIST
 
 CinnabarMartSilphWorkerFText:
-	text "プラスパワーは　ないのかしら"
-	line "#の　こうげきりょくを"
-	cont "たかめるから　すきなのに"
-	done
+	text_far _CinnabarMartSilphWorkerFText
+	text_end
 
 CinnabarMartScientistText:
-	text "いざ　という　ときの　ために"
-	line "どうぐは　おおめに　かうべきだね"
-	done
+	text_far _CinnabarMartScientistText
+	text_end

@@ -289,17 +289,13 @@ RocketHideoutB2FRocketText:
 	jp TextScriptEnd
 
 RocketHideoutB2FRocketBattleText:
-	text "シルフスコープを　つかうと"
-	line "みえない　ゆうれいも　みえるって"
-	cont "ボスが　いってたぞ"
-	done
+	text_far _RocketHideoutB2FRocketBattleText
+	text_end
 
 RocketHideoutB2FRocketEndBattleText:
-	text "まいった！"
-	prompt
+	text_far _RocketHideoutB2FRocketEndBattleText
+	text_end
 
 RocketHideoutB2FRocketAfterBattleText:
-	text "<ROCKET>の　ほんぶは"
-	line "ちか　４かい　まで　ある"
-	cont "ボスまで　たどり　つけるかな？"
-	done
+	text_far _RocketHideoutB2FRocketAfterBattleText
+	text_end

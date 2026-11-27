@@ -121,7 +121,7 @@ HandlePokedexSideMenu:
 	push bc
 	hlcoord 0, 3
 	ld de, 20
-	lb bc, '　', 13
+	lb bc, ' ', 13
 	call DrawTileLine ; cover up the menu cursor in the pokemon list
 	pop bc
 	ret
@@ -233,7 +233,7 @@ HandlePokedexListMenu:
 	ld hl, wPokedexOwned
 	call IsPokemonBitSet
 	pop hl
-	ld a, '　'
+	ld a, ' '
 	jr z, .writeTile
 	ld a, $72 ; pokeball tile
 .writeTile
@@ -245,7 +245,7 @@ HandlePokedexListMenu:
 	ld de, .dashedLine ; print a dashed line in place of the name if the player hasn't seen the pokemon
 	jr .skipGettingName
 .dashedLine ; for unseen pokemon in the list
-	db "ーーーーー@"
+	db "-----@"
 .getPokemonName
 	call PokedexToIndex
 	call GetMonName
@@ -342,19 +342,19 @@ DrawPokedexVerticalLine:
 	ret
 
 PokedexSeenText:
-	db "みつけたかず@"
+	db "SEEN@"
 
 PokedexOwnText:
-	db "つかまえたかず@"
+	db "OWN@"
 
 PokedexContentsText:
-	db "もくじ@"
+	db "CONTENTS@"
 
 PokedexMenuItemsText:
-	db   "データをみる"
-	next "なきごえ"
-	next "ぶんぷをみる"
-	next "やめる@"
+	db   "DATA"
+	next "CRY"
+	next "AREA"
+	next "QUIT@"
 
 ; tests if a pokemon's bit is set in the seen or owned pokemon bit fields
 ; INPUT:
@@ -462,7 +462,7 @@ ShowPokedexDataInternal:
 	hlcoord 2, 8
 	ld a, '№'
 	ld [hli], a
-	ld a, '．'
+	ld a, '<DOT>'
 	ld [hli], a
 	ld de, wPokedexNum
 	lb bc, LEADING_ZEROES | 1, 3
@@ -489,12 +489,12 @@ ShowPokedexDataInternal:
 	pop af
 	cp 10
 	jr nc, .skipZero
-	ld [hl], '０' ; if the height is less than 1 m, put a 0 before the decimal point
+	ld [hl], '0' ; if the height is less than 1 m, put a 0 before the decimal point
 .skipZero
 	inc hl
 	ld a, [hli]
 	ld [hld], a ; make space for the decimal point by moving the last digit forward one tile
-	ld [hl], '．'
+	ld [hl], '<DOT>'
 
 ; now print the weight (weight is stored in tenths of kg internally, 2-byte long)
 	inc de
@@ -522,12 +522,12 @@ ShowPokedexDataInternal:
 	ldh a, [hDexWeight]
 	sbc 0
 	jr nc, .next
-	ld [hl], '０' ; if the weight is less than 1 kg, put a 0 before the decimal point
+	ld [hl], '0' ; if the weight is less than 1 kg, put a 0 before the decimal point
 .next
 	inc hl
 	ld a, [hli]
 	ld [hld], a ; make space for the decimal point by moving the last digit forward one tile
-	ld [hl], '．' ; decimal point tile
+	ld [hl], '<DOT>' ; decimal point tile
 	pop af
 	ldh [hDexWeight + 1], a ; restore original value of [hDexWeight + 1]
 	pop af
@@ -564,11 +564,13 @@ ShowPokedexDataInternal:
 	ret
 
 HeightWeightText:
-	db   "たかさ　　？？？ｍ"
-	next "おもさ　　？？？ｋｇ@"
+	db   "HT   ???m"
+	next "WT   ???kg@"
 
+; The Japanese species names are followed by "#" (ポケモン). English species
+; names fill the line on their own, as in pokered.
 PokeText:
-	db "#@"
+	db "@"
 
 ; horizontal line that divides the pokedex text description from the rest of the data
 PokedexDataDividerLine:

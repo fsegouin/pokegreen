@@ -36,51 +36,25 @@ FuchsiaGoodRodHouseFishingGuruText:
 	jp TextScriptEnd
 
 .Text:
-	text "わしは　つりおやじの　あに　じゃ！"
-
-	para "もう　しぬほど"
-	line "つりが　すき　なんだが"
-
-	para "きみは　つり　すき　かな？"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruText
+	text_end
 
 .ReceivedGoodRodText:
-	text "そうか！"
-	line "きみとは　きが　あいそうだ！"
-
-	para "これ　あげるから"
-	line "きみも　つり　まくりなさいよ！"
-
-	para "<PLAYER>は　つりおやじから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_item_1
+	text_far _FuchsiaGoodRodHouseFishingGuruReceivedGoodRodText
 	text_end
 
 .UnusedText:
-	para "つり　こそ"
-	line "おとこの　ロマン　だ！"
-
-	para "へぼいつりざおは"
-	line "コイキングしか　つれ　なんだが"
-	line "この　いいつりざおなら"
-	line "もっと　いいもんが　つれるんじゃ！"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruUnusedText
+	text_end
 
 .ThatsSoDisappointingText:
-	text "なんじゃ<⋯>　がっかりだ"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruThatsSoDisappointingText
+	text_end
 
 .HowAreTheFishText:
-	text "やー　<PLAYER>くん！"
-
-	para "つり　まくっとる　かね！"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruHowAreTheFishText
+	text_end
 
 .NoRoomText:
-	text "ありゃー！"
-
-	para "いいもの　あげようと　したのに"
-	line "にもつが　いっぱいじゃ！"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruNoRoomText
+	text_end

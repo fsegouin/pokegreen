@@ -227,57 +227,45 @@ DisplayPokemartDialogue_::
 	ret
 
 PokemartBuyingGreetingText:
-	text "ゆっくり　ごらんになって　ください"
-	done
+	text_far _PokemartBuyingGreetingText
+	text_end
 
 PokemartTellBuyPriceText:
-	text_ram wStringBuffer
-	text "ですね"
-	line "@"
-	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text "円に　なりますが？"
-	done
+	text_far _PokemartTellBuyPriceText
+	text_end
 
 PokemartBoughtItemText:
-	text "はい　どうぞ"
-	line "まいど　ありがとう　ございます"
-	prompt
+	text_far _PokemartBoughtItemText
+	text_end
 
 PokemartNotEnoughMoneyText:
-	text "おかねが　たりないようですね"
-	prompt
+	text_far _PokemartNotEnoughMoneyText
+	text_end
 
 PokemartItemBagFullText:
-	text "それいじょう　もちきれませんね"
-	line "いらないモノを　せいりしてください"
-	prompt
+	text_far _PokemartItemBagFullText
+	text_end
 
 PokemonSellingGreetingText:
-	text "どれを　うっていただけますか？"
-	done
+	text_far _PokemonSellingGreetingText
+	text_end
 
 PokemartTellSellPriceText:
-	text "それでしたら　@"
-	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text "円で　"
-	line "おひきとりいたしましょう"
-	done
+	text_far _PokemartTellSellPriceText
+	text_end
 
 PokemartItemBagEmptyText:
-	text "かいとれる　しなものは"
-	line "おもちで　ないようです"
-	prompt
+	text_far _PokemartItemBagEmptyText
+	text_end
 
 PokemartUnsellableItemText:
-	text "<⋯>そのしなものに　おねだんを"
-	line "おつけするわけには　まいりません"
-	prompt
+	text_far _PokemartUnsellableItemText
+	text_end
 
 PokemartThankYouText:
-	text "ありがとう　ございました"
-	done
+	text_far _PokemartThankYouText
+	text_end
 
 PokemartAnythingElseText:
-	text "そのほかに　わたくしどもで"
-	line "おちからに　なれることは？"
-	done
+	text_far _PokemartAnythingElseText
+	text_end

@@ -52,19 +52,16 @@ Route17Biker1Text:
 	jp TextScriptEnd
 
 Route17Biker1BattleText:
-	text "こども　あいてに　たたかっても"
-	line "しょうきんは　たまらねえ！"
-	done
+	text_far _Route17Biker1BattleText
+	text_end
 
 Route17Biker1EndBattleText:
-	text "もえつきたぜ"
-	prompt
+	text_far _Route17Biker1EndBattleText
+	text_end
 
 Route17Biker1AfterBattleText:
-	text "サイクリング　ロードは"
-	line "おとしものが　おおい！"
-	cont "ひろって　うれば　もうかるぜえ"
-	done
+	text_far _Route17Biker1AfterBattleText
+	text_end
 
 Route17Biker2Text:
 	text_asm
@@ -73,18 +70,16 @@ Route17Biker2Text:
 	jp TextScriptEnd
 
 Route17Biker2BattleText:
-	text "たいりょく　には"
-	line "じしん　あるぜえ<⋯>　こいよ！"
-	done
+	text_far _Route17Biker2BattleText
+	text_end
 
 Route17Biker2EndBattleText:
-	text "ぼよよーん！"
-	prompt
+	text_far _Route17Biker2EndBattleText
+	text_end
 
 Route17Biker2AfterBattleText:
-	text "ついでに"
-	line "おなかでも　さわって　みるか"
-	done
+	text_far _Route17Biker2AfterBattleText
+	text_end
 
 Route17Biker3Text:
 	text_asm
@@ -93,17 +88,16 @@ Route17Biker3Text:
 	jp TextScriptEnd
 
 Route17Biker3BattleText:
-	text "セキチク　シティに　いくのか？"
-	done
+	text_far _Route17Biker3BattleText
+	text_end
 
 Route17Biker3EndBattleText:
-	text "あひょー！"
-	prompt
+	text_far _Route17Biker3EndBattleText
+	text_end
 
 Route17Biker3AfterBattleText:
-	text "くだりざか　いっきに　おりると"
-	line "きもち　いいぜ！"
-	done
+	text_far _Route17Biker3AfterBattleText
+	text_end
 
 Route17Biker4Text:
 	text_asm
@@ -112,18 +106,16 @@ Route17Biker4Text:
 	jp TextScriptEnd
 
 Route17Biker4BattleText:
-	text "おれたち　ぼうそう　ぞく！"
-	line "なく　こも　だまらせるぜ！"
-	done
+	text_far _Route17Biker4BattleText
+	text_end
 
 Route17Biker4EndBattleText:
-	text "がまん　ならねえ"
-	prompt
+	text_far _Route17Biker4EndBattleText
+	text_end
 
 Route17Biker4AfterBattleText:
-	text "なかなか<⋯>"
-	line "どきょう　ある　じゃねえか"
-	done
+	text_far _Route17Biker4AfterBattleText
+	text_end
 
 Route17Biker5Text:
 	text_asm
@@ -132,18 +124,16 @@ Route17Biker5Text:
 	jp TextScriptEnd
 
 Route17Biker5BattleText:
-	text "うりゃあ！"
-	line "ビリリダマに　しびれろ！"
-	done
+	text_far _Route17Biker5BattleText
+	text_end
 
 Route17Biker5EndBattleText:
-	text "ぐおッ<⋯>！"
-	prompt
+	text_far _Route17Biker5EndBattleText
+	text_end
 
 Route17Biker5AfterBattleText:
-	text "この　ビリリダマは"
-	line "むじん　はつでんしょで　とったぜ"
-	done
+	text_far _Route17Biker5AfterBattleText
+	text_end
 
 Route17Biker6Text:
 	text_asm
@@ -152,19 +142,16 @@ Route17Biker6Text:
 	jp TextScriptEnd
 
 Route17Biker6BattleText:
-	text "おれの　#　レベル　あげても"
-	line "なかなか　しんか　しないぜえ！"
-	done
+	text_far _Route17Biker6BattleText
+	text_end
 
 Route17Biker6EndBattleText:
-	text "この　やろ！"
-	prompt
+	text_far _Route17Biker6EndBattleText
+	text_end
 
 Route17Biker6AfterBattleText:
-	text "そういえば　#に　よって"
-	line "いしを　かざすと"
-	cont "しんか　するかも　しれないぜえ"
-	done
+	text_far _Route17Biker6AfterBattleText
+	text_end
 
 Route17Biker7Text:
 	text_asm
@@ -173,18 +160,16 @@ Route17Biker7Text:
 	jp TextScriptEnd
 
 Route17Biker7BattleText:
-	text "ひとあせ　かいて　やせるかあ！"
-	done
+	text_far _Route17Biker7BattleText
+	text_end
 
 Route17Biker7EndBattleText:
-	text "だあ！"
-	line "あつい　たたかい　だぜえ"
-	prompt
+	text_far _Route17Biker7EndBattleText
+	text_end
 
 Route17Biker7AfterBattleText:
-	text "あせ　かいて"
-	line "すこし　やせた　きが　するぜえ"
-	done
+	text_far _Route17Biker7AfterBattleText
+	text_end
 
 Route17Biker8Text:
 	text_asm
@@ -193,18 +178,16 @@ Route17Biker8Text:
 	jp TextScriptEnd
 
 Route17Biker8BattleText:
-	text "つっぱる　ことが"
-	line "おとこの　くんしょうだぜえ！"
-	done
+	text_far _Route17Biker8BattleText
+	text_end
 
 Route17Biker8EndBattleText:
-	text "がーッ！"
-	prompt
+	text_far _Route17Biker8EndBattleText
+	text_end
 
 Route17Biker8AfterBattleText:
-	text "おとこ　だったら"
-	line "しんじる　みちを　いけえ！"
-	done
+	text_far _Route17Biker8AfterBattleText
+	text_end
 
 Route17Biker9Text:
 	text_asm
@@ -213,18 +196,16 @@ Route17Biker9Text:
 	jp TextScriptEnd
 
 Route17Biker9BattleText:
-	text "いかす　じてんしゃだな！"
-	line "のりごこちは　どうだ？"
-	done
+	text_far _Route17Biker9BattleText
+	text_end
 
 Route17Biker9EndBattleText:
-	text "くそう！"
-	prompt
+	text_far _Route17Biker9EndBattleText
+	text_end
 
 Route17Biker9AfterBattleText:
-	text "さかみちでの　ハンドル　さばき"
-	line "むずかしい　だろ！"
-	done
+	text_far _Route17Biker9AfterBattleText
+	text_end
 
 Route17Biker10Text:
 	text_asm
@@ -233,54 +214,37 @@ Route17Biker10Text:
 	jp TextScriptEnd
 
 Route17Biker10BattleText:
-	text "<⋯>　だりいよ<⋯>　ねみいよ"
-	line "めんどくせえ<⋯>！"
-	done
+	text_far _Route17Biker10BattleText
+	text_end
 
 Route17Biker10EndBattleText:
-	text "おわったか"
-	prompt
+	text_far _Route17Biker10EndBattleText
+	text_end
 
 Route17Biker10AfterBattleText:
-	text "もう　バックレて　ねてえよ"
-	done
+	text_far _Route17Biker10AfterBattleText
+	text_end
 
 Route17NoticeSign1Text:
-	text "チラシが　はってある！"
-
-	para "<⋯>　どうぐ　なげすて　ちゅうい！"
-	done
+	text_far _Route17NoticeSign1Text
+	text_end
 
 Route17TrainerTips1Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "おなじ　#　おなじ　レベルでも"
-	line "とるたびに　パラメータが　すこし"
-	cont "ちがってて<⋯>　そだつと"
-	cont "ちがいが　おおきく　なる！"
-	done
+	text_far _Route17TrainerTips1Text
+	text_end
 
 Route17TrainerTips2Text:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "ボタンを　おしてれば"
-	line "さかみちでも　じてんしゃの"
-	cont "タイヤが　すべらない！"
-	done
+	text_far _Route17TrainerTips2Text
+	text_end
 
 Route17SignText:
-	text "ここは　１７ばん　どうろ"
-	line "タマムシ　<⋯>　セキチク"
-	done
+	text_far _Route17SignText
+	text_end
 
 Route17NoticeSign2Text:
-	text "チラシが　はってある！"
-
-	para "ゲームを　なげるな！"
-	line "モンスターボールを　なげろ！"
-	done
+	text_far _Route17NoticeSign2Text
+	text_end
 
 Route17CyclingRoadEndsSignText:
-	text "サイクリング　ロード"
-	line "<⋯>　さかみちは　ここまで！"
-	done
+	text_far _Route17CyclingRoadEndsSignText
+	text_end

@@ -3,9 +3,8 @@ PrintTrashText:
 	tx_pre_jump VermilionGymTrashText
 
 VermilionGymTrashText::
-	text "ガサゴソ<⋯>！"
-	line "なかは　ゴミ　ばっかり！"
-	done
+	text_far _VermilionGymTrashText
+	text_end
 
 GymTrashScript:
 	call EnableAutoTextBoxDrawing
@@ -52,8 +51,9 @@ GymTrashScript:
 ; but if the mask and random number don't have any 1 bits in common, then
 ; the result of the AND will be 0. When 1 is subtracted from that, the value
 ; will become $ff. This will result in 255 being added to hl, which will cause
-; hl to point to one of the bytes in VermilionGymTrashSuccessText3 or
-; VermilionGymTrashFailText. These are:
+; hl to point to one of the bytes in GymTrashCanUnderflowBytes (in the original,
+; these were bytes of VermilionGymTrashSuccessText3 or VermilionGymTrashFailText).
+; These are:
 ; $51, $7F, $13, $DE, $CB, $50, $3E, $CD, $0F, $8E, $B6, $7F, $E7, $7F, $13.
 ; In case of underflow, the 2nd lock will be in any of the cans 0, 1, 3, 6, 7,
 ; 11, 13, 14 or 15, depending on where the first lock is located,
@@ -131,13 +131,7 @@ GymTrashCans:
 	db 2, 11, 13,  0,  0 ; 14
 
 VermilionGymTrashSuccessText1::
-	text "ガサゴソ<⋯>！"
-	line "おっと！　ゴミばこの　そこに"
-	cont "スイッチが　あった！"
-	cont "おして　みよう！　<⋯>　ポチッとな"
-
-	para "でんどうドアの"
-	line "だい１　ロックが　はずれた！@"
+	text_far _VermilionGymTrashSuccessText1
 	text_asm
 	call WaitForSoundToFinish
 	ld a, SFX_SWITCH
@@ -147,11 +141,8 @@ VermilionGymTrashSuccessText1::
 
 ; unused
 VermilionGymTrashSuccessText2::
-	text "ガサゴソ<⋯>！"
-	line "おっと！　ゴミばこの　そこに"
-	cont "また　スイッチが　あった！"
-	cont "おして　みよう！　<⋯>　ポチッとな"
-	prompt
+	text_far _VermilionGymTrashSuccessText2
+	text_end
 
 ; unused
 VermilionGymTrashSuccessPlaySfx:
@@ -163,11 +154,7 @@ VermilionGymTrashSuccessPlaySfx:
 	jp TextScriptEnd
 
 VermilionGymTrashSuccessText3::
-	text "でんどうドアの"
-	line "だい２　ロックが　はずれた！"
-
-	para "おおきな　でんどうドアが"
-	line "かんぜんに　ひらいた！@"
+	text_far _VermilionGymTrashSuccessText3
 	text_asm
 	call WaitForSoundToFinish
 	ld a, SFX_GO_INSIDE
@@ -176,13 +163,31 @@ VermilionGymTrashSuccessText3::
 	jp TextScriptEnd
 
 VermilionGymTrashFailText::
-	text "ガサゴソ<⋯>！"
-	line "なかは　ゴミ　ばっかり！"
-	cont "あッ！　でんどうドアの"
-	cont "ロックが　もどって　しまった！@"
+	text_far _VermilionGymTrashFailText
 	text_asm
 	call WaitForSoundToFinish
 	ld a, SFX_DENIED
 	call PlaySound
 	call WaitForSoundToFinish
 	jp TextScriptEnd
+
+GymTrashCanUnderflowBytes:
+; The underflow bug in GymTrashScript reads the byte at GymTrashCans + 256 + 5 * n,
+; n being the trash can with the first lock. Keep the bytes the original read
+; there, so the second lock is placed in the same trash cans.
+	ds 256 - (@ - GymTrashCans)
+	db $51, 0, 0, 0, 0 ; 0
+	db $7F, 0, 0, 0, 0 ; 1
+	db $13, 0, 0, 0, 0 ; 2
+	db $DE, 0, 0, 0, 0 ; 3
+	db $CB, 0, 0, 0, 0 ; 4
+	db $50, 0, 0, 0, 0 ; 5
+	db $3E, 0, 0, 0, 0 ; 6
+	db $CD, 0, 0, 0, 0 ; 7
+	db $0F, 0, 0, 0, 0 ; 8
+	db $8E, 0, 0, 0, 0 ; 9
+	db $B6, 0, 0, 0, 0 ; 10
+	db $7F, 0, 0, 0, 0 ; 11
+	db $E7, 0, 0, 0, 0 ; 12
+	db $7F, 0, 0, 0, 0 ; 13
+	db $13 ; 14

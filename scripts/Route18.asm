@@ -34,19 +34,16 @@ Route18CooltrainerM1Text:
 	jp TextScriptEnd
 
 Route18CooltrainerM1BattleText:
-	text "こういう　くさむらを　みつけては"
-	line "あたらしい　#　いないか"
-	cont "さがしてるのさ！"
-	done
+	text_far _Route18CooltrainerM1BattleText
+	text_end
 
 Route18CooltrainerM1EndBattleText:
-	text "あう<⋯>！"
-	prompt
+	text_far _Route18CooltrainerM1EndBattleText
+	text_end
 
 Route18CooltrainerM1AfterBattleText:
-	text "じてんしゃ　もって　いたら"
-	line "ぼくも　サイクリング　したい"
-	done
+	text_far _Route18CooltrainerM1AfterBattleText
+	text_end
 
 Route18CooltrainerM2Text:
 	text_asm
@@ -55,20 +52,16 @@ Route18CooltrainerM2Text:
 	jp TextScriptEnd
 
 Route18CooltrainerM2BattleText:
-	text "クルック<⋯>ッ！"
-	line "どう？　ぼくの　ゆびぶえ！"
-	done
+	text_far _Route18CooltrainerM2BattleText
+	text_end
 
 Route18CooltrainerM2EndBattleText:
-	text "きじも　なかずば"
-	line "うたれまいに　って　ことか"
-	prompt
+	text_far _Route18CooltrainerM2EndBattleText
+	text_end
 
 Route18CooltrainerM2AfterBattleText:
-	text "うみが　ちかい　から"
-	line "しゅうまつは　うみどり　#"
-	cont "つかまえに　くるよ"
-	done
+	text_far _Route18CooltrainerM2AfterBattleText
+	text_end
 
 Route18CooltrainerM3Text:
 	text_asm
@@ -77,27 +70,21 @@ Route18CooltrainerM3Text:
 	jp TextScriptEnd
 
 Route18CooltrainerM3BattleText:
-	text "この　あたりは"
-	line "ぼくらの　なわばりだ！"
-	cont "ちかよらないで　ほしいな！"
-	done
+	text_far _Route18CooltrainerM3BattleText
+	text_end
 
 Route18CooltrainerM3EndBattleText:
-	text "<⋯>　ふう！"
-	prompt
+	text_far _Route18CooltrainerM3EndBattleText
+	text_end
 
 Route18CooltrainerM3AfterBattleText:
-	text "だれでも　おきにいりの"
-	line "#を　とりに　いく"
-	cont "ばしょが　あるだろ！"
-	done
+	text_far _Route18CooltrainerM3AfterBattleText
+	text_end
 
 Route18SignText:
-	text "ここは　１８ばん　どうろ"
-	line "タマムシ　<⋯>　セキチク"
-	done
+	text_far _Route18SignText
+	text_end
 
 Route18CyclingRoadSignText:
-	text "ここは　サイクリング　ロード"
-	line "あるいての　つうこう　きんし"
-	done
+	text_far _Route18CyclingRoadSignText
+	text_end

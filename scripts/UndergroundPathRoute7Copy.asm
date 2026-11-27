@@ -9,34 +9,17 @@ UndergroundPathRoute7Copy_TextPointers:
 	dw_const UndergroundPathRoute7CopyUnusedMiddleAgedManText, TEXT_UNDERGROUNDPATHROUTE7COPY_UNUSED_MIDDLE_AGED_MAN
 
 UndergroundPathRoute7CopyUnusedGirlText:
-	text "「たまむし」シティの　デパートへ"
-	next "かいものに　いきたいんだけど<⋯>"
-
-	para "あのまちには　ガラのわるい　ひとが"
-	line "おおくて　なんだか　こわいのよね"
-	done
+	text_far _UndergroundPathRoute7CopyUnusedGirlText
+	text_end
 
 UndergroundPathRoute7CopyUnusedTeamRocketHadAHideoutText:
-	text "「たまむし」シティに"
-	next "「<ROCKET>」のアジトが"
-	cont "あったんですって？"
-	done
+	text_far _UndergroundPathRoute7CopyUnusedTeamRocketHadAHideoutText
+	text_end
 
 UndergroundPathRoute7CopyUnusedMiddleAgedManText:
-	text "おまえも　「たまむし」シティに"
-	next "かいものに　きたんだな"
-
-	para "ドアから　でて"
-	line "すぐ　にしがわのまちが　そうだよ"
-	done
+	text_far _UndergroundPathRoute7CopyUnusedMiddleAgedManText
+	text_end
 
 UndergroundPathRoute7CopyUnusedGoesUnderSaffronText:
-	text "かいだんの　したにある　つうろは"
-	next "「やまぶき」の　したを　とおって"
-	cont "「しおん」へ　つながっているんだ"
-
-	para "「はなだ」へ　いきたいんなら"
-
-	para "みちを　はさんで　むかいがわに"
-	line "たってる　たてものに　いきなよ"
-	done
+	text_far _UndergroundPathRoute7CopyUnusedGoesUnderSaffronText
+	text_end

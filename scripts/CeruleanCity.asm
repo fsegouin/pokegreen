@@ -264,55 +264,20 @@ CeruleanCityRivalText:
 	jp TextScriptEnd
 
 .PreBattleText:
-	text "<RIVAL>『よう　<PLAYER>！"
-
-	para "こんな　とこ"
-	line "うろちょろ　してたのか！"
-
-	para "おれ　なんか　つよいの　すごいの"
-	line "いろいろ　つかまえ　ちゃって"
-	cont "ぜっこうちょう　だぜ！"
-
-	para "<⋯>　どれどれ　<PLAYER>は"
-	line "なんか　つかまえた？"
-	cont "みせて　みろよ！"
-	done
+	text_far _CeruleanCityRivalPreBattleText
+	text_end
 
 CeruleanCityRivalDefeatedText:
-	text "なんだよー！"
-	line "ムキに　なっちゃって！"
-	cont "<⋯>　わかった　わかった！"
-	prompt
+	text_far _CeruleanCityRivalDefeatedText
+	text_end
 
 CeruleanCityRivalVictoryText:
-	text "なんたって！"
-	line "おれは　てんさい　だからよ！"
-	prompt
+	text_far _CeruleanCityRivalVictoryText
+	text_end
 
 CeruleanCityRivalIWentToBillsText:
-	text "<RIVAL>『へへーんッ！"
-
-	para "おれ　マサキの　うちに　いって"
-	line "めずらしい　#　たくさん"
-	cont "みせて　もらっちゃった　もんね！"
-
-	para "おかげで　#　ずかんの"
-	line "ページが　ふえたぜ！"
-
-	para "なにしろ　マサキは　ゆうめいな"
-	line "#　マニア　だからな！"
-
-	para "<PC>　つうしんの"
-	line "#　あずかり　システム！"
-	cont "あれも　マサキが　つくったんだぜ"
-
-	para "おまえも　つかってるんなら"
-	line "いちど　おれいに　いけば？"
-
-	para "おっと　みちくさ　くってる"
-	line "ばあい　じゃ　ないぜ！"
-	cont "<⋯>　じゃな　バイビー！"
-	done
+	text_far _CeruleanCityRivalIWentToBillsText
+	text_end
 
 CeruleanCityRocketText:
 	text_asm
@@ -352,77 +317,40 @@ CeruleanCityRocketText:
 	jp TextScriptEnd
 
 .Text:
-	text "あ　こら！"
-	line "ひとんちの　にわ　はいるなよ！"
-	cont "<⋯>　<⋯>　え　おれ？"
-
-	para "<⋯>　ただの　とおり　すがりだ"
-	line "ぜーんぜん　あやしくないよ！"
-	cont "<⋯>　<⋯>　あやしい？"
-	done
+	text_far _CeruleanCityRocketText
+	text_end
 
 .ReceivedTM28Text:
-	text "<PLAYER>は　<ROCKET>いんから"
-	line "<TM>２８を　とりかえした！@"
-	sound_get_item_1
-	text_start
-
-	para "そ　それじゃ<⋯>！"
-	line "おれは　たいさん　するから！"
-	cont "<⋯>　<⋯>　ばいばーい！@"
-	text_waitbutton
+	text_far _CeruleanCityRocketReceivedTM28Text
 	text_end
 
 .TM28NoRoomText:
-	text "にもつが　いっぱいだ！"
-
-	para "<⋯>　これ　わたさないと"
-	line "おれ　にげられないよ！"
-	done
+	text_far _CeruleanCityRocketTM28NoRoomText
+	text_end
 
 .IGiveUpText:
-	text "ひょえー　まいった！"
-	line "もう　しないよ！"
-	cont "みのがして　くれい！"
-	prompt
+	text_far _CeruleanCityRocketIGiveUpText
+	text_end
 
 .IllReturnTheTMText:
-	text "<⋯>　わかった！"
-	line "ぬすんだ　<TM>も　かえすよ"
-	prompt
+	text_far _CeruleanCityRocketIllReturnTheTMText
+	text_end
 
 CeruleanCityCooltrainerMText:
-	text "きみも　#　やってるか！"
-	line "あつめたり　たたかったり"
-	cont "いろいろ　たいへん　だな！"
-	done
+	text_far _CeruleanCityCooltrainerMText
+	text_end
 
 CeruleanCitySuperNerd1Text:
-	text "みせの　まえの　うえきが　じゃまで"
-	line "むこうへ　いけないよ！"
-
-	para "でも　どこか　まわりみち　すると"
-	line "いける　らしい　けど<⋯>"
-	done
+	text_far _CeruleanCitySuperNerd1Text
+	text_end
 
 CeruleanCitySuperNerd2Text:
-	text "ほほう<⋯>！"
-	line "#の　ずかんを　つくってる？"
-	cont "それは　たのしそう　だなあ！"
-	done
+	text_far _CeruleanCitySuperNerd2Text
+	text_end
 
 CeruleanCityGuardText:
-	text "かわいそーな　ことに"
-
-	para "この　いえは"
-	line "ドロボーに　はいられたんだ！"
-	cont "はんにんは　わかっとる！"
-	cont "<ROCKET>の　しわざだ！"
-
-	para "けいさつ　としても"
-	line "<ROCKET>の　あくじ　には"
-	cont "ほとほと　こまっとるのだ！"
-	done
+	text_far _CeruleanCityGuardText
+	text_end
 
 CeruleanCityCooltrainerF1Text:
 	text_asm
@@ -446,26 +374,16 @@ CeruleanCityCooltrainerF1Text:
 	jp TextScriptEnd
 
 .SlowbroUseSonicboomText:
-	text "さあ　ヤドラン！"
-	line "ソニック　ブーム　だすのよ！"
-	cont "<⋯>やどらーん　ってば"
-	cont "わたしの　いうこと　きいて！"
-	done
+	text_far _CeruleanCityCooltrainerF1SlowbroUseSonicboomText
+	text_end
 
 .SlowbroPunchText:
-	text "ヤドラン！　そこで　パーンチ！"
-	line "<⋯>　がっくし　また　ダメ！"
-	done
+	text_far _CeruleanCityCooltrainerF1SlowbroPunchText
+	text_end
 
 .SlowbroWithdrawText:
-	text "ヤドラン！　からに　こもるの！"
-	line "あん　<⋯>ちがーう！"
-	cont "#って　むずかしいわ！"
-
-	para "#が"
-	line "いうこと　きくか　どうかは"
-	cont "ひとの　うでまえ　しだい　なんだもの"
-	done
+	text_far _CeruleanCityCooltrainerF1SlowbroWithdrawText
+	text_end
 
 CeruleanCitySlowbroText:
 	text_asm
@@ -495,58 +413,41 @@ CeruleanCitySlowbroText:
 	jp TextScriptEnd
 
 .TookASnoozeText:
-	text "ヤドランは　ひるね　してる<⋯>"
-	done
+	text_far _CeruleanCitySlowbroTookASnoozeText
+	text_end
 
 .IsLoafingAroundText:
-	text "ヤドランは　なまけてる<⋯>"
-	done
+	text_far _CeruleanCitySlowbroIsLoafingAroundText
+	text_end
 
 .TurnedAwayText:
-	text "ヤドランは　そっぽを　むいた！"
-	done
+	text_far _CeruleanCitySlowbroTurnedAwayText
+	text_end
 
 .IgnoredOrdersText:
-	text "ヤドランは　しらんぷり　した<⋯>"
-	done
+	text_far _CeruleanCitySlowbroIgnoredOrdersText
+	text_end
 
 CeruleanCityCooltrainerF2Text:
-	text "わたしも　じてんしゃ　ほしい！"
-	line "まっかな　じてんしゃ！"
-
-	para "それで　よごすの　いや　だから"
-	line "おうちに　かざるわ！"
-	done
+	text_far _CeruleanCityCooltrainerF2Text
+	text_end
 
 CeruleanCitySuperNerd3Text:
-	text "ここは<⋯>　ハナダ　どうくつ！"
-	line "こわい　ほど　つよい　#が"
-	cont "せいそく　してるぞ！"
-
-	para "#　リーグ　にんてい"
-	line "チャンピオン　しか　はいれないのだ！"
-	done
+	text_far _CeruleanCitySuperNerd3Text
+	text_end
 
 CeruleanCitySignText:
-	text "ここは　ハナダシティ"
-	line "ハナダは　みずいろ　しんぴのいろ"
-	done
+	text_far _CeruleanCitySignText
+	text_end
 
 CeruleanCityTrainerTipsText:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "しんかの　さいちゅうに"
-	line "ビー　ボタンを　おすと"
-	cont "しんかは　とまって　しまいます"
-	done
+	text_far _CeruleanCityTrainerTipsText
+	text_end
 
 CeruleanCityBikeShopSign:
-	text "くさむらも　どうくつも　スイスイ！"
-	line "<⋯>　<⋯>　ミラクル·サイクル"
-	done
+	text_far _CeruleanCityBikeShopSign
+	text_end
 
 CeruleanCityGymSign:
-	text "ハナダ　シティ　#　ジム"
-	line "リーダー　カスミ"
-	cont "おてんば　にんぎょ"
-	done
+	text_far _CeruleanCityGymSign
+	text_end

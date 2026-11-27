@@ -9,13 +9,11 @@ VermilionPidgeyHouse_TextPointers:
 	dw_const VermilionPidgeyHouseLetterText,    TEXT_VERMILIONPIDGEYHOUSE_LETTER
 
 VermilionPidgeyHouseYoungsterText:
-	text "きたの　ヤマブキシティまで"
-	line "ポッポに　てがみを"
-	cont "とどけて　もらうのさ！"
-	done
+	text_far _VermilionPidgeyHouseYoungsterText
+	text_end
 
 VermilionPidgeyHousePidgeyText:
-	text "ポッポ『クルックー@"
+	text_far _VermilionPidgeyHousePidgeyText
 	text_asm
 	ld a, PIDGEY
 	call PlayCry
@@ -23,11 +21,5 @@ VermilionPidgeyHousePidgeyText:
 	jp TextScriptEnd
 
 VermilionPidgeyHouseLetterText:
-	text "<⋯>ピピちゃん"
-	line "こんど　あそびに　いきたい　です"
-
-	para "ヤマブキ　シティでは　<ROCKET>の"
-	line "じけんが　おおい　そうですね"
-
-	para "クチバは　そうでも　ありません<⋯>"
-	done
+	text_far _VermilionPidgeyHouseLetterText
+	text_end

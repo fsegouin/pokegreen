@@ -8,27 +8,13 @@ CeladonMart1F_TextPointers:
 	dw_const CeladonMart1FCurrentFloorSignText, TEXT_CELADONMART1F_CURRENT_FLOOR_SIGN
 
 CeladonMart1FReceptionistText:
-	text "いらっしゃいませ！"
-	line "タマムシ　デパートに　ようこそ！"
-
-	para "かく　フロアの　あんないは"
-	line "みぎの　ボードを　ごらん　ください"
-	done
+	text_far _CeladonMart1FReceptionistText
+	text_end
 
 CeladonMart1FDirectorySignText:
-	text "１かい<⋯>サービス·カウンター"
-
-	para "２かい<⋯><TRAINER>ズ·マーケット"
-
-	para "３かい<⋯>テレビ　ゲーム　ショップ"
-
-	para "４かい<⋯>ワイズマン·ギフト"
-
-	para "５かい<⋯>ドラッグ　ストア"
-
-	para "おくじょう<⋯>じどう　はんばいき"
-	done
+	text_far _CeladonMart1FDirectorySignText
+	text_end
 
 CeladonMart1FCurrentFloorSignText:
-	text "１かい<⋯>サービス·カウンター"
-	done
+	text_far _CeladonMart1FCurrentFloorSignText
+	text_end

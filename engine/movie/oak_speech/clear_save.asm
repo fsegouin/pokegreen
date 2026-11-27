@@ -19,6 +19,5 @@ DoClearSaveDialogue:
 	jp Init
 
 ClearSaveDataText:
-	text "すべての　セーブデータエリアを"
-	line "クリア　しますか？"
-	done
+	text_far _ClearSaveDataText
+	text_end

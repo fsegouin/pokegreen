@@ -9,31 +9,20 @@ SaffronPidgeyHouse_TextPointers:
 	dw_const SaffronPidgeyHousePaperText,        TEXT_SAFFRONPIDGEYHOUSE_PAPER
 
 SaffronPidgeyHouseBrunetteGirlText:
-	text "<⋯>　おてがみ　ありがとう！"
-	line "はやく　あなたに　あいたいな<⋯>"
-
-	para "いやーん！"
-	line "てがみ　かいてんだから　みないで！"
-	done
+	text_far _SaffronPidgeyHouseBrunetteGirlText
+	text_end
 
 SaffronPidgeyHousePidgeyText:
-	text "ポッポ『クルックー@"
+	text_far _SaffronPidgeyHousePidgeyText
 	text_asm
 	ld a, PIDGEY
 	call PlayCry
 	jp TextScriptEnd
 
 SaffronPidgeyHouseYoungsterText:
-	text "ものまね　むすめって　かわいい！"
-	line "かのじょに　ピッピにんぎょう"
-	cont "プレゼント　するんだ！"
-	done
+	text_far _SaffronPidgeyHouseYoungsterText
+	text_end
 
 SaffronPidgeyHousePaperText:
-	text "<⋯>　この　あいだ"
-	line "ポイント　アップ　もらったの"
-
-	para "すごく　つよい　わざって"
-	line "パワー　ポイント　すくないけど"
-	cont "これで　ふやせば　いいのね<⋯>？"
-	done
+	text_far _SaffronPidgeyHousePaperText
+	text_end

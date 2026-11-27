@@ -104,18 +104,16 @@ PokemonMansion3FSuperNerdText:
 	jp TextScriptEnd
 
 PokemonMansion3FSuperNerdBattleText:
-	text "それに　しても"
-	line "でっけー　やしき　だねえ！"
-	done
+	text_far _PokemonMansion3FSuperNerdBattleText
+	text_end
 
 PokemonMansion3FSuperNerdEndBattleText:
-	text "どろどろ　ぼーん！"
-	prompt
+	text_far _PokemonMansion3FSuperNerdEndBattleText
+	text_end
 
 PokemonMansion3FSuperNerdAfterBattleText:
-	text "<⋯>　あいぼうが　いたんだ"
-	line "どこ　いったんだろ？"
-	done
+	text_far _PokemonMansion3FSuperNerdAfterBattleText
+	text_end
 
 PokemonMansion3FScientistText:
 	text_asm
@@ -124,24 +122,17 @@ PokemonMansion3FScientistText:
 	jp TextScriptEnd
 
 PokemonMansion3FScientistBattleText:
-	text "ここは　かつて"
-	line "わたしの　せんせいが　すんでいた"
-	done
+	text_far _PokemonMansion3FScientistBattleText
+	text_end
 
 PokemonMansion3FScientistEndBattleText:
-	text "なんと　つよい"
-	prompt
+	text_far _PokemonMansion3FScientistEndBattleText
+	text_end
 
 PokemonMansion3FScientistAfterBattleText:
-	text "いきたい　ばしょに　いけなくて"
-	line "こまってるのか<⋯>　そこから"
-	cont "おもいきって　とびおりて　みろ！"
-	done
+	text_far _PokemonMansion3FScientistAfterBattleText
+	text_end
 
 PokemonMansion3FDiaryText:
-	text "にっき　２がつ６か"
-	line "ミュウが　こどもを　うむ"
-
-	para "うまれた　ばかりの　ジュニアを"
-	line "ミュウツーと　よぶことに<⋯>"
-	done
+	text_far _PokemonMansion3FDiaryText
+	text_end

@@ -45,84 +45,36 @@ CopycatsHouse2FCopycatText:
 	jp TextScriptEnd
 
 .DoYouLikePokemonText:
-	text "<PLAYER>『やあ！　こんにちは！"
-	line "きみ　#　すきかい？"
-
-	para "<PLAYER>『ぼく　じゃなくって"
-	line "きみに　きいてるんだ　けど"
-
-	para "<PLAYER>『<⋯>　えー　なんだよ！"
-	line "ヘンな　やつ　だなあ！"
-
-	para "モノマネむすめ『<⋯>　なに？"
-	line "ひとの　マネ　すんなって？"
-
-	para "だって　あたし　"
-	line "ものまね　しゅみ　なんだ　もん！"
-	prompt
+	text_far _CopycatsHouse2FCopycatDoYouLikePokemonText
+	text_end
 
 .TM31PreReceiveText:
-	text "わあー！"
-	line "ピッピにんぎょう　くれるのー！"
-
-	para "うれしーい！"
-
-	para "<⋯>　じゃあねー！"
-	line "わたし　からは　これ　あげるー！"
-	prompt
+	text_far _CopycatsHouse2FCopycatTM31PreReceiveText
+	text_end
 
 .ReceivedTM31Text:
-	text "<PLAYER>は　むすめさんから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_item_1
-	text_start
-
-	para "<TM>３１の　なかは"
-	line "わたしの　だいすきな　ものまね！"
-
-	para "あなたの　すきな　#に"
-	line "つかって　あげて！@"
-	text_waitbutton
+	text_far _CopycatsHouse2FCopycatReceivedTM31Text
 	text_end
 
 .TM31ExplanationText:
-	text "<PLAYER>『やあ！　さっきは"
-	line "<TM>　ありがとう！"
-
-	para "<PLAYER>『<⋯>　なーに？"
-
-	para "<PLAYER>『ぼくの　まね　して"
-	line "そんなに　たのしい　かい？"
-
-	para "モノマネむすめ『うん<⋯>！"
-	line "とっても　たのしいー！"
-	done
+	text_far _CopycatsHouse2FCopycatTM31ExplanationText
+	text_end
 
 .TM31NoRoomText:
-	text "にもつが　いっぱいね！@"
-	text_waitbutton
+	text_far _CopycatsHouse2FCopycatTM31NoRoomText
 	text_end
 
 CopycatsHouse2FDoduoText:
-	text "ドードー『ギー　ギーッ！"
-
-	para "<⋯>　カガミ　ヨ　カガミ！"
-	line "セカイデ　イチバン　カワイイ"
-	cont "オンナノコハ　ダーレ？"
-	done
+	text_far _CopycatsHouse2FDoduoText
+	text_end
 
 CopycatsHouse2FRareDollText:
-	text "これは　めずらしい　#！？"
-	line "<⋯>　あれ？　ぬいぐるみ　だった"
-	done
+	text_far _CopycatsHouse2FRareDollText
+	text_end
 
 CopycatsHouse2FSNESText:
-	text "これは<⋯>！"
-	line "マリオが　バケツを　かぶって"
-	cont "あるいて　いく　ゲームだ！"
-	done
+	text_far _CopycatsHouse2FSNESText
+	text_end
 
 CopycatsHouse2FPCText:
 	text_asm
@@ -136,16 +88,9 @@ CopycatsHouse2FPCText:
 	jp TextScriptEnd
 
 .MySecretsText:
-	text "<⋯>　<⋯>　<⋯>"
-
-	para "わたしの　ひみつ<⋯>！"
-
-	para "とくいなもの　<⋯>　ものまね！"
-	line "しゅみ　<⋯>　ぬいぐるみ！"
-	cont "すきなもの　<⋯>　ピッピ！"
-	cont "<⋯>　<⋯>　<⋯>"
-	done
+	text_far _CopycatsHouse2FPCMySecretsText
+	text_end
 
 .CantSeeText:
-	text "？　みえないぞ<⋯>"
-	done
+	text_far _CopycatsHouse2FPCCantSeeText
+	text_end

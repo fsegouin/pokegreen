@@ -29,28 +29,17 @@ MrPsychicsHouseMrPsychicText:
 	jp TextScriptEnd
 
 .YouWantedThisText:
-	text "<⋯>　<⋯>　わかった！"
-
-	para "これが　ほしい　のか！"
-	prompt
+	text_far _MrPsychicsHouseMrPsychicYouWantedThisText
+	text_end
 
 .ReceivedTM29Text:
-	text "<PLAYER>は　エスパー　から"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_item_1
+	text_far _MrPsychicsHouseMrPsychicReceivedTM29Text
 	text_end
 
 .TM29ExplanationText:
-	text "<⋯>　わかってるな？"
-	line "<TM>２９は　サイコキネシス！"
-
-	para "<⋯>　うまく　いけば"
-	line "あいての　とくしゅ　のうりょくを"
-	cont "さげられる　かも　しれない！"
-	done
+	text_far _MrPsychicsHouseMrPsychicTM29ExplanationText
+	text_end
 
 .TM29NoRoomText:
-	text "もちものが　いっぱいだ！"
-	done
+	text_far _MrPsychicsHouseMrPsychicTM29NoRoomText
+	text_end

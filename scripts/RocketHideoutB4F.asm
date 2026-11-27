@@ -121,39 +121,16 @@ RocketHideoutB4FGiovanniText:
 	jp TextScriptEnd
 
 .ImpressedYouGotHereText:
-	text "ほほうッ！"
-	line "こんな　ところ　まで　よくきた"
-
-	para "せかい　じゅうの　#を"
-	line "わるだくみに　つかい　まくって"
-	cont "かねもうけ　する　<ROCKET>！"
-
-	para "わたしが"
-	line "その　リーダー　サカキだ！"
-
-	para "わたしに　はむかう　なら"
-	line "いたい　めに　あって　もらう！"
-	done
+	text_far _RocketHideoutB4FGiovanniImpressedYouGotHereText
+	text_end
 
 .WhatCannotBeText:
-	text "ぐ　ぐーッ！"
-	line "そんな　ばかなーッ！"
-	prompt
+	text_far _RocketHideoutB4FGiovanniWhatCannotBeText
+	text_end
 
 RocketHideoutB4FGiovanniHopeWeMeetAgainText:
-	text "<⋯>　きみは　とても　だいじに"
-	line "#を　そだてて　いるな"
-
-	para "そんな　こどもに"
-	line "わたしの　かんがえは"
-	cont "とても　りかい　できないだろう"
-
-	para "　<⋯>！"
-	line "ここは　いちど　みを　ひこう！"
-
-	para "きみとは　また　どこかで"
-	line "たたかいたい　ものだ<⋯>！"
-	done
+	text_far _RocketHideoutB4FGiovanniHopeWeMeetAgainText
+	text_end
 
 RocketHideoutB4FRocket1Text:
 	text_asm
@@ -162,19 +139,16 @@ RocketHideoutB4FRocket1Text:
 	jp TextScriptEnd
 
 RocketHideoutB4FRocket1BattleText:
-	text "あーッ　おまえ！"
-	line "オツキミやまで　カセキ　さがしの"
-	cont "じゃま　した　やつだ！"
-	done
+	text_far _RocketHideoutB4FRocket1BattleText
+	text_end
 
 RocketHideoutB4FRocket1EndBattleText:
-	text "くやしいが　やられた！"
-	prompt
+	text_far _RocketHideoutB4FRocket1EndBattleText
+	text_end
 
 RocketHideoutB4FRocket1AfterBattleText:
-	text "<ROCKET>の"
-	line "じゃま　ばかり　しやがって<⋯>！"
-	done
+	text_far _RocketHideoutB4FRocket1AfterBattleText
+	text_end
 
 RocketHideoutB4FRocket2Text:
 	text_asm
@@ -183,18 +157,16 @@ RocketHideoutB4FRocket2Text:
 	jp TextScriptEnd
 
 RocketHideoutB4FRocket2BattleText:
-	text "<ROCKET>の　あくじの"
-	line "すばらしさが　わからん　こどもめ！"
-	done
+	text_far _RocketHideoutB4FRocket2BattleText
+	text_end
 
 RocketHideoutB4FRocket2EndBattleText:
-	text "あぎゃぎゃ！"
-	prompt
+	text_far _RocketHideoutB4FRocket2EndBattleText
+	text_end
 
 RocketHideoutB4FRocket2AfterBattleText:
-	text "ボス<⋯>！"
-	line "ちから　および　ません　でした"
-	done
+	text_far _RocketHideoutB4FRocket2AfterBattleText
+	text_end
 
 RocketHideoutB4FRocket3Text:
 	text_asm
@@ -203,14 +175,12 @@ RocketHideoutB4FRocket3Text:
 	jp TextScriptEnd
 
 RocketHideoutB4FRocket3BattleText:
-	text "はははーッ！"
-	line "エレベータが　つかえないって？"
-	cont "カギは　だれが　もってるのかなー？"
-	done
+	text_far _RocketHideoutB4FRocket3BattleText
+	text_end
 
 RocketHideoutB4FRocket3EndBattleText:
-	text "そんな<⋯>！"
-	prompt
+	text_far _RocketHideoutB4FRocket3EndBattleText
+	text_end
 
 RocketHideoutB4FRocket3AfterBattleText:
 	text_asm
@@ -225,7 +195,5 @@ RocketHideoutB4FRocket3AfterBattleText:
 	jp TextScriptEnd
 
 .Text:
-	text "しまった<⋯>！"
-	line "せっかく　かくして　おいた"
-	cont "エレベータの　カギが<⋯>！"
-	done
+	text_far _RocketHideoutB4FRocket3AfterBattleText
+	text_end

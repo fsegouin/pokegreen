@@ -167,6 +167,14 @@ MACRO sound_cry_dewgong
 	db TX_SOUND_CRY_DEWGONG
 ENDM
 
+; Not in the Japanese release: added for the English translation, whose text
+; does not fit in the banks of the scripts that print it.
+	const TX_FAR ; $17
+MACRO text_far
+	db TX_FAR
+	dab \1 ; address of text commands
+ENDM
+
 	const_next $50
 
 	const TX_END ; $50

@@ -150,7 +150,7 @@ Trade_Delay80:
 Trade_ClearTileMap:
 	hlcoord 0, 0
 	ld bc, SCREEN_AREA
-	ld a, '　'
+	ld a, ' '
 	jp FillMemory
 
 LoadTradingGFXAndMonNames:
@@ -168,7 +168,7 @@ LoadTradingGFXAndMonNames:
 	call FarCopyData2
 	ld hl, vBGMap0
 	ld bc, 2 * TILEMAP_AREA
-	ld a, '　'
+	ld a, ' '
 	call FillMemory
 	call ClearSprites
 	ld a, $ff
@@ -797,12 +797,8 @@ PrintTradeWentToText:
 	jp Trade_SlideTextBoxOffScreen
 
 TradeWentToText:
-	text_ram wStringBuffer
-	text "は　ぶじ"
-	line "@"
-	text_ram wLinkEnemyTrainerName
-	text "に　ひきとられました"
-	done
+	text_far _TradeWentToText
+	text_end
 
 PrintTradeForSendsText:
 	ld hl, TradeForText
@@ -813,19 +809,12 @@ PrintTradeForSendsText:
 	jp Trade_Delay80
 
 TradeForText:
-	text "<PLAYER>が"
-	line "@"
-	text_ram wStringBuffer
-	text "を　おくったかわりに"
-	done
+	text_far _TradeForText
+	text_end
 
 TradeSendsText:
-	text_ram wLinkEnemyTrainerName
-	text "は"
-	line "@"
-	text_ram wNameBuffer
-	text "を　くれます"
-	done
+	text_far _TradeSendsText
+	text_end
 
 PrintTradeFarewellText:
 	ld hl, TradeWavesFarewellText
@@ -837,16 +826,12 @@ PrintTradeFarewellText:
 	jp Trade_SlideTextBoxOffScreen
 
 TradeWavesFarewellText:
-	text_ram wLinkEnemyTrainerName
-	text "が"
-	line "なごりを　おしみながら"
-	done
+	text_far _TradeWavesFarewellText
+	text_end
 
 TradeTransferredText:
-	text_ram wNameBuffer
-	text "を"
-	line "おくってきます"
-	done
+	text_far _TradeTransferredText
+	text_end
 
 PrintTradeTakeCareText:
 	ld hl, TradeTakeCareText
@@ -854,10 +839,8 @@ PrintTradeTakeCareText:
 	jp Trade_Delay80
 
 TradeTakeCareText:
-	text_ram wNameBuffer
-	text "を"
-	line "かわいがってやってください"
-	done
+	text_far _TradeTakeCareText
+	text_end
 
 PrintTradeWillTradeText:
 	ld hl, TradeWillTradeText
@@ -868,20 +851,12 @@ PrintTradeWillTradeText:
 	jp Trade_Delay80
 
 TradeWillTradeText:
-	text "これから"
-	line "@"
-	text_ram wLinkEnemyTrainerName
-	text "の@"
-	text_ram wNameBuffer
-	text "と"
-	done
+	text_far _TradeWillTradeText
+	text_end
 
 TradeforText:
-	text "<PLAYER>の@"
-	text_ram wStringBuffer
-	text "を"
-	line "こうかんします！"
-	done
+	text_far _TradeforText
+	text_end
 
 Trade_ShowAnimation:
 	ld [wAnimationID], a

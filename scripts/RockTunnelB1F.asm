@@ -42,20 +42,16 @@ RockTunnelB1FCooltrainerF1Text:
 	jp TextScriptEnd
 
 RockTunnelB1FCooltrainerF1BattleText:
-	text "ガールスカウトは　やまで"
-	line "まよわない　ように　めじるしの"
-	cont "こえだを　おいて　あるくの"
-	done
+	text_far _RockTunnelB1FCooltrainerF1BattleText
+	text_end
 
 RockTunnelB1FCooltrainerF1EndBattleText:
-	text "やーん<⋯>！"
-	line "がんばったのに"
-	prompt
+	text_far _RockTunnelB1FCooltrainerF1EndBattleText
+	text_end
 
 RockTunnelB1FCooltrainerF1AfterBattleText:
-	text "まけちゃったし"
-	line "きょうは　おうちに　かえろう"
-	done
+	text_far _RockTunnelB1FCooltrainerF1AfterBattleText
+	text_end
 
 RockTunnelB1FHiker1Text:
 	text_asm
@@ -64,20 +60,16 @@ RockTunnelB1FHiker1Text:
 	jp TextScriptEnd
 
 RockTunnelB1FHiker1BattleText:
-	text "はははーッ！"
-	line "おれの　パワーに　かてるか！"
-	done
+	text_far _RockTunnelB1FHiker1BattleText
+	text_end
 
 RockTunnelB1FHiker1EndBattleText:
-	text "おっとっと！"
-	line "パワー　まけ　したか！"
-	prompt
+	text_far _RockTunnelB1FHiker1EndBattleText
+	text_end
 
 RockTunnelB1FHiker1AfterBattleText:
-	text "パワーに　こだわるのは"
-	line "かんがえながら　たたかうのが"
-	cont "にがて　だからだ！"
-	done
+	text_far _RockTunnelB1FHiker1AfterBattleText
+	text_end
 
 RockTunnelB1FSuperNerd1Text:
 	text_asm
@@ -86,19 +78,16 @@ RockTunnelB1FSuperNerd1Text:
 	jp TextScriptEnd
 
 RockTunnelB1FSuperNerd1BattleText:
-	text "#　ずかん　つくってる？"
-	line "くそう！　ぼくも　やりたい！"
-	done
+	text_far _RockTunnelB1FSuperNerd1BattleText
+	text_end
 
 RockTunnelB1FSuperNerd1EndBattleText:
-	text "ああ　もう！　くやしい"
-	prompt
+	text_far _RockTunnelB1FSuperNerd1EndBattleText
+	text_end
 
 RockTunnelB1FSuperNerd1AfterBattleText:
-	text "<⋯>　だからさ"
-	line "#　ずかん　かんせい　したら"
-	cont "ぼくに　くれない？"
-	done
+	text_far _RockTunnelB1FSuperNerd1AfterBattleText
+	text_end
 
 RockTunnelB1FSuperNerd2Text:
 	text_asm
@@ -107,19 +96,16 @@ RockTunnelB1FSuperNerd2Text:
 	jp TextScriptEnd
 
 RockTunnelB1FSuperNerd2BattleText:
-	text "あの<⋯>"
-	line "#　コスプレ　しってます？"
-	done
+	text_far _RockTunnelB1FSuperNerd2BattleText
+	text_end
 
 RockTunnelB1FSuperNerd2EndBattleText:
-	text "しょうが　ない　ですね"
-	prompt
+	text_far _RockTunnelB1FSuperNerd2EndBattleText
+	text_end
 
 RockTunnelB1FSuperNerd2AfterBattleText:
-	text "コスプレって　いうのは"
-	line "ピッピの　きぐるみ　とか　つくって"
-	cont "#に　なりきるんです"
-	done
+	text_far _RockTunnelB1FSuperNerd2AfterBattleText
+	text_end
 
 RockTunnelB1FHiker2Text:
 	text_asm
@@ -128,21 +114,16 @@ RockTunnelB1FHiker2Text:
 	jp TextScriptEnd
 
 RockTunnelB1FHiker2BattleText:
-	text "おれの"
-	line "#　テクニックで"
-	cont "ひーひー　いわせるぜ！"
-	done
+	text_far _RockTunnelB1FHiker2BattleText
+	text_end
 
 RockTunnelB1FHiker2EndBattleText:
-	text "まいった！"
-	line "おまえの　ほうが　テクニシャンだ"
-	prompt
+	text_far _RockTunnelB1FHiker2EndBattleText
+	text_end
 
 RockTunnelB1FHiker2AfterBattleText:
-	text "そうだな<⋯>"
-	line "やまの　#　には"
-	cont "いわ　タイプが　おおいぞ"
-	done
+	text_far _RockTunnelB1FHiker2AfterBattleText
+	text_end
 
 RockTunnelB1FCooltrainerF2Text:
 	text_asm
@@ -151,19 +132,16 @@ RockTunnelB1FCooltrainerF2Text:
 	jp TextScriptEnd
 
 RockTunnelB1FCooltrainerF2BattleText:
-	text "たたかっても　いいけど<⋯>"
-	line "この　あたりには"
-	cont "あまり　きた　こと　ないの"
-	done
+	text_far _RockTunnelB1FCooltrainerF2BattleText
+	text_end
 
 RockTunnelB1FCooltrainerF2EndBattleText:
-	text "まけちゃった"
-	prompt
+	text_far _RockTunnelB1FCooltrainerF2EndBattleText
+	text_end
 
 RockTunnelB1FCooltrainerF2AfterBattleText:
-	text "ちっちゃい　#が　すき"
-	line "おっきいのは　こわい　から　いや"
-	done
+	text_far _RockTunnelB1FCooltrainerF2AfterBattleText
+	text_end
 
 RockTunnelB1FHiker3Text:
 	text_asm
@@ -172,19 +150,16 @@ RockTunnelB1FHiker3Text:
 	jp TextScriptEnd
 
 RockTunnelB1FHiker3BattleText:
-	text "おとこ　なら"
-	line "どーんと　ぶつかって　こい！"
-	done
+	text_far _RockTunnelB1FHiker3BattleText
+	text_end
 
 RockTunnelB1FHiker3EndBattleText:
-	text "どーんと！"
-	line "こっちが　やられた！"
-	prompt
+	text_far _RockTunnelB1FHiker3EndBattleText
+	text_end
 
 RockTunnelB1FHiker3AfterBattleText:
-	text "おれも　ぼうずに　まけない"
-	line "#を　そだてて　おくぜ！"
-	done
+	text_far _RockTunnelB1FHiker3AfterBattleText
+	text_end
 
 RockTunnelB1FSuperNerd3Text:
 	text_asm
@@ -193,16 +168,13 @@ RockTunnelB1FSuperNerd3Text:
 	jp TextScriptEnd
 
 RockTunnelB1FSuperNerd3BattleText:
-	text "いえに　いる　ときは"
-	line "#の　イラスト　とか　かいてる"
-	done
+	text_far _RockTunnelB1FSuperNerd3BattleText
+	text_end
 
 RockTunnelB1FSuperNerd3EndBattleText:
-	text "ああ<⋯>"
-	line "ぼく　くたびれた"
-	prompt
+	text_far _RockTunnelB1FSuperNerd3EndBattleText
+	text_end
 
 RockTunnelB1FSuperNerd3AfterBattleText:
-	text "ぼくは　たたかうの　むいて　ないな"
-	line "かえって　イラスト　でも　かいてよう"
-	done
+	text_far _RockTunnelB1FSuperNerd3AfterBattleText
+	text_end

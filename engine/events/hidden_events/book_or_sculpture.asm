@@ -13,9 +13,9 @@ BookOrSculptureText::
 	jp TextScriptEnd
 
 PokemonBooksText:
-	text "#の　ほんが　いっぱい！"
-	done
+	text_far _PokemonBooksText
+	text_end
 
 DiglettSculptureText:
-	text "ぶつだん　だ<⋯>"
-	done
+	text_far _DiglettSculptureText
+	text_end

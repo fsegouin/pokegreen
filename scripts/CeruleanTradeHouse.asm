@@ -7,15 +7,8 @@ CeruleanTradeHouse_TextPointers:
 	dw_const CeruleanTradeHouseGamblerText, TEXT_CERULEANTRADEHOUSE_GAMBLER
 
 CeruleanTradeHouseGrannyText:
-	text "うちの　じいさま"
-	line "#の　こうかんに　こってるの"
-
-	para "ぼうや"
-	line "#　ずかん　あつめてるなら"
-
-	para "こうかんの　あいて"
-	line "して　あげて　くれるかしら"
-	done
+	text_far _CeruleanTradeHouseGrannyText
+	text_end
 
 CeruleanTradeHouseGamblerText:
 	text_asm

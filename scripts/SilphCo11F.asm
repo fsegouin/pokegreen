@@ -311,94 +311,37 @@ SilphCo11FSilphPresidentText:
 	jp TextScriptEnd
 
 .Text:
-	text "しゃちょう『おお　しょうねんよ！"
-	line "たすけて　くれて　ありがとう！"
-
-	para "わたしは"
-	line "ピンチを　すくって　くれた"
-
-	para "きみのことを　このさき"
-	line "けして　わすれない　だろう！"
-
-	para "おお！　そうだ"
-	line "おれいを　さしあげなくては！"
-
-	para "わたしは"
-	line "ふとっぱらで　ある　からして"
-
-	para "ほれ"
-	line "こーんな　ものでは　いかがかな？"
-	prompt
+	text_far _SilphCo11FSilphPresidentText
+	text_end
 
 .ReceivedMasterBallText:
-	text "<PLAYER>は　しゃちょうから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text_far _SilphCo11FSilphPresidentReceivedMasterBallText
 	sound_get_key_item
 	text_end
 
 .MasterBallDescriptionText:
-	text "しゃちょう『それは<⋯>"
-	line "どこで　かうことも　できない"
-
-	para "ひみつの"
-	line "しさくひん　マスターボール！"
-
-	para "なげれば　かならず"
-	line "#を　つかまえられる！"
-
-	para "こっそりと<⋯>"
-	line "<⋯>　<⋯>　"
-	cont "つかって　みて　くれたまえ"
-	done
+	text_far _SilphCo11FSilphPresidentMasterBallDescriptionText
+	text_end
 
 .NoRoomText:
-	text "もちものが　いっぱいだぞ"
-	done
+	text_far _SilphCo11FSilphPresidentNoRoomText
+	text_end
 
 SilphCo11FBeautyText:
-	text "ひしょ『このたびは　たすけて"
-	line "いただいて　ありがとう　ございます"
-
-	para "しゃちょう　ともども"
-	line "かんしゃの　きもちで　いっぱいです"
-	done
+	text_far _SilphCo11FBeautyText
+	text_end
 
 SilphCo11FGiovanniText:
-	text "おお　<PLAYER>か？"
-	line "また　あったな！"
-
-	para "おれは　いま　シルフの　しゃちょうと"
-	line "しごとの　はなしを　してるんだ"
-
-	para "おとなの　せかいに"
-	line "くちを　はさまないで　もらいたい"
-
-	para "どうしても　というなら"
-	line "いたいめに　あって　もらうぞ！"
-	done
+	text_far _SilphCo11FGiovanniText
+	text_end
 
 SilphCo11FGiovanniILostAgainText:
-	text "はぐ！"
-	line "この　おれが　まける　なんて！"
-	prompt
+	text_far _SilphCo11FGiovanniILostAgainText
+	text_end
 
 SilphCo11FGiovanniYouRuinedOurPlansText:
-	text "くそー　<⋯>しょうが　ない！"
-	line "シルフは　ひとまず　あきらめよう！"
-
-	para "しかし　"
-	line "わが　<ROCKET>は　ふめつだ！"
-
-	para "<PLAYER>！　すべての　#は"
-	line "<ROCKET>の　ために"
-	cont "そんざい　するのだ！"
-	cont "そのことを　わすれるなよ！"
-
-	para "では<⋯>！"
-	line "おれは　たいさん　しよう！"
-	done
+	text_far _SilphCo11FGiovanniYouRuinedOurPlansText
+	text_end
 
 SilphCo11FRocket1Text:
 	text_asm
@@ -407,18 +350,16 @@ SilphCo11FRocket1Text:
 	jp TextScriptEnd
 
 SilphCo11FRocket1BattleText:
-	text "こらこら　まて！"
-	line "すすんでは　いかん　というのに"
-	done
+	text_far _SilphCo11FRocket1BattleText
+	text_end
 
 SilphCo11FRocket1EndBattleText:
-	text "ううーん　だめだ"
-	prompt
+	text_far _SilphCo11FRocket1EndBattleText
+	text_end
 
 SilphCo11FRocket1AfterBattleText:
-	text "そうか"
-	line "ボスに　あおうって　いうのかい"
-	done
+	text_far _SilphCo11FRocket1AfterBattleText
+	text_end
 
 SilphCo11FRocket2Text:
 	text_asm
@@ -427,18 +368,16 @@ SilphCo11FRocket2Text:
 	jp TextScriptEnd
 
 SilphCo11FRocket2BattleText:
-	text "なんだ　おまえは"
-	line "ボスに　なんの　ようだ！"
-	done
+	text_far _SilphCo11FRocket2BattleText
+	text_end
 
 SilphCo11FRocket2EndBattleText:
-	text "だあー！　やられた"
-	prompt
+	text_far _SilphCo11FRocket2EndBattleText
+	text_end
 
 SilphCo11FRocket2AfterBattleText:
-	text "いって　おくが　ボスは　つよいぞ"
-	line "くれぐれも　きを　つけな"
-	done
+	text_far _SilphCo11FRocket2AfterBattleText
+	text_end
 
 SilphCo11FPorygonText: ; unreferenced
 	text_asm
@@ -449,6 +388,5 @@ SilphCo11FPorygonText: ; unreferenced
 	jp TextScriptEnd
 
 .Text:
-	text "モニター　がめんに"
-	line "#が　うつってる！"
-	done
+	text_far _SilphCo11FPorygonText
+	text_end

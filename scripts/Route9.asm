@@ -87,146 +87,113 @@ Route9TalkToTrainer:
 	jp TextScriptEnd
 
 Route9CooltrainerF1BattleText:
-	text "あら　#　もってるわね"
-	line "<⋯>　カモ　だわ！"
-	done
+	text_far _Route9CooltrainerF1BattleText
+	text_end
 
 Route9CooltrainerF1EndBattleText:
-	text "あら？　つよいわね"
-	prompt
+	text_far _Route9CooltrainerF1EndBattleText
+	text_end
 
 Route9CooltrainerF1AfterBattleText:
-	text "この　さきの　トンネル"
-	line "なかは　まっくら　だから"
-	cont "あかりが　ないと　すすめ　ないわ"
-	done
+	text_far _Route9CooltrainerF1AfterBattleText
+	text_end
 
 Route9CooltrainerM1BattleText:
-	text "だれだ？"
-	line "よさげな　#　もって"
-	cont "ふらふら　あるいとる　おまえは？"
-	done
+	text_far _Route9CooltrainerM1BattleText
+	text_end
 
 Route9CooltrainerM1EndBattleText:
-	text "まけよった"
-	prompt
+	text_far _Route9CooltrainerM1EndBattleText
+	text_end
 
 Route9CooltrainerM1AfterBattleText:
-	text "くやしくて　なみだも　でん"
-	done
+	text_far _Route9CooltrainerM1AfterBattleText
+	text_end
 
 Route9CooltrainerM2BattleText:
-	text "イワヤマ　トンネル　ぬけて"
-	line "シオン　タウンに"
-	cont "いく　ところ　なんだ　けど<⋯>"
-	done
+	text_far _Route9CooltrainerM2BattleText
+	text_end
 
 Route9CooltrainerM2EndBattleText:
-	text "どうも　だめだな"
-	prompt
+	text_far _Route9CooltrainerM2EndBattleText
+	text_end
 
 Route9CooltrainerM2AfterBattleText:
-	text "なんだい　きみも"
-	line "イワヤマ　トンネル　いくのか"
-	done
+	text_far _Route9CooltrainerM2AfterBattleText
+	text_end
 
 Route9CooltrainerF2BattleText:
-	text "おんなのこ　だからって"
-	line "てかげんは　なしね！"
-	done
+	text_far _Route9CooltrainerF2BattleText
+	text_end
 
 Route9CooltrainerF2EndBattleText:
-	text "だめ！　かなわないわ"
-	prompt
+	text_far _Route9CooltrainerF2EndBattleText
+	text_end
 
 Route9CooltrainerF2AfterBattleText:
-	text "あなた　きっと"
-	line "#の　さいのう　あるのよ"
-	cont "がんばってね！"
-	done
+	text_far _Route9CooltrainerF2AfterBattleText
+	text_end
 
 Route9Hiker1BattleText:
-	text "がはは！"
-	line "ちょうど　いい！"
-	cont "たいくつ　してた　とこだ"
-	done
+	text_far _Route9Hiker1BattleText
+	text_end
 
 Route9Hiker1EndBattleText:
-	text "まだまだ！"
-	line "<⋯>　と　おもったら"
-	cont "もう　#が　ない"
-	prompt
+	text_far _Route9Hiker1EndBattleText
+	text_end
 
 Route9Hiker1AfterBattleText:
-	text "やまおとこに"
-	line "びびらずに　たたかうとは"
-	cont "たいした　もんだ！"
-	done
+	text_far _Route9Hiker1AfterBattleText
+	text_end
 
 Route9Hiker2BattleText:
-	text "はーっはっはッ！"
-	line "げんきな　ぼうず　だ！"
-	cont "いっちょう　やったるか！"
-	done
+	text_far _Route9Hiker2BattleText
+	text_end
 
 Route9Hiker2EndBattleText:
-	text "おっとっと！"
-	prompt
+	text_far _Route9Hiker2EndBattleText
+	text_end
 
 Route9Hiker2AfterBattleText:
-	text "はーっはっはッ！"
-	line "げんきで　けっこう！"
-	done
+	text_far _Route9Hiker2AfterBattleText
+	text_end
 
 Route9Youngster1BattleText:
-	text "まいあさ　はやおき　して"
-	line "そだてた　さなぎが！"
-	cont "やっと　かえったんだ！"
-	done
+	text_far _Route9Youngster1BattleText
+	text_end
 
 Route9Youngster1EndBattleText:
-	text "えーッ！"
-
-	para "ぼくの　はやおきは"
-	line "いったい　なんだったんだあ"
-	prompt
+	text_far _Route9Youngster1EndBattleText
+	text_end
 
 Route9Youngster1AfterBattleText:
-	text "つよく　なるには　むし　#の"
-	line "ほかも　さがさないと　ダメ　だな"
-	done
+	text_far _Route9Youngster1AfterBattleText
+	text_end
 
 Route9Hiker3BattleText:
-	text "はっはっはーッ！"
-	line "かかって　こーい！"
-	done
+	text_far _Route9Hiker3BattleText
+	text_end
 
 Route9Hiker3EndBattleText:
-	text "はーっはっはッ！"
-	line "ありゃ　まけた　ようだな"
-	prompt
+	text_far _Route9Hiker3EndBattleText
+	text_end
 
 Route9Hiker3AfterBattleText:
-	text "はっはっはーッ！"
-	line "やまおとこは　こころが　ひろいから"
-	cont "まけても　わらってるのだ！"
-	done
+	text_far _Route9Hiker3AfterBattleText
+	text_end
 
 Route9Youngster2BattleText:
-	text "おいらの　かわいい　むし　ポケ！"
-	line "それいけー！"
-	done
+	text_far _Route9Youngster2BattleText
+	text_end
 
 Route9Youngster2EndBattleText:
-	text "おいらの　むし<⋯>"
-	prompt
+	text_far _Route9Youngster2EndBattleText
+	text_end
 
 Route9Youngster2AfterBattleText:
-	text "むし　#の　よさが"
-	line "わからない　やつは　むし！"
-	done
+	text_far _Route9Youngster2AfterBattleText
+	text_end
 
 Route9SignText:
-	text "ここは　９ばん　どうろ"
-	line "ハナダ　<⋯>　イワヤマ　トンネル"
-	done
+	text_far _Route9SignText
+	text_end

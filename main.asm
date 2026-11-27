@@ -216,7 +216,6 @@ INCLUDE "engine/battle/effects.asm"
 
 SECTION "bank10", ROMX
 
-INCLUDE "engine/menus/pokedex.asm"
 INCLUDE "engine/movie/trade.asm"
 INCLUDE "engine/movie/intro.asm"
 INCLUDE "engine/movie/trade2.asm"
@@ -334,7 +333,6 @@ INCLUDE "engine/battle/ghost_marowak_anim.asm"
 INCLUDE "engine/battle/battle_transitions.asm"
 INCLUDE "engine/items/town_map.asm"
 INCLUDE "engine/gfx/mon_icons.asm"
-INCLUDE "engine/events/in_game_trades.asm"
 INCLUDE "engine/gfx/palettes.asm"
 INCLUDE "engine/menus/save.asm"
 
@@ -368,3 +366,21 @@ INCLUDE "data/battle_anims/frame_blocks.asm"
 INCLUDE "engine/movie/evolution.asm"
 INCLUDE "engine/overworld/elevator.asm"
 INCLUDE "engine/items/tm_prices.asm"
+
+
+; The sections below are not in the Japanese release. The English translation
+; moved them out of their original banks to make room for longer text.
+
+SECTION "Trainer Names", ROMX
+
+INCLUDE "data/trainers/names.asm"
+
+
+SECTION "In-Game Trades", ROMX
+
+INCLUDE "engine/events/in_game_trades.asm"
+
+
+SECTION "Pokedex", ROMX
+
+INCLUDE "engine/menus/pokedex.asm"

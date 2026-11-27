@@ -126,54 +126,33 @@ ENDC
 	jpfar LinkMenu
 
 CableClubNPCAreaReservedFor2FriendsLinkedByCableText:
-	text "こちらは　ともだちと"
-	line "つうしんケーブルを　つないだ"
-
-	para "かたがたを　とくべつに！"
-	line "ごあんない　いたして　おります"
-	done
+	text_far _CableClubNPCAreaReservedFor2FriendsLinkedByCableText
+	text_end
 
 CableClubNPCWelcomeText:
-	text "つうしん　ケーブル　クラブに"
-	line "ようこそ！"
-	done
+	text_far _CableClubNPCWelcomeText
+	text_end
 
 CableClubNPCPleaseApplyHereHaveToSaveText:
-	text "うけつけは　こちらです"
-
-	para "つうしんを　はじめるまえに"
-	line "レポートを　かきます"
-	done
+	text_far _CableClubNPCPleaseApplyHereHaveToSaveText
+	text_end
 
 CableClubNPCPleaseWaitText:
-	text "しょうしょう　おまち　ください@"
+	text_far _CableClubNPCPleaseWaitText
 	text_pause
 	text_end
 
 CableClubNPCLinkClosedBecauseOfInactivityText:
-	vc_patch Change_link_closed_inactivity_message
-IF DEF(_RED_VC) || DEF(_GREEN_VC)
-	text "それでは　また　おこしください"
-	done
-	text "けを　ちゅうし　いたします！"
-ELSE
-	text "まち　じかんが　ながいので"
-	line "うけつけを　ちゅうし　いたします！"
-ENDC
-	vc_patch_end
-
-	para "ともだちと　れんらくを　とって"
-	line "もういちど　おこし　ください！"
-	done
+	text_far _CableClubNPCLinkClosedBecauseOfInactivityText
+	text_end
 
 CableClubNPCPleaseComeAgainText:
-	text "それでは　また　おこしください"
-	done
+	text_far _CableClubNPCPleaseComeAgainText
+	text_end
 
 CableClubNPCMakingPreparationsText:
-	text "こちらは　ただいま"
-	line "じゅんびちゅうです"
-	done
+	text_far _CableClubNPCMakingPreparationsText
+	text_end
 
 CloseLinkConnection:
 	call Delay3

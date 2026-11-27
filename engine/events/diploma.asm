@@ -100,19 +100,19 @@ DiplomaTextPointersAndCoords:
 	diploma_text 11, 15, DiplomaGameFreak
 
 DiplomaText:
-	db CIRCLE_TILE_ID, "しょうじょう", CIRCLE_TILE_ID, "@"
+	db CIRCLE_TILE_ID, "Diploma", CIRCLE_TILE_ID, "@"
 
 DiplomaPlayer:
-	db "プレーヤー@"
+	db "Name:@" ; プレーヤー
 
 DiplomaSama:
-	db "さま@"
+	db "@" ; さま
 
 DiplomaCongrats:
-	db   "あなたは　#ずかんを"
-	next "みごと　かんせい　させました！"
-	next "その　いだいな　こうせきを"
-	next "しょうめい　します@"
+	db   "This certifies"
+	next "that you have"
+	next "completed the"
+	next "#DEX!@"
 
 DiplomaGameFreak:
-	db "ゲームフリーク@"
+	db "GAME FRK@" ; ゲームフリーク

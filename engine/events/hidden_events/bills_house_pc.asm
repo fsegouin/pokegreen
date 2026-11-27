@@ -45,14 +45,11 @@ BillsHousePC:
 	ret
 
 BillsHouseMonitorText::
-	text "<PC>の　がめんに"
-	line "てんそうマシンと　でてます！"
-	done
+	text_far _BillsHouseMonitorText
+	text_end
 
 BillsHouseInitiatedText::
-	text "<PLAYER>は　てんそうマシンの"
-	line "ぶんり　プログラムを　きどう　した！@"
-	text_promptbutton
+	text_far _BillsHouseInitiatedText
 	text_asm
 	ld a, SFX_STOP_ALL_MUSIC
 	ld [wNewSoundID], a
@@ -121,17 +118,16 @@ BillsHousePokemonList::
 	jp TextScriptEnd
 
 BillsHousePokemonListText1:
-	text "マサキくんの"
-	line "おきにいり　#　リスト！"
-	prompt
+	text_far _BillsHousePokemonListText1
+	text_end
 
 BillsMonListText:
-	db   "イーブイ"
-	next "ブースター"
-	next "サンダース"
-	next "シャワーズ"
-	next "みるのを　やめる@"
+	db   "EEVEE"
+	next "FLAREON"
+	next "JOLTEON"
+	next "VAPOREON"
+	next "CANCEL@"
 
 BillsHousePokemonListText2:
-	text "どれを　みせて　もらい　ますか？"
-	done
+	text_far _BillsHousePokemonListText2
+	text_end

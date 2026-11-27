@@ -27,21 +27,16 @@ SSAnneBow_TextPointers:
 	db -1 ; end
 
 SSAnneBowSuperNerdText:
-	text "パーティも　そろそろ　おわるし"
-	line "ふねの　しゅっぱつの　じかん　だな"
-	done
+	text_far _SSAnneBowSuperNerdText
+	text_end
 
 SSAnneBowSailor1Text:
-	text "まったく！"
-	line "デッキ　そうじは　らくじゃねえぜ"
-	done
+	text_far _SSAnneBowSailor1Text
+	text_end
 
 SSAnneBowCooltrainerMText:
-	text "うう<⋯>　きもち　わるい！"
-
-	para "<⋯>　ふなよい　したので"
-	line "かぜに　あたってるんです<⋯>"
-	done
+	text_far _SSAnneBowCooltrainerMText
+	text_end
 
 SSAnneBowSailor2Text:
 	text_asm
@@ -50,21 +45,16 @@ SSAnneBowSailor2Text:
 	jp TextScriptEnd
 
 SSAnneBowSailor2BattleText:
-	text "おうおう！　"
-
-	para "ふなのりの　おれと　しょうぶだ！"
-	done
+	text_far _SSAnneBowSailor2BattleText
+	text_end
 
 SSAnneBowSailor2EndBattleText:
-	text "つよいな"
-	line "びっくり　したぜ"
-	prompt
+	text_far _SSAnneBowSailor2EndBattleText
+	text_end
 
 SSAnneBowSailor2AfterBattleText:
-	text "なあ！　この　せかいに"
-	line "#は　ぜんぶで　どのくらい"
-	cont "しゅるいが　あると　おもうか？"
-	done
+	text_far _SSAnneBowSailor2AfterBattleText
+	text_end
 
 SSAnneBowSailor3Text:
 	text_asm
@@ -73,16 +63,13 @@ SSAnneBowSailor3Text:
 	jp TextScriptEnd
 
 SSAnneBowSailor3BattleText:
-	text "おい　ぼうず！"
-	line "のってて　ふなよい　しないか？"
-	done
+	text_far _SSAnneBowSailor3BattleText
+	text_end
 
 SSAnneBowSailor3EndBattleText:
-	text "ゆだん　したか"
-	prompt
+	text_far _SSAnneBowSailor3EndBattleText
+	text_end
 
 SSAnneBowSailor3AfterBattleText:
-	text "おれの　おやじは　#は"
-	line "１００しゅるい　いると　いってたが"
-	cont "おれは　それ　いじょう　だと　おもう"
-	done
+	text_far _SSAnneBowSailor3AfterBattleText
+	text_end

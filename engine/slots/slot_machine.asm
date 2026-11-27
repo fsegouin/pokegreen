@@ -54,9 +54,8 @@ PromptUserToPlaySlots:
 	jp CloseTextDisplay
 
 PlaySlotMachineText:
-	text "スロットマシーンが　ある！"
-	line "あそびますか？"
-	done
+	text_far _PlaySlotMachineText
+	text_end
 
 MainSlotMachineLoop:
 	call SlotMachine_PrintCreditCoins
@@ -149,32 +148,29 @@ MainSlotMachineLoop:
 	jp MainSlotMachineLoop
 
 CoinMultiplierSlotMachineText:
-	db   "３まい"
-	next "２まい"
-	next "１まい@"
+	db   "×3"
+	next "×2"
+	next "×1@"
 
 OutOfCoinsSlotMachineText:
-	text "コインが"
-	line "なくなっちゃった<⋯>"
-	done
+	text_far _OutOfCoinsSlotMachineText
+	text_end
 
 BetHowManySlotMachineText:
-	text "コインを"
-	line "なんまい　かけますか？"
-	done
+	text_far _BetHowManySlotMachineText
+	text_end
 
 StartSlotMachineText:
-	text "スタート！"
-	done
+	text_far _StartSlotMachineText
+	text_end
 
 NotEnoughCoinsSlotMachineText:
-	text "コインが　たりません！"
-	prompt
+	text_far _NotEnoughCoinsSlotMachineText
+	text_end
 
 OneMoreGoSlotMachineText:
-	text "もう　１かい"
-	line "あそびますか？"
-	done
+	text_far _OneMoreGoSlotMachineText
+	text_end
 
 SlotMachine_SetFlags:
 	ld hl, wSlotMachineFlags
@@ -493,11 +489,8 @@ SymbolLinedUpSlotMachineText:
 	ret
 
 LinedUpText:
-	text "が　そろった！"
-	line "コイン@"
-	text_ram wStringBuffer
-	text "まい　いただき！"
-	done
+	text_far _LinedUpText
+	text_end
 
 SlotRewardPointers:
 	dw SlotReward300Func
@@ -514,20 +507,20 @@ SlotRewardPointers:
 	dw SlotReward15Text
 
 SlotReward300Text:
-	db "３００@"
+	db "300@"
 
 SlotReward100Text:
-	db "１００@"
+	db "100@"
 
 SlotReward8Text:
-	db "８@"
+	db "8@"
 
 SlotReward15Text:
-	db "１５@"
+	db "15@"
 
 NotThisTimeText:
-	text "はずれー"
-	prompt
+	text_far _NotThisTimeText
+	text_end
 
 ; compares the slot machine tiles at bc, de, and hl
 SlotMachine_CheckForMatch:
@@ -617,7 +610,7 @@ SlotReward300Func:
 	ret
 
 YeahText:
-	text "やった！@"
+	text_far _YeahText
 	text_pause
 	text_end
 

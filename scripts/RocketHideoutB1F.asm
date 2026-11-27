@@ -62,18 +62,16 @@ RocketHideoutB1FRocket1Text:
 	jp TextScriptEnd
 
 RocketHideoutB1FRocket1BattleText:
-	text "<⋯>　おまえは　だれだ？"
-	line "どうやって　ここに　はいった"
-	done
+	text_far _RocketHideoutB1FRocket1BattleText
+	text_end
 
 RocketHideoutB1FRocket1EndBattleText:
-	text "あう！　やられた"
-	prompt
+	text_far _RocketHideoutB1FRocket1EndBattleText
+	text_end
 
 RocketHideoutB1FRocket1AfterBattleText:
-	text "くそう<⋯>　おまえ"
-	line "<ROCKET>を　なめてるな！"
-	done
+	text_far _RocketHideoutB1FRocket1AfterBattleText
+	text_end
 
 RocketHideoutB1FRocket2Text:
 	text_asm
@@ -82,18 +80,16 @@ RocketHideoutB1FRocket2Text:
 	jp TextScriptEnd
 
 RocketHideoutB1FRocket2BattleText:
-	text "<ROCKET>に"
-	line "しのび　こむ　とは　なんて　やつ"
-	done
+	text_far _RocketHideoutB1FRocket2BattleText
+	text_end
 
 RocketHideoutB1FRocket2EndBattleText:
-	text "ばったり<⋯>！"
-	prompt
+	text_far _RocketHideoutB1FRocket2EndBattleText
+	text_end
 
 RocketHideoutB1FRocket2AfterBattleText:
-	text "くそう！　このまま　らくに"
-	line "すすめると　おもうな！"
-	done
+	text_far _RocketHideoutB1FRocket2AfterBattleText
+	text_end
 
 RocketHideoutB1FRocket3Text:
 	text_asm
@@ -102,18 +98,16 @@ RocketHideoutB1FRocket3Text:
 	jp TextScriptEnd
 
 RocketHideoutB1FRocket3BattleText:
-	text "しんにゅうしゃを　はっけん！"
-	done
+	text_far _RocketHideoutB1FRocket3BattleText
+	text_end
 
 RocketHideoutB1FRocket3EndBattleText:
-	text "ああ！　だめか"
-	prompt
+	text_far _RocketHideoutB1FRocket3EndBattleText
+	text_end
 
 RocketHideoutB1FRocket3AfterBattleText:
-	text "ふん<⋯>！"
-	line "シルフスコープを　さがしてる？"
-	cont "<⋯>　おれは　しらねえよ"
-	done
+	text_far _RocketHideoutB1FRocket3AfterBattleText
+	text_end
 
 RocketHideoutB1FRocket4Text:
 	text_asm
@@ -122,18 +116,16 @@ RocketHideoutB1FRocket4Text:
 	jp TextScriptEnd
 
 RocketHideoutB1FRocket4BattleText:
-	text "ここに　きた　ねらいは　なんだ？"
-	done
+	text_far _RocketHideoutB1FRocket4BattleText
+	text_end
 
 RocketHideoutB1FRocket4EndBattleText:
-	text "こりゃ　イカン"
-	prompt
+	text_far _RocketHideoutB1FRocket4EndBattleText
+	text_end
 
 RocketHideoutB1FRocket4AfterBattleText:
-	text "わかった　いう<⋯>"
-	line "ボスに　あいたい　なら"
-	cont "エレベータに　のるんだな"
-	done
+	text_far _RocketHideoutB1FRocket4AfterBattleText
+	text_end
 
 RocketHideoutB1FRocket5Text:
 	text_asm
@@ -142,12 +134,11 @@ RocketHideoutB1FRocket5Text:
 	jp TextScriptEnd
 
 RocketHideoutB1FRocket5BattleText:
-	text "まいごの　まいごの<⋯>"
-	line "ぼうや　かな？"
-	done
+	text_far _RocketHideoutB1FRocket5BattleText
+	text_end
 
 RocketHideoutB1FRocket5EndBattleText:
-	text "なんで　じゃ@"
+	text_far _RocketHideoutB1FRocket5EndBattleText
 	text_asm
 	SetEvent EVENT_BEAT_ROCKET_HIDEOUT_1_TRAINER_4
 	ld hl, .prompt_end
@@ -158,6 +149,5 @@ RocketHideoutB1FRocket5EndBattleText:
 	text_end
 
 RocketHideoutB1FRocket5AfterBattleText:
-	text "あれ？　いまの　さわぎで"
-	line "とびらが　あいた　しまった"
-	done
+	text_far _RocketHideoutB1FRocket5AfterBattleText
+	text_end

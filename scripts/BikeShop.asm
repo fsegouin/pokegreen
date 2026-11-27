@@ -77,59 +77,40 @@ BikeShopClerkText:
 	jp TextScriptEnd
 
 BikeShopMenuText:
-	db   "じてんしゃ　１００００００円"
-	next "かわない@"
+	db   "BIKE  1000000¥" ; じてんしゃ　１００００００円
+	next "CANCEL@" ; かわない
 
 BikeShopClerkWelcomeText:
-	text "はい　はい！　いらっしゃい！"
-	line "ここは　ミラクル　じてんしゃや！"
-
-	para "ほりだしもの　あるよー！"
-	line "かってくー？"
-	prompt
+	text_far _BikeShopClerkWelcomeText
+	text_end
 
 BikeShopClerkDoYouLikeItText:
-	text "かっこいい　じてんしゃ　あるけど"
-	line "かって　いかない？"
-	done
+	text_far _BikeShopClerkDoYouLikeItText
+	text_end
 
 BikeShopCantAffordText:
-	text "おきゃくさん！"
-	line "おかねが　たりませんなー！"
-	prompt
+	text_far _BikeShopCantAffordText
+	text_end
 
 BikeShopClerkOhThatsAVoucherText:
-	text "あー　それは<⋯>！"
-
-	para "じてんしゃ　ひきかえけん！"
-
-	para "<⋯>わかりました！"
-	line "ささっ　これを　どうぞ！"
-	prompt
+	text_far _BikeShopClerkOhThatsAVoucherText
+	text_end
 
 BikeShopExchangedVoucherText:
-	text "<PLAYER>は　ひきかえけんで"
-	line "じてんしゃを　もらった！@"
-	sound_get_key_item
+	text_far _BikeShopExchangedVoucherText
 	text_end
 
 BikeShopComeAgainText:
-	text "また　よろしく！"
-	line "ありがとう　ございました！"
-	done
+	text_far _BikeShopComeAgainText
+	text_end
 
 BikeShopClerkHowDoYouLikeYourBicycleText:
-	text "やあ　こんちは！　じてんしゃの"
-	line "のりごこちは　いかが　です？"
-
-	para "あの　じてんしゃ　なら"
-	line "サイクリング　ロードは　もちろん"
-	cont "どうくつ　だって　はしれちゃうよ！"
-	done
+	text_far _BikeShopClerkHowDoYouLikeYourBicycleText
+	text_end
 
 BikeShopBagFullText:
-	text "じてんしゃを　もっていけないよ"
-	done
+	text_far _BikeShopBagFullText
+	text_end
 
 BikeShopMiddleAgedWomanText:
 	text_asm
@@ -138,12 +119,8 @@ BikeShopMiddleAgedWomanText:
 	jp TextScriptEnd
 
 .Text:
-	text "うーん<⋯>！"
-	line "やっぱり　ママチャリ　かしら？"
-
-	para "マウンテン　バイクに"
-	line "かいものカゴ　にあわない　もん"
-	done
+	text_far _BikeShopMiddleAgedWomanText
+	text_end
 
 BikeShopYoungsterText:
 	text_asm
@@ -156,12 +133,9 @@ BikeShopYoungsterText:
 	jp TextScriptEnd
 
 .TheseBikesAreExpensiveText:
-	text "この　みせの　じてんしゃ"
-	line "ものは　いいけど　たかいよ！"
-	cont "ぼくには　かえないね"
-	done
+	text_far _BikeShopYoungsterTheseBikesAreExpensiveText
+	text_end
 
 .CoolBikeText:
-	text "きみの　じてんしゃ　かっこいい"
-	line "うらやましいなあ"
-	done
+	text_far _BikeShopYoungsterCoolBikeText
+	text_end

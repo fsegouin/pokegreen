@@ -7,17 +7,9 @@ ViridianForestNorthGate_TextPointers:
 	dw_const ViridianForestNorthGateGrampsText,    TEXT_VIRIDIANFORESTNORTHGATE_GRAMPS
 
 ViridianForestNorthGateSuperNerdText:
-	text "もりや　どうくつ　しか"
-	line "いない　#も　おおいよ"
-
-	para "いろんな　#　とるなら"
-	line "しつこく　さがしまわる　ことだね"
-	done
+	text_far _ViridianForestNorthGateSuperNerdText
+	text_end
 
 ViridianForestNorthGateGrampsText:
-	text "どうろの　あちこちに"
-	line "ほそい　きが　あったろ？"
-
-	para "あそこは　#の　わざで"
-	line "きって　とおれる　そうじゃ"
-	done
+	text_far _ViridianForestNorthGateGrampsText
+	text_end

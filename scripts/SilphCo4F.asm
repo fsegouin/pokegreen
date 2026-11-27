@@ -116,14 +116,12 @@ SilphCo4FSilphWorkerMText:
 	jp TextScriptEnd
 
 .ImHidingText:
-	text "びくびく<⋯>　こわくて"
-	line "ここに　かくれてるんだ<⋯>"
-	done
+	text_far _SilphCo4FSilphWorkerMImHidingText
+	text_end
 
 .TeamRocketIsGoneText:
-	text "え<⋯>"
-	line "<ROCKET>　もう　いないの？"
-	done
+	text_far _SilphCo4FSilphWorkerMTeamRocketIsGoneText
+	text_end
 
 SilphCo4FRocket1Text:
 	text_asm
@@ -132,19 +130,16 @@ SilphCo4FRocket1Text:
 	jp TextScriptEnd
 
 SilphCo4FRocket1BattleText:
-	text "シルフ　カンパニーは"
-	line "<ROCKET>が　せんきょした！"
-	done
+	text_far _SilphCo4FRocket1BattleText
+	text_end
 
 SilphCo4FRocket1EndBattleText:
-	text "ぐぐぐ<⋯>"
-	prompt
+	text_far _SilphCo4FRocket1EndBattleText
+	text_end
 
 SilphCo4FRocket1AfterBattleText:
-	text "がはは！"
-	line "ボスは　まえから"
-	cont "ここを　ねらってたのだ"
-	done
+	text_far _SilphCo4FRocket1AfterBattleText
+	text_end
 
 SilphCo4FScientistText:
 	text_asm
@@ -153,20 +148,16 @@ SilphCo4FScientistText:
 	jp TextScriptEnd
 
 SilphCo4FScientistBattleText:
-	text "#は"
-	line "おれの　ちゅうじつな　こぶんだぜ！"
-	done
+	text_far _SilphCo4FScientistBattleText
+	text_end
 
 SilphCo4FScientistEndBattleText:
-	text "くそ！"
-	line "なさけない　#め"
-	prompt
+	text_far _SilphCo4FScientistEndBattleText
+	text_end
 
 SilphCo4FScientistAfterBattleText:
-	text "この　ビルの　ドアは　ぜんぶ"
-	line "でんし　ロック　されてるぜ！"
-	cont "カードキーが　ないと　あかないぜ！"
-	done
+	text_far _SilphCo4FScientistAfterBattleText
+	text_end
 
 SilphCo4FRocket2Text:
 	text_asm
@@ -175,14 +166,13 @@ SilphCo4FRocket2Text:
 	jp TextScriptEnd
 
 SilphCo4FRocket2BattleText:
-	text "ふしんな　やつを　はっけん！"
-	done
+	text_far _SilphCo4FRocket2BattleText
+	text_end
 
 SilphCo4FRocket2EndBattleText:
-	text "おまえ　なにものだ"
-	prompt
+	text_far _SilphCo4FRocket2EndBattleText
+	text_end
 
 SilphCo4FRocket2AfterBattleText:
-	text "１１かいに　いる"
-	line "ボスに　れんらく　しなくては！"
-	done
+	text_far _SilphCo4FRocket2AfterBattleText
+	text_end

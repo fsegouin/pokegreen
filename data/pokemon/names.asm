@@ -1,193 +1,193 @@
 MonsterNames::
 	table_width NAME_LENGTH - 1
-	dname "サイドン"
-	dname "ガルーラ"
-	dname "ニドラン♂"
-	dname "ピッピ"
-	dname "オニスズメ"
-	dname "ビリリダマ"
-	dname "ニドキング"
-	dname "ヤドラン"
-	dname "フシギソウ"
-	dname "ナッシー"
-	dname "ベロリンガ"
-	dname "タマタマ"
-	dname "ベトベター"
-	dname "ゲンガー"
-	dname "ニドラン♀"
-	dname "ニドクイン"
-	dname "カラカラ"
-	dname "サイホーン"
-	dname "ラプラス"
-	dname "ウインディ"
-	dname "ミュウ"
-	dname "ギャラドス"
-	dname "シェルダー"
-	dname "メノクラゲ"
-	dname "ゴース"
-	dname "ストライク"
-	dname "ヒトデマン"
-	dname "カメックス"
-	dname "カイロス"
-	dname "モンジャラ"
-	dname "けつばん"
-	dname "けつばん"
-	dname "ガーディ"
-	dname "イワーク"
-	dname "オニドリル"
-	dname "ポッポ"
-	dname "ヤドン"
-	dname "ユンゲラー"
-	dname "ゴローン"
-	dname "ラッキー"
-	dname "ゴーリキー"
-	dname "バリヤード"
-	dname "サワムラー"
-	dname "エビワラー"
-	dname "アーボック"
-	dname "パラセクト"
-	dname "コダック"
-	dname "スリープ"
-	dname "ゴローニャ"
-	dname "けつばん"
-	dname "ブーバー"
-	dname "けつばん"
-	dname "エレブー"
-	dname "レアコイル"
-	dname "ドガース"
-	dname "けつばん"
-	dname "マンキー"
-	dname "パウワウ"
-	dname "ディグダ"
-	dname "ケンタロス"
-	dname "けつばん"
-	dname "けつばん"
-	dname "けつばん"
-	dname "カモネギ"
-	dname "コンパン"
-	dname "カイリュー"
-	dname "けつばん"
-	dname "けつばん"
-	dname "けつばん"
-	dname "ドードー"
-	dname "ニョロモ"
-	dname "ルージュラ"
-	dname "ファイヤー"
-	dname "フリーザー"
-	dname "サンダー"
-	dname "メタモン"
-	dname "ニャース"
-	dname "クラブ"
-	dname "けつばん"
-	dname "けつばん"
-	dname "けつばん"
-	dname "ロコン"
-	dname "キュウコン"
-	dname "ピカチュウ"
-	dname "ライチュウ"
-	dname "けつばん"
-	dname "けつばん"
-	dname "ミニリュウ"
-	dname "ハクリュー"
-	dname "カブト"
-	dname "カブトプス"
-	dname "タッツー"
-	dname "シードラ"
-	dname "けつばん"
-	dname "けつばん"
-	dname "サンド"
-	dname "サンドパン"
-	dname "オムナイト"
-	dname "オムスター"
-	dname "プリン"
-	dname "プクリン"
-	dname "イーブイ"
-	dname "ブースター"
-	dname "サンダース"
-	dname "シャワーズ"
-	dname "ワンリキー"
-	dname "ズバット"
-	dname "アーボ"
-	dname "パラス"
-	dname "ニョロゾ"
-	dname "ニョロボン"
-	dname "ビードル"
-	dname "コクーン"
-	dname "スピアー"
-	dname "けつばん"
-	dname "ドードリオ"
-	dname "オコリザル"
-	dname "ダグトリオ"
-	dname "モルフォン"
-	dname "ジュゴン"
-	dname "けつばん"
-	dname "けつばん"
-	dname "キャタピー"
-	dname "トランセル"
-	dname "バタフリー"
-	dname "カイリキー"
-	dname "けつばん"
-	dname "ゴルダック"
-	dname "スリーパー"
-	dname "ゴルバット"
-	dname "ミュウツー"
-	dname "カビゴン"
-	dname "コイキング"
-	dname "けつばん"
-	dname "けつばん"
-	dname "ベトベトン"
-	dname "けつばん"
-	dname "キングラー"
-	dname "パルシェン"
-	dname "けつばん"
-	dname "マルマイン"
-	dname "ピクシー"
-	dname "マタドガス"
-	dname "ペルシアン"
-	dname "ガラガラ"
-	dname "けつばん"
-	dname "ゴースト"
-	dname "ケーシィ"
-	dname "フーディン"
-	dname "ピジョン"
-	dname "ピジョット"
-	dname "スターミー"
-	dname "フシギダネ"
-	dname "フシギバナ"
-	dname "ドククラゲ"
-	dname "けつばん"
-	dname "トサキント"
-	dname "アズマオウ"
-	dname "けつばん"
-	dname "けつばん"
-	dname "けつばん"
-	dname "けつばん"
-	dname "ポニータ"
-	dname "ギャロップ"
-	dname "コラッタ"
-	dname "ラッタ"
-	dname "ニドリーノ"
-	dname "ニドリーナ"
-	dname "イシツブテ"
-	dname "ポリゴン"
-	dname "プテラ"
-	dname "けつばん"
-	dname "コイル"
-	dname "けつばん"
-	dname "けつばん"
-	dname "ヒトカゲ"
-	dname "ゼニガメ"
-	dname "リザード"
-	dname "カメール"
-	dname "リザードン"
-	dname "けつばん"
-	dname "けつばん"
-	dname "けつばん"
-	dname "ゴースト"
-	dname "ナゾノクサ"
-	dname "クサイハナ"
-	dname "ラフレシア"
-	dname "マダツボミ"
-	dname "ウツドン"
-	dname "ウツボット"
+	dname "RHYDN" ; サイドン
+	dname "KANGA" ; ガルーラ
+	dname "NIDO♂" ; ニドラン♂
+	dname "CLEFY" ; ピッピ
+	dname "SPROW" ; オニスズメ
+	dname "VOLTB" ; ビリリダマ
+	dname "NIDOK" ; ニドキング
+	dname "SLWBR" ; ヤドラン
+	dname "IVYSR" ; フシギソウ
+	dname "EXGTR" ; ナッシー
+	dname "LIKTG" ; ベロリンガ
+	dname "EXGCT" ; タマタマ
+	dname "GRIMR" ; ベトベター
+	dname "GENGR" ; ゲンガー
+	dname "NIDO♀" ; ニドラン♀
+	dname "NIDOQ" ; ニドクイン
+	dname "CUBON" ; カラカラ
+	dname "RHYHN" ; サイホーン
+	dname "LAPRS" ; ラプラス
+	dname "ARCNN" ; ウインディ
+	dname "MEW" ; ミュウ
+	dname "GYRDS" ; ギャラドス
+	dname "SHLDR" ; シェルダー
+	dname "TNTCL" ; メノクラゲ
+	dname "GASTL" ; ゴース
+	dname "SCYTH" ; ストライク
+	dname "STARY" ; ヒトデマン
+	dname "BLSTS" ; カメックス
+	dname "PINSR" ; カイロス
+	dname "TNGLA" ; モンジャラ
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "GRWLT" ; ガーディ
+	dname "ONIX" ; イワーク
+	dname "FEROW" ; オニドリル
+	dname "PIDGY" ; ポッポ
+	dname "SLOWP" ; ヤドン
+	dname "KDBRA" ; ユンゲラー
+	dname "GRVLR" ; ゴローン
+	dname "CHNSY" ; ラッキー
+	dname "MCHOK" ; ゴーリキー
+	dname "MIME" ; バリヤード
+	dname "HTLEE" ; サワムラー
+	dname "HTCHN" ; エビワラー
+	dname "ARBOK" ; アーボック
+	dname "PRSCT" ; パラセクト
+	dname "PSYDK" ; コダック
+	dname "DROWZ" ; スリープ
+	dname "GOLEM" ; ゴローニャ
+	dname "MISNO" ; けつばん
+	dname "MAGMR" ; ブーバー
+	dname "MISNO" ; けつばん
+	dname "ELBUZ" ; エレブー
+	dname "MAGNT" ; レアコイル
+	dname "KOFFN" ; ドガース
+	dname "MISNO" ; けつばん
+	dname "MANKY" ; マンキー
+	dname "SEEL" ; パウワウ
+	dname "DIGLT" ; ディグダ
+	dname "TAURS" ; ケンタロス
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "FRFCH" ; カモネギ
+	dname "VENNT" ; コンパン
+	dname "DRGNT" ; カイリュー
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "DODUO" ; ドードー
+	dname "POLWG" ; ニョロモ
+	dname "JYNX" ; ルージュラ
+	dname "MLTRS" ; ファイヤー
+	dname "ARTCN" ; フリーザー
+	dname "ZAPDS" ; サンダー
+	dname "DITTO" ; メタモン
+	dname "MEOWT" ; ニャース
+	dname "KRABY" ; クラブ
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "VULPX" ; ロコン
+	dname "NINTL" ; キュウコン
+	dname "PIKA" ; ピカチュウ
+	dname "RAICH" ; ライチュウ
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "DRTNI" ; ミニリュウ
+	dname "DRGNR" ; ハクリュー
+	dname "KBUTO" ; カブト
+	dname "KBTPS" ; カブトプス
+	dname "HRSEA" ; タッツー
+	dname "SEADR" ; シードラ
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "SNDSH" ; サンド
+	dname "SNDSL" ; サンドパン
+	dname "OMNYT" ; オムナイト
+	dname "OMSTR" ; オムスター
+	dname "JIGLY" ; プリン
+	dname "WIGLY" ; プクリン
+	dname "EEVEE" ; イーブイ
+	dname "FLARN" ; ブースター
+	dname "JOLTN" ; サンダース
+	dname "VAPOR" ; シャワーズ
+	dname "MACHP" ; ワンリキー
+	dname "ZUBAT" ; ズバット
+	dname "EKANS" ; アーボ
+	dname "PARAS" ; パラス
+	dname "PLWRL" ; ニョロゾ
+	dname "PLRTH" ; ニョロボン
+	dname "WEEDL" ; ビードル
+	dname "KAKNA" ; コクーン
+	dname "BDRIL" ; スピアー
+	dname "MISNO" ; けつばん
+	dname "DODRI" ; ドードリオ
+	dname "PRIMP" ; オコリザル
+	dname "DUGTR" ; ダグトリオ
+	dname "VNMTH" ; モルフォン
+	dname "DWGNG" ; ジュゴン
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "CATER" ; キャタピー
+	dname "METPD" ; トランセル
+	dname "BFREE" ; バタフリー
+	dname "MCHMP" ; カイリキー
+	dname "MISNO" ; けつばん
+	dname "GOLDK" ; ゴルダック
+	dname "HYPNO" ; スリーパー
+	dname "GOLBT" ; ゴルバット
+	dname "MEWTW" ; ミュウツー
+	dname "SNRLX" ; カビゴン
+	dname "MGKRP" ; コイキング
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "MUK" ; ベトベトン
+	dname "MISNO" ; けつばん
+	dname "KNGLR" ; キングラー
+	dname "CLYST" ; パルシェン
+	dname "MISNO" ; けつばん
+	dname "ELCTD" ; マルマイン
+	dname "CLEFB" ; ピクシー
+	dname "WEEZN" ; マタドガス
+	dname "PERSN" ; ペルシアン
+	dname "MRWAK" ; ガラガラ
+	dname "MISNO" ; けつばん
+	dname "GHOST" ; ゴースト
+	dname "ABRA" ; ケーシィ
+	dname "ALKZM" ; フーディン
+	dname "PDGTO" ; ピジョン
+	dname "PIDGT" ; ピジョット
+	dname "STRMI" ; スターミー
+	dname "BULBA" ; フシギダネ
+	dname "VENUS" ; フシギバナ
+	dname "TNTCR" ; ドククラゲ
+	dname "MISNO" ; けつばん
+	dname "GLDEN" ; トサキント
+	dname "SKING" ; アズマオウ
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "PONYT" ; ポニータ
+	dname "RPDSH" ; ギャロップ
+	dname "RATTA" ; コラッタ
+	dname "RATCT" ; ラッタ
+	dname "NDRNO" ; ニドリーノ
+	dname "NDRNA" ; ニドリーナ
+	dname "GEODD" ; イシツブテ
+	dname "PORYG" ; ポリゴン
+	dname "AERO" ; プテラ
+	dname "MISNO" ; けつばん
+	dname "MAGNM" ; コイル
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "CHARM" ; ヒトカゲ
+	dname "SQRTL" ; ゼニガメ
+	dname "CHMLN" ; リザード
+	dname "WRTRT" ; カメール
+	dname "CHZRD" ; リザードン
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "MISNO" ; けつばん
+	dname "GHOST" ; ゴースト
+	dname "ODDSH" ; ナゾノクサ
+	dname "GLOOM" ; クサイハナ
+	dname "VILEP" ; ラフレシア
+	dname "BELLS" ; マダツボミ
+	dname "WEEPN" ; ウツドン
+	dname "VICTR" ; ウツボット
 	assert_table_length NUM_POKEMON_INDEXES

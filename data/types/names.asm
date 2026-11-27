@@ -25,19 +25,19 @@ ENDR
 
 	assert_table_length NUM_TYPES
 
-.Normal:   db "ノーマル@"
-.Fighting: db "かくとう@"
-.Flying:   db "ひこう@"
-.Poison:   db "どく　@"
-.Fire:     db "ほのお@"
-.Water:    db "みず　@"
-.Grass:    db "くさ　@"
-.Electric: db "でんき@"
-.Psychic:  db "エスパー@"
-.Ice:      db "こおり@"
-.Ground:   db "じめん@"
-.Rock:     db "いわ@"
-.Bird:     db "とり@"
-.Bug:      db "むし@"
-.Ghost:    db "ゴースト@"
-.Dragon:   db "ドラゴン@"
+.Normal:   db "NORM@" ; ノーマル
+.Fighting: db "FGHT@" ; かくとう
+.Flying:   db "FLY@" ; ひこう
+.Poison:   db "PSN@" ; どく
+.Fire:     db "FIRE@" ; ほのお
+.Water:    db "WATR@" ; みず
+.Grass:    db "GRAS@" ; くさ
+.Electric: db "ELEC@" ; でんき
+.Psychic:  db "PSY@" ; エスパー
+.Ice:      db "ICE@" ; こおり
+.Ground:   db "GRND@" ; じめん
+.Rock:     db "ROCK@" ; いわ
+.Bird:     db "BIRD@" ; とり
+.Bug:      db "BUG@" ; むし
+.Ghost:    db "GHST@" ; ゴースト
+.Dragon:   db "DRGN@" ; ドラゴン

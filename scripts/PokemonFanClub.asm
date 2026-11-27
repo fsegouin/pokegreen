@@ -38,16 +38,12 @@ PokemonFanClubPikachuFanText:
 	jp TextScriptEnd
 
 .NormalText:
-	text "みてよ！　うちの　ピカチュウ"
-	line "なんて　かわいい　しっぽ！"
-	done
+	text_far _PokemonFanClubPikachuFanNormalText
+	text_end
 
 .BetterText:
-	text "なにを！"
-
-	para "うちの　ピカチュウの　ほうが"
-	line "その　ばいは　かわいい　わい！"
-	done
+	text_far _PokemonFanClubPikachuFanBetterText
+	text_end
 
 PokemonFanClubSeelFanText:
 	text_asm
@@ -65,18 +61,12 @@ PokemonFanClubSeelFanText:
 	jp TextScriptEnd
 
 .NormalText:
-	text "あたしの　いとしい　パウワウ！"
-
-	para "だきしめると"
-	line "きゅー！　って　なくのよ！"
-	done
+	text_far _PokemonFanClubSeelFanNormalText
+	text_end
 
 .BetterText:
-	text "おほほ！"
-
-	para "あたしの　パウワウの　ほうが"
-	line "その　ばいは　かわいいわよ！"
-	done
+	text_far _PokemonFanClubSeelFanBetterText
+	text_end
 
 PokemonFanClubPikachuText:
 	text_asm
@@ -88,8 +78,8 @@ PokemonFanClubPikachuText:
 	jp TextScriptEnd
 
 .Text
-	text "ピカチュウ『ちゅー　ぴかちゅ"
-	done
+	text_far _PokemonFanClubPikachuText
+	text_end
 
 PokemonFanClubSeelText:
 	text_asm
@@ -101,8 +91,8 @@ PokemonFanClubSeelText:
 	jp TextScriptEnd
 
 .Text:
-	text "パウワウ『きゅー"
-	done
+	text_far _PokemonFanClubSeelText
+	text_end
 
 PokemonFanClubChairmanText:
 	text_asm
@@ -141,102 +131,37 @@ PokemonFanClubChairmanText:
 	jp TextScriptEnd
 
 .IntroText:
-	text "#　だいすき　クラブの"
-	line "かいちょうは　わし　じゃ！"
-
-	para "かってる　#は"
-	line "１００ぴきを　こえとる！"
-
-	para "#に　かんしては"
-	line "ホント　うるさい！　ですぞ！"
-
-	para "で<⋯>"
-
-	para "きみは　わしの　#　じまんを"
-	line "ききに　きたの　かね？"
-	done
+	text_far _PokemonFanClubChairmanIntroText
+	text_end
 
 .StoryText:
-	text "そうか！"
-	line "では　さっそく　はじめるか！"
-
-	para "あのな<⋯>　わしの　おきにいりの"
-	line "ギャロップがな<⋯>　<⋯>"
-
-	para "<⋯>　でな<⋯>　が<⋯>"
-	cont "<⋯>　<⋯>　かわいくてな<⋯>"
-	cont "たまらん<⋯>　くう<⋯>"
-	cont "<⋯>　さらに<⋯>　もう<⋯>"
-	cont "すごすぎ<⋯>　<⋯>　で<⋯>"
-	cont "<⋯>　そう　おもうか<⋯>"
-	cont "どうして<⋯>　<⋯>　すき<⋯>"
-	cont "<⋯>　はー！"
-
-	para "<⋯>　<⋯>　だきしめて<⋯>"
-	cont "ねるときも<⋯>"
-	cont "<⋯>　じゃろ<⋯>　<⋯>"
-	cont "<⋯>　<⋯>　すばらし<⋯>！"
-	cont "<⋯>　うつくし<⋯>"
-	cont "<⋯>　<⋯>　ありゃ！"
-	cont "もう　こんな　じかんか！"
-	cont "ちょっと　しゃべり　すぎたわい"
-
-	para "わしの　#　じまんを"
-	line "おとなしく　きいてた　おれいに"
-	cont "<⋯>これは　きもち　じゃ！"
-	prompt
+	text_far _PokemonFanClubChairmanStoryText
+	text_end
 
 .BikeVoucherText:
-	text "<PLAYER>は　かいちょうから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
-	sound_get_key_item
-	text_start
-
-	para "その　ひきかえけんで"
-	line "タダで　じてんしゃが　もらえる！"
-
-	para "なに　わしには　おきにいりの"
-	line "とり#　オニドリルが　おる"
-	cont "いきたい　ところへ　ひとっとびじゃ"
-
-	para "だから　じてんしゃ　など　いらん！"
-
-	para "じてんしゃは　きみが"
-	line "すきに　のったら　ええ！"
-	done
+	text_far _PokemonFanClubReceivedBikeVoucherText
+	text_end
 
 .NoStoryText:
-	text "なんじゃ<⋯>　つまらん"
-	line "きく　きに　なったら　きてくれい！"
-	done
+	text_far _PokemonFanClubNoStoryText
+	text_end
 
 .FinalText:
-	text "やー　やー　<PLAYER>くん！"
-
-	para "また　わしの　#　じまんを"
-	line "ききに　きたの　かね！"
-
-	para "<⋯>　え　ちがう？"
-	line "なんじゃ<⋯>　つまらん"
-	done
+	text_far _PokemonFanClubChairFinalText
+	text_end
 
 .BagFullText:
-	text "にもつが　いっぱい　じゃ！"
-	done
+	text_far _PokemonFanClubBagFullText
+	text_end
 
 PokemonFanClubReceptionistText:
-	text "うちの　かいちょうは"
-	line "ホント　#に　うるさいの！"
-	done
+	text_far _PokemonFanClubReceptionistText
+	text_end
 
 PokemonFanClubSign1Text:
-	text "かいぬしの　じまん　ばなしには"
-	line "しずかに　みみを　かたむけよう！"
-	done
+	text_far _PokemonFanClubSign1Text
+	text_end
 
 PokemonFanClubSign2Text:
-	text "ひとの　じまん　ばなしは"
-	line "１０ばい　にして　かえそう！"
-	done
+	text_far _PokemonFanClubSign2Text
+	text_end

@@ -130,36 +130,17 @@ BrunosRoomBrunoText:
 	jp TextScriptEnd
 
 BrunosRoomBrunoBattleText:
-	text "おれは　してんのうの　シバ！"
-
-	para "ひとも　#も"
-	line "たたかい　きたえれば"
-	cont "どこまでも　つよくなる！"
-
-	para "おれは　そんな　きたえ　ぬかれた"
-	line "#と　ともに　いきてきた！"
-	cont "そして　これからもな！"
-
-	para "<PLAYER>と　いったな！"
-
-	para "おれたちの　スーパー　パワーを"
-	line "うけて　みるが　いい！"
-
-	para "ウー！　ハーッ！"
-	done
+	text_far _BrunosRoomBrunoBattleText
+	text_end
 
 BrunosRoomBrunoEndBattleText:
-	text "どうした　ことだ！"
-	line "<⋯>　おれが　まけるとは！"
-	prompt
+	text_far _BrunosRoomBrunoEndBattleText
+	text_end
 
 BrunosRoomBrunoAfterBattleText:
-	text "まけちまったら"
-	line "おれの　でばんは　おわりだ！"
-	cont "くそッ！　つぎに　いって　くれ！"
-	done
+	text_far _BrunosRoomBrunoAfterBattleText
+	text_end
 
 BrunosRoomBrunoDontRunAwayText:
-	text "だれかの　こえが　きこえる<⋯>"
-	line "「にげては　ならん！」"
-	done
+	text_far _BrunosRoomBrunoDontRunAwayText
+	text_end

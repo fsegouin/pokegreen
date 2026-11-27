@@ -299,31 +299,20 @@ CancelledEvolution:
 	jp Evolution_PartyMonLoop
 
 EvolvedText:
-	text "おめでとう！　@"
-	text_ram wStringBuffer
-	text "は"
-	done
+	text_far _EvolvedText
+	text_end
 
 IntoText:
-	text_start
-	line "@"
-	text_ram wNameBuffer
-	text "に　しんかした"
-	done
+	text_far _IntoText
+	text_end
 
 StoppedEvolvingText:
-	text "あれ<⋯>？"
-	line "@"
-	text_ram wStringBuffer
-	text "の　へんかが　とまった！"
-	prompt
+	text_far _StoppedEvolvingText
+	text_end
 
 IsEvolvingText:
-	text "<⋯>　おや！？"
-	line "@"
-	text_ram wStringBuffer
-	text "の　ようすが<⋯>！"
-	done
+	text_far _IsEvolvingText
+	text_end
 
 Evolution_ReloadTilesetTilePatterns:
 	ld a, [wLinkState]

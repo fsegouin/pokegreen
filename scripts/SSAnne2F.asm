@@ -184,14 +184,8 @@ SSAnne2F_TextPointers:
 	dw_const SSAnne2FRivalCutMasterText, TEXT_SSANNE2F_RIVAL_CUT_MASTER
 
 SSAnne2FWaiterText:
-	text "この　ふねは　せかい　かくちの"
-	line "#　<TRAINER>が　のってる"
-	cont "あこがれの　ごうか　きゃくせん！"
-
-	para "みなとに　つくたびに"
-	line "しょうたい　された　<TRAINER>と"
-	cont "こうりゅう　パーティを　してます"
-	done
+	text_far _SSAnne2FWaiterText
+	text_end
 
 SSAnne2FRivalText:
 	text_asm
@@ -206,53 +200,17 @@ SSAnne2FRivalText:
 	jp TextScriptEnd
 
 .Text:
-	text "<RIVAL>『ボン　ジュール！"
-	line "<PLAYER>！"
-
-	para "おやおや！　こんな　ところで"
-	line "あう　とは<⋯>！"
-
-	para "<PLAYER><⋯>"
-	line "しょうたい　されてたっけ？"
-
-	para "それで　#　ずかんの"
-	line "データは　あつまったか！"
-
-	para "おれ　なんか"
-	line "もう　４０しゅるい　つかまえたぜ！"
-
-	para "みち　いっぽん　ちがう　だけで"
-	line "とれる　#も　ちがうぜ！"
-
-	para "ちゃんと　くさむら　はいって"
-	line "さがして　みろ！"
-	done
+	text_far _SSAnne2FRivalText
+	text_end
 
 SSAnne2FRivalDefeatedText:
-	text "ふん<⋯>！"
-
-	para "とにかく<⋯>　#は"
-	line "そこそこ　そだててる　ようだな！"
-	prompt
+	text_far _SSAnne2FRivalDefeatedText
+	text_end
 
 SSAnne2FRivalVictoryText:
-	text "<PLAYER><⋯>！"
-	line "ふなよい　してるのか！"
-
-	para "もっと　からだ"
-	line "きたえた　ほうが　いいぜ！"
-	prompt
+	text_far _SSAnne2FRivalVictoryText
+	text_end
 
 SSAnne2FRivalCutMasterText:
-	text "<RIVAL>『いあいぎりの　めいじんが"
-	line "ふねに　のってるって　いう　からよ"
-
-	para "あって　みたら"
-	line "これが　ただの　ふなよい　おやじ！"
-
-	para "でも　この　わざが"
-	line "また　つかえるんだよなー！"
-
-	para "おまえも　あって　みると　いいぜ！"
-	line "じゃー　あばよ！"
-	done
+	text_far _SSAnne2FRivalCutMasterText
+	text_end

@@ -39,19 +39,17 @@ Route6CooltrainerM1Text:
 	jp TextScriptEnd
 
 Route6CooltrainerM1BattleText:
-	text "だれだ！"
-	line "ぼくらの　ひそひそ　ばなしを"
-	cont "ぬすみ　ぎき　してる　やつは！"
-	done
+	text_far _Route6CooltrainerM1BattleText
+	text_end
 
 Route6CooltrainerM1EndBattleText:
-	text "なぜか　かてないんだ"
-	prompt
+	text_far _Route6CooltrainerM1EndBattleText
+	text_end
 
 Route6CooltrainerM1AfterBattleText: ; used by both COOLTRAINER_M1 and COOLTRAINER_F1
 Route6CooltrainerF1AfterBattleText:
-	text "<⋯>　<⋯>　ひそ　ひそ<⋯>"
-	done
+	text_far _Route6CooltrainerAfterBattleText
+	text_end
 
 Route6CooltrainerF1Text:
 	text_asm
@@ -60,15 +58,12 @@ Route6CooltrainerF1Text:
 	jp TextScriptEnd
 
 Route6CooltrainerF1BattleText:
-	text "ちょっと　そこの　きみ！"
-	line "ひとの　たち　ばなしを"
-	cont "ぬすみ　ぎき　するもんじゃないわ"
-	done
+	text_far _Route6CooltrainerF1BattleText
+	text_end
 
 Route6CooltrainerF1EndBattleText:
-	text "やん！"
-	line "やられる　なんて　なさけないわ"
-	prompt
+	text_far _Route6CooltrainerF1EndBattleText
+	text_end
 
 Route6Youngster1Text:
 	text_asm
@@ -77,19 +72,16 @@ Route6Youngster1Text:
 	jp TextScriptEnd
 
 Route6Youngster1BattleText:
-	text "この　へんまで　くると"
-	line "あんまり　むしも　いないんだ"
-	done
+	text_far _Route6Youngster1BattleText
+	text_end
 
 Route6Youngster1EndBattleText:
-	text "そんな　バカなあー"
-	prompt
+	text_far _Route6Youngster1EndBattleText
+	text_end
 
 Route6Youngster1AfterBattleText:
-	text "ぼく　やっぱり"
-	line "むし　#　すきだし"
-	cont "トキワの　もりに　かえろうかな"
-	done
+	text_far _Route6Youngster1AfterBattleText
+	text_end
 
 Route6CooltrainerM2Text:
 	text_asm
@@ -98,20 +90,16 @@ Route6CooltrainerM2Text:
 	jp TextScriptEnd
 
 Route6CooltrainerM2BattleText:
-	text "なんだい"
-	line "おれに　なんか　よう？"
-	done
+	text_far _Route6CooltrainerM2BattleText
+	text_end
 
 Route6CooltrainerM2EndBattleText:
-	text "なさけない"
-	line "うられた　ケンカに　まけた"
-	prompt
+	text_far _Route6CooltrainerM2EndBattleText
+	text_end
 
 Route6CooltrainerM2AfterBattleText:
-	text "もっと　たくさん"
-	line "#　もって　あるいてた"
-	cont "ほうが　あんしんだな"
-	done
+	text_far _Route6CooltrainerM2AfterBattleText
+	text_end
 
 Route6CooltrainerF2Text:
 	text_asm
@@ -120,20 +108,16 @@ Route6CooltrainerF2Text:
 	jp TextScriptEnd
 
 Route6CooltrainerF2BattleText:
-	text "わたし？"
-	line "<⋯>　<⋯>　<⋯>　うーん"
-	cont "つきあっても　いいかな"
-	done
+	text_far _Route6CooltrainerF2BattleText
+	text_end
 
 Route6CooltrainerF2EndBattleText:
-	text "<⋯>　どうも"
-	line "うまく　いかないわ"
-	prompt
+	text_far _Route6CooltrainerF2EndBattleText
+	text_end
 
 Route6CooltrainerF2AfterBattleText:
-	text "あたしも　つよく　なりたいの"
-	line "コツを　おしえて　くれない　かしら"
-	done
+	text_far _Route6CooltrainerF2AfterBattleText
+	text_end
 
 Route6Youngster2Text:
 	text_asm
@@ -142,21 +126,17 @@ Route6Youngster2Text:
 	jp TextScriptEnd
 
 Route6Youngster2BattleText:
-	text "おや？　みかけない　かお　だ！"
-	line "つよいのかな？"
-	done
+	text_far _Route6Youngster2BattleText
+	text_end
 
 Route6Youngster2EndBattleText:
-	text "そりゃ　ないよ"
-	prompt
+	text_far _Route6Youngster2EndBattleText
+	text_end
 
 Route6Youngster2AfterBattleText:
-	text "#が　よわいのか"
-	line "ぼくの　うでが　わるいのか<⋯>"
-	cont "どっちだと　おもう？"
-	done
+	text_far _Route6Youngster2AfterBattleText
+	text_end
 
 Route6UndergroundPathSignText:
-	text "ここから　ちかつうろ"
-	line "ハナダ　シティ　<⋯>　クチバ　シティ"
-	done
+	text_far _Route6UndergroundPathSignText
+	text_end

@@ -12,17 +12,13 @@ SafariZoneEast_TextPointers:
 	dw_const SafariZoneEastSignText,          TEXT_SAFARIZONEEAST_SIGN
 
 SafariZoneEastRestHouseSignText:
-	text "きゅうけい　ハウス　<⋯>　いこい"
-	done
+	text_far _SafariZoneEastRestHouseSignText
+	text_end
 
 SafariZoneEastTrainerTipsText:
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "のこり　じかんは"
-	line "あるく　ごとに　へって　いく！"
-	done
+	text_far _SafariZoneEastTrainerTipsText
+	text_end
 
 SafariZoneEastSignText:
-	text "ここは　ちゅうおう　ひろば"
-	line "きた　<⋯>　だい２　エリア"
-	done
+	text_far _SafariZoneEastSignText
+	text_end
